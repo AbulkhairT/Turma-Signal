@@ -1,0 +1,86 @@
+{
+  "slug": "esusu",
+  "name": "Esusu",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "real-estate"
+  ],
+  "summary": "Fintech that reports renters' on-time rent payments to credit bureaus to help them build credit.",
+  "description": "Esusu helps low- and moderate-income renters build credit by reporting rent payments, and offers savings tools and rent relief, charging landlords for its reporting service. It was launched in 2018 by co-CEOs Abbey Wemimo, who grew up in Lagos, Nigeria, and Samir Goel. The New York-based company reached a $1 billion valuation in a $130M Series B led by SoftBank Vision Fund 2 in 2022.",
+  "founded": 2018,
+  "stage": "series-b",
+  "programs": [],
+  "website": "https://esusurent.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Abbey Wemimo",
+      "role": "co-founder",
+      "countries": [
+        "NG"
+      ],
+      "basis": "TechCrunch describes him as Nigerian-born, and Inc. says he grew up in Lagos, Nigeria, before moving to Minneapolis at 17.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://techcrunch.com/2022/01/27/esusu-becomes-unicorn-with-softbank-vision-fund-2-led-130m-funding",
+      "title": "Esusu becomes unicorn with SoftBank Vision Fund 2-led $130M funding",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.inc.com/sophie-downes/esusu-abbey-wemimo-samir-goel-serena-williams-nigeria-credit-scores.html?cid=search",
+      "title": "45 Million Americans Lack Credit Scores. This Founder Has a Solution",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Inc."
+    },
+    {
+      "id": "s3",
+      "url": "https://esusurent.com/press-awards/esusu-becomes-one-of-the-first-black-owned-startups-to-reach-unicorn-status-raises-series-b-at-1-billion-valuation-with-vision-to-bridge-racial-wealth-gap",
+      "title": "Esusu Series B press release",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Esusu"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

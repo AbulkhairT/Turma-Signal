@@ -1,0 +1,73 @@
+{
+  "slug": "architect-labs",
+  "name": "Architect Labs",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "manufacturing",
+    "software"
+  ],
+  "summary": "Palo Alto startup using AI to automate custom semiconductor chip design and verification.",
+  "description": "Architect Labs is building an AI platform that automates many manual steps of chip development, from generating designs to verification and preparing chips for manufacturing. It was co-founded by CEO Ebrahim Hussain and Aaditya Subedi, who was born and raised in Kathmandu, Nepal. The Palo Alto, California company emerged from stealth in June 2026 with a $24 million seed round led by Kindred Ventures.",
+  "stage": "seed",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Aaditya Subedi",
+      "role": "co-founder",
+      "countries": [
+        "NP"
+      ],
+      "basis": "The Kathmandu Post reports he was born and raised in Kathmandu, Nepal, and co-founded the company as COO.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kathmandupost.com/national/2026/12/01/kathmandu-born-ai-entrepreneur-aaditya-subedi-named-in-forbes-30-under-30",
+      "title": "Kathmandu-born AI entrepreneur Aaditya Subedi named in Forbes 30 Under 30",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "The Kathmandu Post"
+    },
+    {
+      "id": "s2",
+      "url": "https://siliconangle.com/2026/06/18/architect-labs-nabs-24m-speed-chip-design-projects-ai/",
+      "title": "Architect Labs nabs $24M to speed chip design projects with AI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "SiliconANGLE"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

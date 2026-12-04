@@ -1,0 +1,88 @@
+{
+  "slug": "logical",
+  "name": "Logical",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "productivity"
+  ],
+  "summary": "San Francisco startup building a proactive desktop AI copilot that tracks work context across apps.",
+  "description": "Logical makes a desktop AI assistant for knowledge workers that understands context across the apps they use and surfaces what needs attention with minimal prompting. It was founded in 2025 by Sam Karu (Samurdhi Karunaratne) and Anushka Idamekorala, who both grew up in Sri Lanka before moving to the US. The company is based in San Francisco and joined Y Combinator's Fall 2025 batch.",
+  "founded": 2025,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://logical.io",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sam Karu (Samurdhi Karunaratne)",
+      "role": "co-founder",
+      "countries": [
+        "LK"
+      ],
+      "basis": "Daily FT says he grew up and studied in Sri Lanka, and his YC profile identifies him as Sri Lankan.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Anushka Idamekorala",
+      "role": "co-founder",
+      "countries": [
+        "LK"
+      ],
+      "basis": "Daily FT says both founders grew up in Sri Lanka and attended state universities there before moving to the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ft.lk/business/Lankan-founded-startup-Logical-accepted-into-Y-Combinator-raises-over-Rs-150-m/34-794655",
+      "title": "Lankan-founded startup Logical accepted into Y Combinator, raises over Rs. 150 m",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Daily FT"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/logical",
+      "title": "Logical | Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

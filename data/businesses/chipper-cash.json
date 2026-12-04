@@ -1,0 +1,82 @@
+{
+  "slug": "chipper-cash",
+  "name": "Chipper Cash",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech"
+  ],
+  "summary": "Mobile payments app for no-fee cross-border money transfers across African countries.",
+  "description": "Chipper Cash runs a mobile app for peer-to-peer and cross-border payments in Africa, plus a merchant checkout product. It was co-founded by Ham Serunjogi, who is from Uganda, and Maijid Moujaled, who is from Ghana, after both moved to the US for school and work. The company is headquartered in San Francisco, with African offices in Ghana and Kenya.",
+  "programs": [],
+  "website": "https://www.chippercash.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ham Serunjogi",
+      "role": "co-founder",
+      "countries": [
+        "UG"
+      ],
+      "basis": "TechCrunch says co-founder Ham Serunjogi is from Uganda.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Maijid Moujaled",
+      "role": "co-founder",
+      "countries": [
+        "GH"
+      ],
+      "basis": "TechCrunch says co-founder Maijid Moujaled is from Ghana.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://techcrunch.com/2019/05/22/startups-locating-in-sf-and-africa-to-win-global-fintech",
+      "title": "These startups are locating in SF and Africa to win in global fintech",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.chippercash.com/leadership-team-member/ham-serunjogi",
+      "title": "Ham Serunjogi",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Chipper Cash"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

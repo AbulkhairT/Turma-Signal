@@ -1,0 +1,86 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { CategoryBadge } from "@/components/badges";
+import { CATEGORY_INFO } from "@/lib/directory/categories";
+import { COUNTRIES } from "@/lib/directory/countries";
+import { site } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "How it works",
+  description: "Categories, inclusion rules and how every listing is sourced and reviewed."
+};
+
+export default function AboutPage() {
+  return (
+    <div className="mx-auto max-w-3xl space-y-12 px-4 py-10 sm:px-6">
+      <header className="space-y-3">
+        <p className="eyebrow">How it works</p>
+        <h1 className="text-4xl font-semibold">A directory you can check</h1>
+        <p className="text-lg text-ink-soft">
+          {site.name} maps US businesses founded or owned by people from the former Soviet republics. It is a growing,
+          hand-reviewed collection, not a complete list, and every listing shows the public sources behind it.
+        </p>
+      </header>
+
+      <section className="space-y-4" aria-labelledby="categories">
+        <h2 id="categories" className="text-2xl font-semibold">Categories</h2>
+        <p className="text-ink-soft">
+          Each business has exactly one primary category, plus up to five industry tags. Industry tags describe what a
+          business does; they never change its category.
+        </p>
+        <dl className="space-y-3">
+          {(["startup", "smb", "storefront"] as const).map((key) => (
+            <div key={key} className="card p-4">
+              <dt><CategoryBadge category={key} size="md" /></dt>
+              <dd className="mt-2 text-sm text-ink-soft">{CATEGORY_INFO[key].definition}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="text-sm text-ink-muted">
+          A new restaurant, shop or agency is a small business, not a startup. &ldquo;Stores &amp; local&rdquo; is a
+          filter within small and medium businesses for places customers visit in person.
+        </p>
+      </section>
+
+      <section className="space-y-3" aria-labelledby="inclusion">
+        <h2 id="inclusion" className="text-2xl font-semibold">Who is included</h2>
+        <p className="text-ink-soft">
+          A business is listed when at least one founder or owner is publicly described as being from, or born in, one of
+          these countries, and the business operates in the United States:
+        </p>
+        <p className="text-sm">{COUNTRIES.map((country) => country.name).join(" · ")}</p>
+        <ul className="list-disc space-y-1 pl-5 text-ink-soft">
+          <li>The connection must be stated by a public source: the company itself, a news outlet, an interview or an official profile.</li>
+          <li>We never infer anyone&apos;s origin from their name, appearance or the language they speak.</li>
+          <li>We only name people a source publicly identifies as a founder or owner, and we don&apos;t publish personal contact details or home addresses.</li>
+          <li>Inclusion is not an endorsement, and listed companies are not affiliated with this site unless they say so.</li>
+        </ul>
+      </section>
+
+      <section className="space-y-3" aria-labelledby="review">
+        <h2 id="review" className="text-2xl font-semibold">How listings are reviewed</h2>
+        <ol className="list-decimal space-y-2 pl-5 text-ink-soft">
+          <li>Someone suggests a business with public links, or a maintainer finds one.</li>
+          <li>A maintainer checks each claim against the sources: that the business exists, where it operates, its category, and the founder or owner connection.</li>
+          <li>The record is added to the directory&apos;s data with every source, what it supports and the date it was checked. Changes go through a reviewed pull request, so there is a full history of every edit.</li>
+          <li>Each profile shows its &ldquo;last verified&rdquo; date. Corrections and removal requests go through the same review.</li>
+        </ol>
+      </section>
+
+      <section className="space-y-3" aria-labelledby="jobs">
+        <h2 id="jobs" className="text-2xl font-semibold">Jobs and hiring status</h2>
+        <p className="text-ink-soft">
+          Openings are only shown after being confirmed on the employer&apos;s own listing, with a link to it and the date
+          it was checked. Where we haven&apos;t confirmed anything, the profile says the hiring status is unknown rather than
+          guessing. Visitors can still express interest in any company; those notes are reviewed and forwarded through the
+          company&apos;s public contact, never published.
+        </p>
+      </section>
+
+      <div className="flex flex-wrap gap-3">
+        <Link href="/suggest" className="btn-primary">Suggest a business</Link>
+        <Link href="/privacy" className="btn-secondary">Read the privacy notice</Link>
+      </div>
+    </div>
+  );
+}

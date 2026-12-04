@@ -2,10 +2,67 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  @apply bg-zinc-950 text-zinc-100 antialiased;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+    font-variation-settings: "SOFT" 50, "opsz" 72;
+  }
+
+  a {
+    @apply text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:decoration-ink;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ink ring-offset-2 ring-offset-paper;
+  }
+
+  ::selection {
+    @apply bg-store-200;
+  }
 }
 
-a {
-  @apply text-zinc-200;
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium no-underline transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-ink text-paper hover:bg-ink-soft;
+  }
+  .btn-secondary {
+    @apply btn border border-line-strong bg-white text-ink hover:border-ink;
+  }
+  .field-label {
+    @apply mb-1 block text-sm font-medium text-ink;
+  }
+  .field {
+    @apply w-full rounded-lg border border-line-strong bg-white px-3 py-2 text-sm text-ink placeholder:text-ink-muted/70 focus:border-ink focus:outline-none focus:ring-2 focus:ring-ink/10;
+  }
+  .field-error {
+    @apply mt-1 text-sm text-red-700;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white shadow-card;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted;
+  }
+  .prose-plain p + p {
+    @apply mt-3;
+  }
+}
+
+/* MapLibre controls blend with the palette when the tile map is enabled. */
+.maplibregl-ctrl-group {
+  @apply rounded-lg border border-line shadow-card;
 }

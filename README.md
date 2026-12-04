@@ -1,54 +1,111 @@
-# Signal
+# Turma Signal
 
-Production-minded Next.js 15 + Supabase app for personalized daily signals.
+A US directory and interactive map of startups and small and medium-sized businesses founded or owned by people from
+post-Soviet countries: Kazakhstan, Uzbekistan, Ukraine, Russia and the other former Soviet republics.
+
+Visitors can explore listings on a map, filter them, read source-backed profiles, browse verified jobs, tell a company
+they'd like to work there even when no job is posted, and suggest additions or corrections.
+
+The directory is deliberately **a growing, hand-reviewed collection, not a complete list**. Every listing records the
+public sources for its founder or owner connection; nothing is inferred from names, appearance or language.
 
 ## Stack
-- Next.js 15 (App Router)
-- TypeScript (strict)
-- Tailwind CSS
-- Supabase (auth + Postgres)
-- Vercel-compatible setup
 
-## Routes
-- Public: `/`, `/login`, `/signup`, `/onboarding`
-- Protected: `/app/today`, `/app/preferences`, `/app/saved`
-- Internal API: `/api/internal/ingest`, `/api/internal/process`, `/api/internal/generate-signals`
+- Next.js 15 (App Router), TypeScript (strict), Tailwind CSS. Deploys to Vercel as before.
+- Directory data: JSON files in `data/businesses/`, validated with zod at build time. Every directory page is
+  statically generated.
+- Map: a built-in SVG map of the US (us-atlas + d3-geo, rendered on the server, no API key) with clustering, zoom,
+  pan and keyboard-accessible markers. If `NEXT_PUBLIC_MAP_STYLE_URL` is set, a MapLibre GL tile map is used instead,
+  and the site falls back to the SVG map if the tiles fail to load.
+- Private submissions (interest notes, suggestions): Supabase Postgres via server-only API routes.
 
-## Setup
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Copy envs:
-   ```bash
-   cp .env.example .env.local
-   ```
-3. Fill required env vars:
-   - `NEXT_PUBLIC_SUPABASE_URL`
-   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   - `SUPABASE_SERVICE_ROLE_KEY`
-   - `INTERNAL_CRON_SECRET`
-4. Run locally:
-   ```bash
-   npm run dev
-   ```
-5. Build check:
-   ```bash
-   npm run build
-   ```
+## Pages
 
-## Notes
-- Middleware protects app routes and redirects unauthenticated users to `/login`.
-- Onboarding captures lens + topics and persists to Supabase.
-- Today feed reads published signals by user lens/topics and applies free-tier limit (`max 3`).
-- Saved page reads user saved signals and supports save/unsave from feed cards.
-- Internal API routes are protected by `x-internal-secret` header (`INTERNAL_CRON_SECRET`).
+| Route | What it does |
+| --- | --- |
+| `/` | Map + synchronized results list, search and filters (category, industry, city/state, founder/owner country, hiring status, work arrangement). Filters are kept in the URL so views can be shared. |
+| `/businesses/[slug]` | Profile: description, category, location, founder/owner connection with sources, public contact channels, jobs, "Express interest" form, sources, last-verified date, report-a-problem link. |
+| `/jobs` | Verified openings with source, apply link and last-checked date; companies with no listings for expressing interest. |
+| `/suggest` | Suggest a business, report incorrect information or request removal. |
+| `/about` | Category definitions, inclusion rules and review process. |
+| `/privacy` | What is stored, who can see it, retention. |
+| `POST /api/interest`, `POST /api/suggestions` | Validated, rate-limited, spam-protected inserts into private tables. |
 
-## Database
-Use the SQL files under `supabase/` from the existing migration + seed deliverables. Make sure to apply the latest migrations `202603220001_fix_auth_profile_trigger.sql` and `202603220002_harden_auth_profile_trigger_for_schema_variants.sql` to prevent signup failures on schema variants.
+## Getting started
 
+```bash
+npm install
+cp .env.example .env.local   # every variable is optional for local browsing
+npm run dev                  # http://localhost:3000
+npm run validate:data        # check data/businesses/*.json
+npm run typecheck
+npm run build                # validates data, then builds
+```
 
-## Vercel note
-- Vercel config in this repo explicitly sets `outputDirectory` to `.next` for Next.js.
+With no environment variables the whole directory works; the two forms show a clear "not connected" notice and send
+nothing.
 
-- If your Vercel Project Settings currently force `Output Directory = public`, change it to `.next` (or clear it to default).
+## Environment variables
+
+| Variable | Needed for | Notes |
+| --- | --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Metadata | Your production URL. |
+| `NEXT_PUBLIC_MAP_STYLE_URL` | Tile map (optional) | Any MapLibre style URL, e.g. MapTiler `https://api.maptiler.com/maps/dataviz/style.json?key=…`. The key is public: restrict it to your domain. |
+| `SUPABASE_URL` (or `NEXT_PUBLIC_SUPABASE_URL`) | Forms | Supabase project URL. |
+| `SUPABASE_SERVICE_ROLE_KEY` | Forms | Server-only. Never expose with a `NEXT_PUBLIC_` prefix. |
+| `SUBMISSION_HASH_SALT` | Rate limiting | Random secret, e.g. `openssl rand -hex 32`. |
+| `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Spam protection (recommended) | Cloudflare Turnstile. Set both or neither. |
+| `RESEND_API_KEY`, `SUBMISSION_NOTIFY_EMAIL`, `SUBMISSION_FROM_EMAIL` | Maintainer alerts (optional) | Heads-up emails without personal data. |
+| `NEXT_PUBLIC_PRIVACY_EMAIL` | Privacy page (optional) | Inbox for deletion requests. |
+
+## Database setup (for the forms)
+
+Use a **new** Supabase project, then apply the single migration:
+
+```bash
+supabase link --project-ref <ref>
+supabase db push
+# or paste supabase/migrations/20261204000001_directory_submissions.sql into the SQL editor
+```
+
+The old Signal migrations (profiles, topics, signals…) were removed from this branch; they remain in Git history. If
+you reuse the old Signal project instead, run `supabase migration repair --status reverted 202603210001 202603220001
+202603220002` before `db push`, and drop the old tables manually if you no longer need them.
+
+How submissions are protected, reviewed and forwarded: [`docs/PRIVACY_AND_SUBMISSIONS.md`](docs/PRIVACY_AND_SUBMISSIONS.md).
+
+## Adding and verifying a business
+
+Short version: copy `docs/business-template.json` to `data/businesses/<slug>.json`, cite a public source for the
+business, its US location and the founder/owner connection, run `npm run validate:data`, and open a pull request for a
+second maintainer to check. Full rules, category guidance, jobs and re-verification:
+[`docs/ADDING_A_BUSINESS.md`](docs/ADDING_A_BUSINESS.md).
+
+Ways to populate the directory responsibly:
+
+- Work from published sources: company About pages, founder interviews, diaspora and regional tech press (e.g. Digital
+  Business, Forbes Kazakhstan, The Kyiv Independent, The Times of Central Asia), accelerator cohorts, local news
+  features on restaurants and shops.
+- Invite businesses to add themselves via `/suggest` with a link, then verify independently.
+- Don't bulk-scrape sites, bypass logins or collect personal data. Don't add anyone whose origin you'd only be guessing.
+
+## Starting data
+
+The repository ships with seven example listings (Grammarly, Higgsfield AI, Nargis Cafe, PandaDoc, Perceptis,
+Picsart, Veselka). Each was researched from the public sources cited in its file on 2026-12-04 and is marked
+`reviewedBy: "AI-assisted research - pending maintainer confirmation"`. A maintainer should open each source, confirm
+the claims and replace `reviewedBy` with their own name, or set `status` to `draft`/delete the file. No jobs are
+listed and every hiring status is `unknown` until someone checks the companies' own careers pages.
+
+## Project layout
+
+```
+app/                    pages and API routes
+components/             UI (explorer, filters, map/, forms/)
+data/businesses/        one JSON file per listing (the directory's source of truth)
+docs/                   contributor and privacy documentation, record template
+lib/directory/          schema, loading, filters, categories, countries, map projection
+lib/submissions/        form validation, spam/rate-limit guards, notifications
+supabase/migrations/    private submission tables
+scripts/validate-data.ts
+```

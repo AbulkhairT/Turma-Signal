@@ -1,39 +1,9 @@
-import { createServerClient } from "@supabase/ssr";
-import { cookies } from "next/headers";
 import { getSupabaseEnv } from "./env";
 
-type CookieMutation = {
-  name: string;
-  value: string;
-  options?: {
-    domain?: string;
-    path?: string;
-    expires?: Date;
-    httpOnly?: boolean;
-    maxAge?: number;
-    sameSite?: "lax" | "strict" | "none";
-    secure?: boolean;
-  };
-};
-
-export async function getSupabaseServerClient() {
-  const cookieStore = await cookies();
-  const env = getSupabaseEnv();
-
-  return createServerClient(env.url, env.anonKey, {
-    cookies: {
-      getAll() {
-        return cookieStore.getAll();
-      },
-      setAll(cookiesToSet: CookieMutation[]) {
-        cookiesToSet.forEach(({ name, value, options }) => {
-          cookieStore.set(name, value, options);
-        });
-      }
-    }
-  });
-}
-
+/**
+ * Service-role client for server-side API routes only.
+ * Never import this from a client component: the key bypasses row-level security.
+ */
 export async function getSupabaseServiceClient() {
   const { createClient } = await import("@supabase/supabase-js");
   const env = getSupabaseEnv();

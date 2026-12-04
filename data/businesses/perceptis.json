@@ -1,0 +1,31 @@
+{
+  "slug": "perceptis",
+  "name": "Perceptis",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": ["ai", "productivity", "software"],
+  "summary": "AI tool that turns prompts and company data into consulting-style business presentations and proposals.",
+  "description": "Perceptis builds an AI platform that produces editable, consulting-grade slide decks and proposals from prompts and a team's own material. It started with workflows for consulting firms and has since opened the product to a wider business audience. The company was launched in 2024 by two Kazakhstani co-founders who met as students at UC Berkeley, and is headquartered in Seattle.",
+  "founded": 2024,
+  "website": "https://perceptis.ai",
+  "publicContact": {},
+  "locations": [
+    { "label": "Headquarters", "city": "Seattle", "state": "WA", "lat": 47.6062, "lng": -122.3321, "precision": "city" }
+  ],
+  "workArrangements": [],
+  "connections": [
+    { "person": "Alibek Dostiyarov", "role": "co-founder", "countries": ["KZ"], "basis": "Forbes Kazakhstan and Digital Business both describe Perceptis as founded by Kazakhstanis, naming him as CEO and co-founder.", "sourceIds": ["forbes-kz", "digital-business"] },
+    { "person": "Yersultan Sapar", "role": "co-founder", "countries": ["KZ"], "basis": "Forbes Kazakhstan and Digital Business both describe Perceptis as founded by Kazakhstanis, naming him as CTO and co-founder.", "sourceIds": ["forbes-kz", "digital-business"] }
+  ],
+  "sources": [
+    { "id": "consulting-us", "url": "https://www.consulting.us/news/11463/former-mckinsey-consultant-launches-ai-startup", "title": "Former McKinsey consultant launches AI startup", "publisher": "Consulting.us", "accessed": "2026-12-04", "supports": ["existence", "location", "category"] },
+    { "id": "forbes-kz", "url": "https://forbes.kz/articles/ai-startap-kazahstantsev-privlyok-36mln", "title": "AI-стартап казахстанцев привлёк $3,6 млн", "publisher": "Forbes Kazakhstan", "accessed": "2026-12-04", "supports": ["connection"] },
+    { "id": "digital-business", "url": "https://digitalbusiness.kz/en/2026-09-01/kazakh-founders-built-an-ai-presentation-tool-and-raised-4-million-in-the-us/", "title": "Kazakh Founders Built an AI Presentation Tool and Raised $4 Million in the US", "publisher": "Digital Business", "accessed": "2026-12-04", "supports": ["connection", "existence"] }
+  ],
+  "hiring": { "status": "unknown" },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

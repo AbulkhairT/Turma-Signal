@@ -1,0 +1,73 @@
+{
+  "slug": "caravan-citrus-heights",
+  "name": "Caravan",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Uzbek halal restaurant in Citrus Heights near Sacramento serving family-style plov and kebabs.",
+  "description": "Caravan serves Uzbek halal dishes in the Sacramento area, where its owners found no authentic Uzbek restaurant when they arrived. Guests often order several dishes family-style.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Citrus Heights",
+      "state": "CA",
+      "lat": 38.7071,
+      "lng": -121.2811,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Farhod Soatov",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "In an interview, the owners say they came to Sacramento from Uzbekistan.",
+      "sourceIds": [
+        "russiantime"
+      ]
+    },
+    {
+      "person": "Aziza Soatova",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "In an interview, the owners say they came to Sacramento from Uzbekistan.",
+      "sourceIds": [
+        "russiantime"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "russiantime",
+      "url": "https://issuu.com/russiantimemagazine/docs/ntm_54-2024_03_optimized/s/47059912",
+      "title": "Unveiling the Flavors of Uzbekistan: Introducing Caravan",
+      "publisher": "New Russian Time Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "note": "Names the owners Farhod and Aziza Soatov."
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

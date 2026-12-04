@@ -1,0 +1,75 @@
+{
+  "slug": "crowdstrike",
+  "name": "CrowdStrike",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Cybersecurity company whose Falcon platform protects endpoints, cloud workloads and identities.",
+  "description": "CrowdStrike sells cloud-delivered security that detects and stops breaches across devices, cloud systems and identities. It was co-founded in 2011 by George Kurtz, Dmitri Alperovitch and Gregg Marston. The company designated Austin, Texas, as its principal executive office in 2021 and keeps a large hub in Sunnyvale, California.",
+  "founded": 2011,
+  "stage": "public",
+  "programs": [],
+  "website": "https://www.crowdstrike.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "precision": "city",
+      "label": "Principal executive office"
+    }
+  ],
+  "workArrangements": [
+    "remote",
+    "hybrid"
+  ],
+  "connections": [
+    {
+      "person": "Dmitri Alperovitch",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "His Wikipedia biography says he was born in Moscow and left Russia with his family in 1994.",
+      "sourceIds": [
+        "wikipedia-alperovitch"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-alperovitch",
+      "url": "https://en.wikipedia.org/wiki/Dmitri_Alperovitch",
+      "title": "Dmitri Alperovitch",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "crowdstrike-blog",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-changes-principal-executive-office-to-austin-texas/",
+      "title": "CrowdStrike Changes Designation of Principal Executive Office to Austin, Texas",
+      "publisher": "CrowdStrike",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

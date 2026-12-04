@@ -1,0 +1,63 @@
+{
+  "slug": "oda-house",
+  "name": "Oda House",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Georgian restaurant in Manhattan's East Village known for khachapuri and khinkali.",
+  "description": "Oda House serves traditional Georgian dishes such as khachapuri, khinkali and stews. Chef and owner Maia Acquaviva, a former doctor, opened it in 2013, and the restaurant is credited as an early part of New York's Georgian food boom.",
+  "founded": 2013,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7243,
+      "lng": -73.981,
+      "precision": "neighborhood",
+      "label": "East Village"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Maia Acquaviva",
+      "role": "owner",
+      "countries": [
+        "GE"
+      ],
+      "basis": "The Michelin Guide says she was born and raised in Georgia and cooks the cuisine of her native country.",
+      "sourceIds": [
+        "michelin"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "michelin",
+      "url": "https://guide.michelin.com/us/en/article/people/chef-maia-acquaviva-oda-house-nyc",
+      "title": "Oda House's Maia Acquaviva Traded in a Scalpel for a Chef's Knife",
+      "publisher": "Michelin Guide",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

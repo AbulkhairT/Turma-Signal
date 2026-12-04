@@ -1,0 +1,73 @@
+{
+  "slug": "shokolad",
+  "name": "Shokolad",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Ukrainian café and bakery in Chicago's Ukrainian Village serving varenyky, borscht and pastries.",
+  "description": "Shokolad is a cozy café with a well-stocked pastry case, serving varenyky, borscht, crêpes and cakes at the edge of Chicago's Ukrainian Village. Owner Halyana Fedus opened it there to share Ukrainian culture through food.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.8958,
+      "lng": -87.6906,
+      "precision": "address",
+      "label": "Ukrainian Village",
+      "address": "2524 W. Chicago Ave, Chicago, IL"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Halyana Fedus",
+      "role": "owner",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Borderless Magazine tells how she left Ukraine and built the café in Chicago.",
+      "sourceIds": [
+        "borderless"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "borderless",
+      "url": "https://borderlessmag.org/2025/04/24/ukraine-immigrant-chicago-shokolad-cafe/",
+      "title": "Fleeing Hardship, Building a Dream: The Story Behind Chicago's Beloved Shokolad Cafe",
+      "publisher": "Borderless Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "abc7",
+      "url": "https://abc7chicago.com/archive/6075196/",
+      "title": "A taste of Ukraine in Chicago",
+      "publisher": "ABC7 Chicago",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

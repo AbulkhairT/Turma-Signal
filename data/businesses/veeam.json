@@ -1,0 +1,94 @@
+{
+  "slug": "veeam",
+  "name": "Veeam",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Data protection and ransomware recovery software for backup across cloud and on-premises systems.",
+  "description": "Veeam develops backup, recovery and data resilience software used by hundreds of thousands of organizations. Ratmir Timashev and Andrei Baronov co-founded it in 2006 after meeting at Ohio State University. Now owned by Insight Partners, Veeam moved its corporate headquarters to the Seattle area in 2024.",
+  "founded": 2006,
+  "stage": "private",
+  "programs": [],
+  "website": "https://www.veeam.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Kirkland",
+      "state": "WA",
+      "lat": 47.6769,
+      "lng": -122.206,
+      "precision": "city",
+      "label": "Headquarters (Seattle area)"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ratmir Timashev",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "His Wikipedia biography gives Ufa, Russian SFSR, as his birthplace; Wikiwand's Veeam article calls both co-founders Russian entrepreneurs.",
+      "sourceIds": [
+        "wikipedia-timashev",
+        "wikiwand-veeam"
+      ]
+    },
+    {
+      "person": "Andrei Baronov",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "Wikiwand's Veeam article describes him and Timashev as two Russian entrepreneurs.",
+      "sourceIds": [
+        "wikiwand-veeam"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-timashev",
+      "url": "https://en.wikipedia.org/wiki/Ratmir_Timashev",
+      "title": "Ratmir Timashev",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "wikiwand-veeam",
+      "url": "https://www.wikiwand.com/en/articles/Veeam",
+      "title": "Veeam",
+      "publisher": "Wikiwand (Wikipedia)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "geekwire",
+      "url": "https://www.geekwire.com/2024/data-protection-giant-veeam-moves-hq-to-seattle-region-tops-1-5b-in-annual-recurring-revenue/",
+      "title": "Data protection giant Veeam moves HQ to Seattle region",
+      "publisher": "GeekWire",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

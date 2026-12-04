@@ -2,10 +2,85 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  @apply bg-zinc-950 text-zinc-100 antialiased;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-bold tracking-tight;
+  }
+
+  a {
+    @apply text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:decoration-ink;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ink ring-offset-2 ring-offset-paper;
+  }
+
+  ::selection {
+    @apply bg-startup-200;
+  }
 }
 
-a {
-  @apply text-zinc-200;
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium no-underline transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-ink text-white hover:bg-ink-soft;
+  }
+  .btn-accent {
+    @apply btn bg-accent text-white hover:bg-startup-700;
+  }
+  .chip {
+    @apply inline-flex h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/60 bg-white px-3.5 text-sm font-medium text-ink shadow-card transition focus-within:ring-2 focus-within:ring-accent hover:border-line-strong;
+  }
+  .chip-active {
+    @apply border-ink bg-ink text-white hover:border-ink;
+  }
+  .floating {
+    @apply rounded-2xl border border-white/70 bg-white/95 shadow-card backdrop-blur;
+  }
+  .btn-secondary {
+    @apply btn border border-line-strong bg-white text-ink hover:border-ink;
+  }
+  .field-label {
+    @apply mb-1 block text-sm font-medium text-ink;
+  }
+  .field {
+    @apply w-full rounded-lg border border-line-strong bg-white px-3 py-2 text-sm text-ink placeholder:text-ink-muted/70 focus:border-ink focus:outline-none focus:ring-2 focus:ring-ink/10;
+  }
+  .field-error {
+    @apply mt-1 text-sm text-red-700;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white shadow-card;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted;
+  }
+  .prose-plain p + p {
+    @apply mt-3;
+  }
+}
+
+/* Keep MapLibre's attribution above the floating card rail. */
+.map-shell .maplibregl-ctrl-bottom-left {
+  bottom: var(--map-bottom, 0px);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

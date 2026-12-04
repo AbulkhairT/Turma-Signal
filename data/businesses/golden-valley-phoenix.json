@@ -1,0 +1,62 @@
+{
+  "slug": "golden-valley-phoenix",
+  "name": "Golden Valley",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Uzbek restaurant in Phoenix named after the Fergana Valley, home region of its founders.",
+  "description": "Golden Valley serves Uzbek cooking in Phoenix and takes its name from the Fergana Valley, known as the food basket of Uzbekistan. Three natives of the region opened it in 2011 after resettling in Phoenix as refugees.",
+  "founded": 2011,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Phoenix",
+      "state": "AZ",
+      "lat": 33.4484,
+      "lng": -112.074,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Khayroollo Polatov",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Phoenix New Times describes the restaurant as the work of three natives of Uzbekistan, naming him as owner.",
+      "sourceIds": [
+        "phoenixnewtimes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "phoenixnewtimes",
+      "url": "https://www.phoenixnewtimes.com/?p=40491466",
+      "title": "Golden Valley Uzbek restaurant",
+      "publisher": "Phoenix New Times",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

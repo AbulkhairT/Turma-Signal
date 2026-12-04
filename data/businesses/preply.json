@@ -1,0 +1,109 @@
+{
+  "slug": "preply",
+  "name": "Preply",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education",
+    "ai"
+  ],
+  "summary": "Online language-learning marketplace connecting learners with tutors, supported by AI tools.",
+  "description": "Preply matches language learners with tens of thousands of independent tutors for live lessons and adds AI features such as lesson summaries and homework. Ukrainian entrepreneurs Kirill Bigai, Dmytro Voloshyn and Serge Lukianov founded it in 2012. The company is headquartered in Brookline, Massachusetts, and keeps a large team in Kyiv.",
+  "founded": 2012,
+  "stage": "series-c-plus",
+  "programs": [],
+  "website": "https://preply.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Brookline",
+      "state": "MA",
+      "lat": 42.3318,
+      "lng": -71.1212,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Kirill Bigai",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Wikipedia and TechCrunch describe Preply's three co-founders as Ukrainian; Preply's own site says Bigai grew up in Kyiv.",
+      "sourceIds": [
+        "wikipedia",
+        "techcrunch",
+        "preply-about"
+      ]
+    },
+    {
+      "person": "Dmytro Voloshyn",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Wikipedia describes Preply's three co-founders as Ukrainian entrepreneurs.",
+      "sourceIds": [
+        "wikipedia"
+      ]
+    },
+    {
+      "person": "Serge Lukianov",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Wikipedia describes Preply's three co-founders as Ukrainian entrepreneurs.",
+      "sourceIds": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Preply",
+      "title": "Preply",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/2026/01/21/language-learning-marketplace-preplys-unicorn-status-embodies-ukrainian-resilience",
+      "title": "Language learning marketplace Preply's unicorn status embodies Ukrainian resilience",
+      "publisher": "TechCrunch",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "category"
+      ]
+    },
+    {
+      "id": "preply-about",
+      "url": "https://preply.com/en/about-us",
+      "title": "About us",
+      "publisher": "Preply",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

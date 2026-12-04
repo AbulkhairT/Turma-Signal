@@ -1,0 +1,72 @@
+{
+  "slug": "chaykhana-pittsburgh",
+  "name": "Chaykhana",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Uzbek restaurant in Pittsburgh's West End serving plov, chuchvara, manti and lagman.",
+  "description": "Chaykhana, formerly operating as Bella Monte, now puts its Uzbek menu front and center, with plov, dumplings and hand-pulled noodles. It is owned by Sarvar Abdurashidov, who also runs Piyola in Mt. Lebanon.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Pittsburgh",
+      "state": "PA",
+      "lat": 40.441,
+      "lng": -80.034,
+      "precision": "neighborhood",
+      "label": "West End"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Sarvar Abdurashidov",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Mt. Lebanon Magazine describes Uzbekistan as his native country; the Post-Gazette names him as Chaykhana's owner.",
+      "sourceIds": [
+        "lebomag",
+        "postgazette"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lebomag",
+      "url": "https://lebomag.com/tashkent-comes-to-mt-lebanon/",
+      "title": "Tashkent comes to Mt. Lebanon",
+      "publisher": "Mt. Lebanon Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "postgazette",
+      "url": "https://post-gazette.com/life/dining/2024/04/30/pittsburgh-uzbek-restaurant-pizza-bari-chaykhana/stories/202404240105",
+      "title": "Pittsburgh's best Uzbek restaurants are found in ... two pizza shops",
+      "publisher": "Pittsburgh Post-Gazette",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

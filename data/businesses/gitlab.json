@@ -1,0 +1,96 @@
+{
+  "slug": "gitlab",
+  "name": "GitLab",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "DevOps platform that covers source control, CI/CD and security for software teams.",
+  "description": "GitLab offers one application for the whole software development lifecycle, from code review and continuous integration to security scanning and deployment. The open-source project was started in Ukraine in 2011 by Dmitriy Zaporozhets, who later co-founded the company with Dutch entrepreneur Sytse Sijbrandij. GitLab Inc. lists San Francisco as its headquarters and works as an all-remote company.",
+  "stage": "public",
+  "programs": [],
+  "website": "https://about.gitlab.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [
+    "remote"
+  ],
+  "connections": [
+    {
+      "person": "Dmitriy Zaporozhets",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Kyiv Post and a Kharkiv IT Cluster article both describe him as born in Kharkiv, Ukraine; GitLab's own history says he created the project from his house in Ukraine.",
+      "sourceIds": [
+        "kyiv-post",
+        "it-kharkiv",
+        "gitlab-history"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kyiv-post",
+      "url": "https://kyivpost.com/technology/google-fund-invests-20-million-gitlab-startup-ukrainian-cofounder.html",
+      "title": "Google fund invests $20 million in GitLab, startup with Ukrainian cofounder",
+      "publisher": "Kyiv Post",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "it-kharkiv",
+      "url": "https://it-kharkiv.com/news/en/kharkiv-it-cluster-pidtrymuye-startap-ruh-ukrayiny",
+      "title": "Kharkiv IT Cluster supports Ukraine's startup movement",
+      "publisher": "Kharkiv IT Cluster",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "gitlab-history",
+      "url": "https://handbook.gitlab.com/handbook/company/history",
+      "title": "History of GitLab",
+      "publisher": "GitLab",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "connection"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GitLab",
+      "title": "GitLab",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

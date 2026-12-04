@@ -1,12 +1,6 @@
 export function getSupabaseEnv() {
   return {
-    url: process.env.NEXT_PUBLIC_SUPABASE_URL ?? "",
-    anonKey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "",
+    url: process.env.SUPABASE_URL ?? process.env.NEXT_PUBLIC_SUPABASE_URL ?? "",
     serviceRoleKey: process.env.SUPABASE_SERVICE_ROLE_KEY ?? ""
   };
-}
-
-export function hasPublicSupabaseEnv() {
-  const env = getSupabaseEnv();
-  return Boolean(env.url && env.anonKey);
 }

@@ -1,18 +1,82 @@
 import Link from "next/link";
+import { Explorer } from "@/components/explorer";
+import { CATEGORY_INFO } from "@/lib/directory/categories";
+import { COUNTRIES } from "@/lib/directory/countries";
+import { getPublishedBusinesses } from "@/lib/directory/data";
+import { getBaseMapPaths } from "@/lib/directory/geo";
+import { toEntry } from "@/lib/directory/view";
+import { getMapStyleUrl } from "@/lib/map-config";
+import { site } from "@/lib/site";
 
-export default function LandingPage() {
+export default function HomePage() {
+  const entries = getPublishedBusinesses().map(toEntry);
+  const base = getBaseMapPaths();
+
+  const countryCount = new Set(entries.flatMap((entry) => entry.countries)).size;
+  const stateCount = new Set(entries.flatMap((entry) => entry.points.map((point) => point.state))).size;
+
   return (
-    <main className="mx-auto flex min-h-screen max-w-3xl flex-col items-center justify-center gap-6 px-6 text-center">
-      <h1 className="text-5xl font-semibold">Signal</h1>
-      <p className="max-w-xl text-zinc-300">A minimal daily edge for builders, investors, and high performers.</p>
-      <div className="flex gap-3">
-        <Link className="rounded bg-white px-4 py-2 text-black" href="/signup">
-          Get started
-        </Link>
-        <Link className="rounded border border-zinc-700 px-4 py-2" href="/login">
-          Log in
-        </Link>
+    <>
+      <h1 className="sr-only">
+        {site.name}: a map of US startups and businesses founded or owned by people from post-Soviet countries
+      </h1>
+      <Explorer entries={entries} base={base} mapStyleUrl={getMapStyleUrl()} />
+
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+        <section className="grid gap-8 md:grid-cols-[1.3fr_1fr] md:items-end">
+          <div className="space-y-3">
+            <p className="eyebrow">About the map</p>
+            <h2 className="text-3xl font-bold sm:text-4xl">
+              Businesses built by founders from Almaty to Kyiv, across the United States.
+            </h2>
+            <p className="max-w-2xl text-ink-soft">
+              {site.name} is a growing, hand-reviewed directory of startups, small and medium businesses, local shops and
+              large companies whose founders or owners come from {COUNTRIES.length} former Soviet republics. Every listing
+              cites the public sources for its founder or owner connection.
+            </p>
+          </div>
+          <dl className="grid grid-cols-3 gap-3">
+            <Stat value={entries.length} label="listed businesses" />
+            <Stat value={countryCount} label="countries of origin" />
+            <Stat value={stateCount} label="US states" />
+          </dl>
+        </section>
+
+        <section className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4" aria-label="Business categories">
+          {(["startup", "smb", "storefront", "large"] as const).map((key) => (
+            <div key={key} className="card p-5">
+              <p className="flex items-center gap-2 font-bold">
+                <span aria-hidden="true" className={`h-2.5 w-2.5 rounded-full ${CATEGORY_INFO[key].dotClass}`} />
+                {CATEGORY_INFO[key].pluralLabel}
+              </p>
+              <p className="mt-2 text-sm text-ink-soft">{CATEGORY_INFO[key].definition}</p>
+            </div>
+          ))}
+        </section>
+
+        <section className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl bg-ink p-6 text-white sm:flex-row sm:items-center">
+          <div className="space-y-1">
+            <p className="text-xl font-bold">Know a business that belongs here?</p>
+            <p className="text-sm text-white/70">
+              Send it with a public link that shows the founder or owner connection. Every suggestion is reviewed before it
+              appears.
+            </p>
+          </div>
+          <Link href="/suggest" className="btn-accent">Suggest a business</Link>
+        </section>
       </div>
-    </main>
+    </>
+  );
+}
+
+function Stat({ value, label }: { value: number; label: string }) {
+  return (
+    <div className="card px-4 py-4">
+      <dt className="sr-only">{label}</dt>
+      <dd>
+        <span className="block text-3xl font-bold tabular-nums">{value}</span>
+        <span className="text-xs text-ink-muted">{label}</span>
+      </dd>
+    </div>
   );
 }

@@ -1,0 +1,74 @@
+{
+  "slug": "leaping-ai",
+  "name": "Leaping AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI voice and texting agents for customer service, lead qualification and scheduling.",
+  "description": "Leaping AI builds voice and text agents that answer customers, qualify leads and book appointments for businesses. It went through Y Combinator's Winter 2025 batch and moved to San Francisco from Germany. The Times of Central Asia reports a $4.7 million seed round.",
+  "stage": "seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.leapingai.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Arkadiy Telegin",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Times of Central Asia names him as Leaping AI's co-founder and CTO from Kazakhstan.",
+      "sourceIds": [
+        "timesca"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "timesca",
+      "url": "https://timesca.com/central-asian-startups-go-global/",
+      "title": "Central Asian Startups Go Global",
+      "publisher": "The Times of Central Asia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "yc",
+      "url": "https://www.ycombinator.com/companies/leaping-ai",
+      "title": "Leaping AI",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

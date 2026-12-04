@@ -1,0 +1,40 @@
+{
+  "slug": "example-business",
+  "name": "Example Business",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": ["professional-services"],
+  "summary": "One sentence, in your own words, of what the business does (20-200 characters).",
+  "description": "Two to four sentences, in your own words, describing the business, what it offers and where it operates.",
+  "website": "https://example.com",
+  "publicContact": {},
+  "locations": [
+    { "label": "Office", "city": "Chicago", "state": "IL", "lat": 41.8781, "lng": -87.6298, "precision": "city" }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Name exactly as the source gives it",
+      "role": "founder",
+      "countries": ["KZ"],
+      "basis": "What the source says about this person's origin, paraphrased.",
+      "sourceIds": ["source-one"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-one",
+      "url": "https://example.com/about",
+      "title": "Exact page or article title",
+      "publisher": "Publisher name",
+      "accessed": "2026-12-04",
+      "supports": ["existence", "connection", "location"]
+    }
+  ],
+  "hiring": { "status": "unknown" },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "your-name",
+  "status": "draft"
+}

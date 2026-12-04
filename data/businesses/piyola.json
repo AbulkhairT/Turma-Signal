@@ -1,0 +1,72 @@
+{
+  "slug": "piyola",
+  "name": "Piyola",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Uzbek restaurant on Washington Road in Mt. Lebanon serving traditional plov.",
+  "description": "Piyola serves Uzbek cooking such as plov with tomato salad and bread, using ingredients like yellow carrots ordered from New York. It is the second Uzbek restaurant from Sarvar Abdurashidov, who also owns Chaykhana in Pittsburgh's West End.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Mt. Lebanon",
+      "state": "PA",
+      "lat": 40.3826,
+      "lng": -80.0465,
+      "precision": "address",
+      "address": "663 Washington Rd, Pittsburgh, PA"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Sarvar Abdurashidov",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Mt. Lebanon Magazine describes Piyola's cuisine as that of his native Uzbekistan.",
+      "sourceIds": [
+        "lebomag"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lebomag",
+      "url": "https://lebomag.com/tashkent-comes-to-mt-lebanon/",
+      "title": "Tashkent comes to Mt. Lebanon",
+      "publisher": "Mt. Lebanon Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    },
+    {
+      "id": "lebomag-opening",
+      "url": "https://lebomag.com/new-uzbek-restaurant-in-uptown/",
+      "title": "New Uzbek restaurant in Uptown",
+      "publisher": "Mt. Lebanon Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

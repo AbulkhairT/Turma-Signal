@@ -1,0 +1,86 @@
+{
+  "slug": "indrive",
+  "name": "inDrive",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "software"
+  ],
+  "summary": "Ride-hailing and delivery app where passengers and drivers agree on the fare.",
+  "description": "inDrive runs a peer-to-peer ride-hailing service, plus delivery, intercity and freight options, in dozens of countries. Arsen Tomsky founded it in 2013 in Yakutsk, Russia, and the company later established its headquarters in Mountain View, California.",
+  "founded": 2013,
+  "stage": "private",
+  "programs": [],
+  "website": "https://indrive.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Mountain View",
+      "state": "CA",
+      "lat": 37.3861,
+      "lng": -122.0839,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Arsen Tomsky",
+      "role": "founder",
+      "countries": [
+        "RU",
+        "KZ"
+      ],
+      "basis": "His Wikipedia biography records his birth in Yakutsk, Russia, and lists his citizenship as Kazakhstan.",
+      "sourceIds": [
+        "wikipedia-tomsky",
+        "intellinews"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-tomsky",
+      "url": "https://en.wikipedia.org/wiki/Arsen_Tomsky",
+      "title": "Arsen Tomsky",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "intellinews",
+      "url": "https://www.intellinews.com/yakutia-s-taxi-service-born-out-of-injustice-indrive-founder-arsen-tomsky-s-mission-to-fight-back-against-cartel-pricing-272867",
+      "title": "Yakutia's taxi service born out of injustice",
+      "publisher": "bne IntelliNews",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/InDrive",
+      "title": "inDrive",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

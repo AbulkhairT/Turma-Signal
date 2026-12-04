@@ -1,0 +1,72 @@
+{
+  "slug": "marani",
+  "name": "Marani",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Glatt kosher Georgian restaurant in Rego Park, Queens.",
+  "description": "Marani serves Georgian dishes, including the boat-shaped adjaruli khachapuri, under strict kosher supervision in Rego Park, Queens.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7262,
+      "lng": -73.8604,
+      "precision": "neighborhood",
+      "label": "Rego Park, Queens"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Ana Epremashvili",
+      "role": "founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "My Jewish Learning describes Marani as founded by the Tbilisi-born Ana Epremashvili.",
+      "sourceIds": [
+        "myjewishlearning"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "myjewishlearning",
+      "url": "https://www.myjewishlearning.com/the-nosher/this-georgian-jewish-cheese-boat-will-be-your-new-favorite-obsession/",
+      "title": "This Georgian Jewish Cheese Boat Will Be Your New Favorite Obsession",
+      "publisher": "My Jewish Learning",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    },
+    {
+      "id": "insidehook",
+      "url": "https://www.insidehook.com/food/guide-georgian-food-nyc",
+      "title": "The Ultimate Guide to Georgian Food in NYC",
+      "publisher": "InsideHook",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

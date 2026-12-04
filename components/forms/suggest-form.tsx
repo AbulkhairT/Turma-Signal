@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
 import { US_STATES } from "@/lib/directory/us-states";
-import { SUGGESTION_CONSENT_VERSION } from "@/lib/submissions/schemas";
+import { MARKETING_CONSENT_VERSION, SUGGESTION_CONSENT_VERSION } from "@/lib/submissions/schemas";
 import { FormStatus, Honeypot, NotConnectedNotice, TextArea, TextField } from "./fields";
 import { Turnstile } from "./turnstile";
 import { useSubmit } from "./use-submit";
@@ -29,6 +29,8 @@ export function SuggestForm({ businesses, enabled, turnstileSiteKey }: Props) {
   const [values, setValues] = useState({ businessName: "", website: "", city: "", state: "", details: "", sources: "", email: "" });
   const [relationship, setRelationship] = useState("");
   const [consent, setConsent] = useState(false);
+  const [marketingConsent, setMarketingConsent] = useState(false);
+  const [phone, setPhone] = useState("");
   const [honeypot, setHoneypot] = useState("");
   const [token, setToken] = useState<string | null>(null);
   const { state, setState, fieldErrors, submit } = useSubmit("/api/suggestions");
@@ -100,6 +102,9 @@ export function SuggestForm({ businesses, enabled, turnstileSiteKey }: Props) {
           email: values.email,
           consent,
           consentVersion: SUGGESTION_CONSENT_VERSION,
+          marketingConsent,
+          marketingConsentVersion: marketingConsent ? MARKETING_CONSENT_VERSION : undefined,
+          phone: marketingConsent ? phone : "",
           website_url: honeypot,
           turnstileToken: token ?? undefined
         });
@@ -212,7 +217,7 @@ export function SuggestForm({ businesses, enabled, turnstileSiteKey }: Props) {
           type="email"
           autoComplete="email"
           maxLength={254}
-          hint="Only used if we need to follow up. Never published."
+          hint={marketingConsent ? "Used to follow up and, as you agreed below, by Compass. Never published." : "Only used if we need to follow up. Never published."}
           value={values.email}
           onChange={update("email")}
           error={fieldErrors.email}
@@ -230,6 +235,40 @@ export function SuggestForm({ businesses, enabled, turnstileSiteKey }: Props) {
         </span>
       </label>
       {fieldErrors.consent && <p className="field-error">{fieldErrors.consent}</p>}
+
+      <div className="space-y-3 rounded-xl border border-accent/30 bg-accent/5 p-4 text-sm">
+        <p className="font-semibold text-ink">Optional: hear from {site.partner.name}</p>
+        <p className="text-ink-soft">
+          {site.name} is powered by {site.partner.name}, a bookkeeping and tax practice for founders new to the US. Ticking
+          this box is not required to be listed and does not change how your business appears.
+        </p>
+        <label className="flex items-start gap-3">
+          <input
+            type="checkbox"
+            checked={marketingConsent}
+            onChange={(event) => setMarketingConsent(event.target.checked)}
+            className="mt-1 h-4 w-4"
+          />
+          <span className="text-ink-soft">
+            I agree that {site.partner.name} may contact me by email{phone ? " or phone" : ""} about its bookkeeping and tax
+            services, using the details I give here. I can withdraw this at any time by replying &ldquo;stop&rdquo; or
+            asking for removal.
+          </span>
+        </label>
+        {marketingConsent && (
+          <TextField
+            label="Phone for a call back"
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            maxLength={30}
+            hint="Optional. Leave empty if you only want email."
+            value={phone}
+            onChange={(event) => setPhone(event.target.value)}
+            error={fieldErrors.phone}
+          />
+        )}
+      </div>
 
       {turnstileSiteKey && enabled && <Turnstile siteKey={turnstileSiteKey} onToken={setToken} />}
 

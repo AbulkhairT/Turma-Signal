@@ -11,7 +11,7 @@ import {
   verifyTurnstile
 } from "@/lib/submissions/guard";
 import { notifyMaintainers } from "@/lib/submissions/notify";
-import { flattenErrors, suggestionSchema } from "@/lib/submissions/schemas";
+import { flattenErrors, suggestionSchema, MARKETING_CONSENT_VERSION } from "@/lib/submissions/schemas";
 import { getSupabaseServiceClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -71,6 +71,10 @@ export async function POST(request: Request) {
       source_urls: input.sourceUrls,
       submitter_relationship: input.relationship ?? null,
       submitter_email: input.email ?? null,
+      submitter_phone: input.marketingConsent ? input.phone ?? null : null,
+      marketing_consent: input.marketingConsent,
+      marketing_consent_text_version: input.marketingConsent ? MARKETING_CONSENT_VERSION : null,
+      marketing_consented_at: input.marketingConsent ? new Date().toISOString() : null,
       ip_hash: ipHash,
       user_agent: userAgent(request)
     })

@@ -3,6 +3,8 @@ import { z } from "zod";
 /** Bump when the consent wording changes; stored with each submission. */
 export const INTEREST_CONSENT_VERSION = "2026-12-04";
 export const SUGGESTION_CONSENT_VERSION = "2026-12-04";
+/** Version of the separate, optional marketing consent for Compass Accounting and Tax. */
+export const MARKETING_CONSENT_VERSION = "2026-12-04";
 
 const trimmed = (min: number, max: number, label: string) =>
   z
@@ -83,9 +85,26 @@ export const suggestionSchema = z
       .or(z.literal("").transform(() => undefined)),
     consent: z.literal(true, { errorMap: () => ({ message: "Please confirm you agree to how we use this" }) }),
     consentVersion: z.literal(SUGGESTION_CONSENT_VERSION),
+    /** Optional and separate: never required to be listed. */
+    marketingConsent: z.boolean().default(false),
+    marketingConsentVersion: z.literal(MARKETING_CONSENT_VERSION).optional(),
+    phone: z
+      .string()
+      .trim()
+      .max(30)
+      .regex(/^[+()\d\s.-]*$/, "Enter a phone number using digits, spaces, + ( ) . or -")
+      .optional()
+      .or(z.literal("").transform(() => undefined)),
     ...antiSpam
   })
   .superRefine((value, ctx) => {
+    if (value.marketingConsent && !value.email) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["email"],
+        message: "Add an email so Compass Accounting and Tax can reach you, or untick the contact box"
+      });
+    }
     if (value.kind === "new_business" && value.sourceUrls.length === 0) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,

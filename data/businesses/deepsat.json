@@ -84,7 +84,8 @@
       "publisher": "Arka Telecom",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     },
     {
@@ -105,5 +106,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Reports the startup was developed in Armenia in 2024; it now operates from Southern California.",
+      "sourceIds": [
+        "arka"
+      ]
+    }
+  ]
 }

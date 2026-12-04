@@ -66,7 +66,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "The Tech"
     },
@@ -101,5 +102,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder moved to the US in 2024 for a Stanford executive program, and the startup grew out of that period.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "usSince": 2024
 }

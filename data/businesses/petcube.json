@@ -59,7 +59,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
-        "location"
+        "location",
+        "ties"
       ]
     },
     {
@@ -80,5 +81,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Incorporated in Kyiv, Ukraine in 2013; headquarters now listed as San Francisco.",
+      "sourceIds": [
+        "wikipedia"
+      ]
+    }
+  ]
 }

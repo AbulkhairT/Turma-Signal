@@ -52,7 +52,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "Forbes Kazakhstan"
     },
@@ -97,5 +98,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "Says the CEO first came to the US about two and a half years before mid-2026 and then started Nace.AI from scratch in Palo Alto.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

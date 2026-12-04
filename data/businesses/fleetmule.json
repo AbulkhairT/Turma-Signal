@@ -48,7 +48,8 @@
       "supports": [
         "connection",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "Digital Business"
     },
@@ -80,5 +81,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "Says co-founder Asror Arabjanov moved to the US in 2021 and later launched Fleetmule.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "usSince": 2021
 }

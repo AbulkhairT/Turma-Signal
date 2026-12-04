@@ -74,7 +74,8 @@
       "supports": [
         "location",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "The Tech"
     }
@@ -85,5 +86,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "Says Armeta is based in Astana with its 26-person team there, while the CEO works from a San Francisco office.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
 }

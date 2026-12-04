@@ -48,7 +48,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "existence"
+        "existence",
+        "ties"
       ]
     },
     {
@@ -68,5 +69,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Laliko is the first US concept from a restaurateur whose Guliani Group runs 30+ restaurants in Tbilisi and Moscow.",
+      "sourceIds": [
+        "whatnow"
+      ]
+    }
+  ]
 }

@@ -52,6 +52,14 @@ export const STAGE_LABELS: Record<Stage, string> = {
   acquired: "Acquired",
 };
 
+export const FOREIGN_TIE_TYPES = ["founded-abroad", "founder-relocated", "run-from-abroad"] as const;
+export type ForeignTieType = (typeof FOREIGN_TIE_TYPES)[number];
+export const FOREIGN_TIE_LABELS: Record<ForeignTieType, string> = {
+  "founded-abroad": "Founded abroad, expanded to the US",
+  "founder-relocated": "Founder moved to the US to build it",
+  "run-from-abroad": "Run from abroad, US company",
+};
+
 export const HIRING_STATUSES = ["hiring", "not_hiring", "unknown"] as const;
 export type HiringStatus = (typeof HIRING_STATUSES)[number];
 
@@ -62,6 +70,7 @@ export const SOURCE_SUPPORTS = [
   "location",
   "category",
   "hiring",
+  "ties",
 ] as const;
 
 export const sourceSchema = z.object({
@@ -99,7 +108,7 @@ export const locationSchema = z.object({
   lat: z.number().min(17).max(72),
   lng: z.number().min(-180).max(-64),
   /** "city" when the pin is a city centre rather than the actual premises. */
-  precision: z.enum(["address", "neighborhood", "city"]),
+  precision: z.enum(["address", "neighborhood", "city", "state"]),
 });
 
 export const jobSchema = z.object({
@@ -148,6 +157,18 @@ export const businessSchema = z
       note: z.string().max(300).optional(),
     }),
     jobs: z.array(jobSchema).default([]),
+    /** Company-level ties to another country, each backed by a source. Never a person's visa or citizenship. */
+    foreignTies: z
+      .array(
+        z.object({
+          type: z.enum(FOREIGN_TIE_TYPES),
+          note: z.string().min(10).max(300),
+          sourceIds: z.array(z.string()).min(1),
+        }),
+      )
+      .default([]),
+    /** Year the company opened its US presence or its founder moved to the US, when a source states it. */
+    usSince: z.number().int().min(1900).max(2100).optional(),
     lastVerified: isoDate,
     reviewedBy: z.string().min(2),
     status: z.enum(["published", "draft"]),
@@ -163,6 +184,17 @@ export const businessSchema = z
     }
 
     const sourceIds = new Set(business.sources.map((source) => source.id));
+    business.foreignTies.forEach((tie, index) => {
+      tie.sourceIds.forEach((id) => {
+        if (!sourceIds.has(id)) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            path: ["foreignTies", index, "sourceIds"],
+            message: `Unknown source id "${id}".`,
+          });
+        }
+      });
+    });
     if (sourceIds.size !== business.sources.length) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,

@@ -68,7 +68,8 @@
       "publisher": "Wikipedia",
       "accessed": "2026-12-04",
       "supports": [
-        "category"
+        "category",
+        "ties"
       ]
     }
   ],
@@ -78,5 +79,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Registered in Tallinn, Estonia in 2014; US corporation registered in San Francisco in 2016 and headquarters moved there in 2018.",
+      "sourceIds": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "usSince": 2016
 }

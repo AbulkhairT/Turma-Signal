@@ -61,7 +61,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "existence"
+        "existence",
+        "ties"
       ]
     },
     {
@@ -83,7 +84,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "location",
-        "category"
+        "category",
+        "ties"
       ]
     },
     {
@@ -103,5 +105,21 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "States Krisp was founded in Yerevan, Armenia in 2017 and is now based in Berkeley, California.",
+      "sourceIds": [
+        "wikiwand"
+      ]
+    },
+    {
+      "type": "run-from-abroad",
+      "note": "Reports Krisp concentrates its hiring, including its research team, in Armenia.",
+      "sourceIds": [
+        "techcrunch"
+      ]
+    }
+  ]
 }

@@ -60,7 +60,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ]
     },
     {
@@ -80,5 +81,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The 2016 article says the owners moved from Uzbekistan several years earlier and then opened the restaurant.",
+      "sourceIds": [
+        "triblive"
+      ]
+    }
+  ]
 }

@@ -14,6 +14,8 @@ export type Filters = {
   country: string;
   /** A language id from languages.ts: founders from countries where it is widely spoken. */
   lang: string;
+  /** "" | "any" | a foreign tie type */
+  ties: string;
   hiring: "" | "hiring" | "unknown" | "not_hiring";
   work: "" | "on_site" | "hybrid" | "remote";
   stage: string;
@@ -29,6 +31,7 @@ export const EMPTY_FILTERS: Filters = {
   place: "",
   country: "",
   lang: "",
+  ties: "",
   hiring: "",
   work: "",
   stage: "",
@@ -115,6 +118,8 @@ export function matchesFilters(
     return false;
   if (filters.country && !entry.countries.includes(filters.country as never))
     return false;
+  if (filters.ties === "any" && entry.ties.length === 0) return false;
+  if (filters.ties && filters.ties !== "any" && !entry.ties.includes(filters.ties as never)) return false;
   if (filters.lang) {
     const language = languageById(filters.lang);
     if (

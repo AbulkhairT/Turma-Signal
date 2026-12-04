@@ -5,7 +5,7 @@ import { CategoryBadge } from "@/components/badges";
 import { CATEGORY_COLORS, CATEGORY_INFO } from "@/lib/directory/categories";
 import { countryFlag, countryName } from "@/lib/directory/countries";
 import { industryLabel } from "@/lib/directory/industries";
-import { STAGE_LABELS } from "@/lib/directory/schema";
+import { FOREIGN_TIE_LABELS, STAGE_LABELS } from "@/lib/directory/schema";
 import type { DirectoryEntry } from "@/lib/directory/view";
 
 type Props = {
@@ -114,6 +114,14 @@ export function CompanyCard({ entry, selected, onLocate, onHover, layout = "rail
       <div className="mt-3 flex items-center justify-between gap-2">
         <div className="flex min-w-0 items-center gap-1.5">
           <CategoryBadge category={entry.displayCategory} />
+          {entry.ties.length > 0 && (
+            <span
+              className="shrink-0 whitespace-nowrap rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent"
+              title={entry.ties.map((tie) => FOREIGN_TIE_LABELS[tie]).join(" · ")}
+            >
+              Abroad
+            </span>
+          )}
           {entry.programs.includes("Y Combinator") && (
             <span className="rounded-full bg-[#FF6600]/10 px-2 py-0.5 text-xs font-semibold text-[#C24E00]">YC</span>
           )}

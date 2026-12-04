@@ -83,7 +83,8 @@
       "publisher": "Tech Ukraine",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     }
   ],
@@ -94,5 +95,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Founded in Odesa in 2016; now registered in the US with a San Mateo office alongside Kyiv and Odesa offices.",
+      "sourceIds": [
+        "tu"
+      ]
+    }
+  ]
 }

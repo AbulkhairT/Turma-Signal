@@ -71,7 +71,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "location"
+        "location",
+        "ties"
       ]
     }
   ],
@@ -81,5 +82,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The co-founder moved to New York from Kazakhstan in 2011 and later opened the restaurant (opening reported in 2017).",
+      "sourceIds": [
+        "downtownny"
+      ]
+    }
+  ],
+  "usSince": 2011
 }

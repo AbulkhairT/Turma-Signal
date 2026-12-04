@@ -60,7 +60,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "Forbes Kazakhstan"
     },
@@ -93,5 +94,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "The team is spread across eight countries with its developers in Kazakhstan; the CEO splits time between San Francisco and London.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

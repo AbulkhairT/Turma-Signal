@@ -57,7 +57,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "Bloomberg Línea"
     },
@@ -79,5 +80,22 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "Management sits in the US while the rest of the team is based in Brazil.",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "type": "founder-relocated",
+      "note": "The founder's earlier business brought him to New York in 2012, several years before Moises was started.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "usSince": 2012
 }

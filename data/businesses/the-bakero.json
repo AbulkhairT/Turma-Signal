@@ -47,7 +47,8 @@
         "connection",
         "location",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "WUSF"
     }
@@ -58,5 +59,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The owners moved from Poland to Sarasota about two years before opening the bakery in 2026.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

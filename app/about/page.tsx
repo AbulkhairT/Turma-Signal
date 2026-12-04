@@ -52,7 +52,13 @@ export default function AboutPage() {
           A business is listed when at least one founder or owner is publicly described as being from, or born in, a
           country other than the United States, and the business operates in the United States. The directory began with
           the {COUNTRIES.filter((country) => country.region === "Post-Soviet").length} former Soviet republics and is
-          now open to immigrant founders from any country.
+          now open to founders from any country. It focuses on newer arrivals and smaller companies: large, public or
+          billion-dollar companies are not listed, nor are businesses established decades ago.
+        </p>
+        <p className="text-ink-soft">
+          Where a source supports it, a listing also shows the company&apos;s ties abroad: founded abroad and expanded to
+          the US, founder moved to the US to build it, or run from abroad through a US company. These describe the
+          company, never anyone&apos;s visa or citizenship, which we do not record.
         </p>
         <ul className="list-disc space-y-1 pl-5 text-ink-soft">
           <li>The connection must be stated by a public source: the company itself, a news outlet, an interview or an official profile.</li>

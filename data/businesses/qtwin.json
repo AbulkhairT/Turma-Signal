@@ -64,7 +64,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "existence"
+        "existence",
+        "ties"
       ]
     },
     {
@@ -95,5 +96,21 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Describes the startup developing out of Astana Hub and then registering a US legal entity.",
+      "sourceIds": [
+        "db"
+      ]
+    },
+    {
+      "type": "run-from-abroad",
+      "note": "Founders say they have a US company but all development will stay in Kazakhstan.",
+      "sourceIds": [
+        "db"
+      ]
+    }
+  ]
 }

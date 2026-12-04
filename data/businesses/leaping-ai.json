@@ -48,7 +48,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "location"
+        "location",
+        "ties"
       ]
     },
     {
@@ -70,5 +71,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Reports Leaping AI moved its center of operations from Germany to San Francisco.",
+      "sourceIds": [
+        "timesca"
+      ]
+    }
+  ]
 }

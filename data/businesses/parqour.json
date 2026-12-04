@@ -50,7 +50,8 @@
       "publisher": "Forbes Kazakhstan",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     },
     {
@@ -82,5 +83,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Describes Parqour as a company from Kazakhstan operating in the Kazakhstan and US markets and focusing on the US.",
+      "sourceIds": [
+        "forbes"
+      ]
+    }
+  ]
 }

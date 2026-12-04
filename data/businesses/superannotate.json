@@ -84,6 +84,16 @@
         "location",
         "category"
       ]
+    },
+    {
+      "id": "tie-4",
+      "url": "https://www.superannotate.com/company",
+      "title": "About | SuperAnnotate",
+      "publisher": "SuperAnnotate",
+      "accessed": "2026-12-04",
+      "supports": [
+        "ties"
+      ]
     }
   ],
   "hiring": {
@@ -92,5 +102,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "The company says it moved its headquarters to Silicon Valley in January 2019 when it joined Berkeley SkyDeck.",
+      "sourceIds": [
+        "tie-4"
+      ]
+    }
+  ],
+  "usSince": 2019
 }

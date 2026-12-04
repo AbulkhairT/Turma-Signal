@@ -1,0 +1,100 @@
+{
+  "slug": "defex-robotics",
+  "name": "Defex Robotics",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "manufacturing"
+  ],
+  "summary": "Robotic workcells that automate assembly and inspection in factories.",
+  "description": "Defex Robotics builds robotic workcells that automate assembly and inspection for manufacturers. Its careers page lists roles in San Francisco.",
+  "programs": [],
+  "website": "https://defexrobotics.com/",
+  "publicContact": {
+    "email": "team@defexrobotics.com",
+    "contactUrl": "https://defexrobotics.com/why-us/",
+    "careersUrl": "https://defexrobotics.com/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Husan Mavlonov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Uzbekistan's government youth agency and The Tech report on the Mavlonov brothers from Uzbekistan building factory robots in the US.",
+      "sourceIds": [
+        "gov",
+        "tt"
+      ]
+    },
+    {
+      "person": "Hasan Mavlonov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Uzbekistan's government youth agency and The Tech report on the Mavlonov brothers from Uzbekistan building factory robots in the US.",
+      "sourceIds": [
+        "gov",
+        "tt"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gov",
+      "url": "https://gov.uz/en/yoshlar/news/view/246671",
+      "title": "Youth Affairs Agency of Uzbekistan news",
+      "publisher": "Government of Uzbekistan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "tt",
+      "url": "https://the-tech.media/en/articles/otkazalis-ot-2-millionov-radi-y-combinator-kak-bratya-iz-uzbekistana-sozdayut-robotov-dlya-zavodov",
+      "title": "How brothers from Uzbekistan build robots for factories",
+      "publisher": "The Tech",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "careers",
+      "url": "https://defexrobotics.com/careers/",
+      "title": "Defex Robotics careers",
+      "publisher": "defexrobotics.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "The careers page listed San Francisco roles, including a founding robotics engineer, on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

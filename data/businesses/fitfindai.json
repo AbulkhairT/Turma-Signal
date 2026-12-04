@@ -1,0 +1,107 @@
+{
+  "slug": "fitfindai",
+  "name": "FitFindAI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "ecommerce"
+  ],
+  "summary": "AI app that finds clothing from a photo or a text description.",
+  "description": "FitFindAI is an AI fashion-discovery app that helps shoppers find clothing from an image or a text description. Azerbaijani media report it is built in the US by Azerbaijani students.",
+  "programs": [],
+  "website": "https://fitfind.app/",
+  "publicContact": {
+    "email": "info@fitfind.app",
+    "contactUrl": "https://fitfind.app/privacy-policy"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.8756,
+      "lng": -87.6244,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ibrahim Jumshudlu",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "Techzone reports that FitFindAI was founded by Azerbaijani students in the United States and names the founders.",
+      "sourceIds": [
+        "tz"
+      ]
+    },
+    {
+      "person": "Ali Shukurov",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "Techzone reports that FitFindAI was founded by Azerbaijani students in the United States and names the founders.",
+      "sourceIds": [
+        "tz"
+      ]
+    },
+    {
+      "person": "Ayhan Shahmarov",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "Techzone reports that FitFindAI was founded by Azerbaijani students in the United States and names the founders.",
+      "sourceIds": [
+        "tz"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tz",
+      "url": "https://techzone.az/en/startup-founded-by-azerbaijani-students-in-us-valued-at-16-million-dollars/",
+      "title": "Startup founded by Azerbaijani students in US valued at $16 million",
+      "publisher": "Techzone",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "privacy",
+      "url": "https://fitfind.app/privacy-policy",
+      "title": "FitFind privacy policy",
+      "publisher": "fitfind.app",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "f6s",
+      "url": "https://www.f6s.com/company/fitfindai",
+      "title": "FitFindAI on F6S",
+      "publisher": "f6s.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

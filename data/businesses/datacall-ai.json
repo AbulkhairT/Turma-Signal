@@ -1,0 +1,96 @@
+{
+  "slug": "datacall-ai",
+  "name": "DataCall AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "health",
+    "software"
+  ],
+  "summary": "AI workflow platform, first built to automate healthcare phone calls such as benefits checks.",
+  "description": "DataCall AI builds an AI workflow platform. It started by automating healthcare phone operations such as insurance benefits verification and clinic calls, and is based in Chicago.",
+  "programs": [],
+  "website": "https://datacall.ai/",
+  "publicContact": {
+    "contactUrl": "https://datacall.ai/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters (company profile)",
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.97792,
+      "lng": -87.84639,
+      "precision": "address",
+      "address": "5431 N East River Road, Chicago, IL 60656"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Almaz Edilbaev",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "Emerging Forward and Stanbase describe co-founder Almaz Edilbaev as originally from Kyrgyzstan and DataCall as a Chicago-based startup.",
+      "sourceIds": [
+        "ef",
+        "sb"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://datacall.ai/",
+      "title": "DataCall AI",
+      "publisher": "datacall.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    },
+    {
+      "id": "li",
+      "url": "https://www.linkedin.com/company/datacall-ai",
+      "title": "DataCall AI on LinkedIn",
+      "publisher": "LinkedIn",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    },
+    {
+      "id": "sb",
+      "url": "https://stanbase.tech/organization/datacall-ai",
+      "title": "DataCall AI on Stanbase",
+      "publisher": "Stanbase",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "ef",
+      "url": "https://emergingforward.substack.com/p/central-asia-default-to-global-strategy",
+      "title": "Central Asia: default-to-global strategy",
+      "publisher": "Emerging Forward",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

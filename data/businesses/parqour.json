@@ -1,0 +1,86 @@
+{
+  "slug": "parqour",
+  "name": "Parqour",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Parking platform with licence-plate recognition, payments and analytics for operators.",
+  "description": "Parqour sells parking-management software to operators, combining licence-plate recognition, payments and operational analytics. It began in Central Asia, moved its headquarters to the US, and lists a US office in Alhambra, California.",
+  "programs": [],
+  "website": "https://www.parqour.com/",
+  "publicContact": {
+    "email": "hello@parqour.com",
+    "phone": "+1 516 614 9629",
+    "contactUrl": "https://www.parqour.com/contacts"
+  },
+  "locations": [
+    {
+      "label": "US office",
+      "city": "Alhambra",
+      "state": "CA",
+      "lat": 34.08189,
+      "lng": -118.14672,
+      "precision": "address",
+      "address": "2112 Chestnut Street, Suite 112, Alhambra, CA 91803"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Amirkhan Omarov",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Forbes Kazakhstan profiles founder Amirkhan Omarov as born in Kazakhstan.",
+      "sourceIds": [
+        "forbes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "forbes",
+      "url": "https://forbes.kz/articles/parking_vyisokogo_poleta/amp",
+      "title": "Parking of high flight",
+      "publisher": "Forbes Kazakhstan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "company",
+      "url": "https://www.parqour.com/company",
+      "title": "Parqour company",
+      "publisher": "parqour.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "contacts",
+      "url": "https://www.parqour.com/contacts",
+      "title": "Parqour contacts",
+      "publisher": "parqour.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

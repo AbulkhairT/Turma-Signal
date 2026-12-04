@@ -1,0 +1,96 @@
+{
+  "slug": "whelp",
+  "name": "Whelp",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Omnichannel customer-support platform with AI agents that handle routine questions.",
+  "description": "Whelp offers an omnichannel customer-support platform in which AI agents answer routine customer questions alongside human teams. Its contact page lists New York as its US location.",
+  "programs": [],
+  "website": "https://whelp.co/",
+  "publicContact": {
+    "email": "hello@whelp.co",
+    "phone": "+1 217-374-8272",
+    "contactUrl": "https://whelp.co/contact",
+    "careersUrl": "https://whelp.co/about"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Seymur Rasulov",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "Enterprise Azerbaijan, a government agency, lists Whelp in Azerbaijan's startup ecosystem, and a founder interview describes Seymur Rasulov as coming from Azerbaijan.",
+      "sourceIds": [
+        "gov",
+        "video"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://whelp.co/about",
+      "title": "About Whelp",
+      "publisher": "whelp.co",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    },
+    {
+      "id": "contact",
+      "url": "https://whelp.co/contact",
+      "title": "Contact Whelp",
+      "publisher": "whelp.co",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    },
+    {
+      "id": "gov",
+      "url": "https://enterpriseazerbaijan.gov.az/en/project/detail/188-whelp",
+      "title": "Whelp - Enterprise Azerbaijan",
+      "publisher": "Enterprise Azerbaijan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "video",
+      "url": "https://www.youtube.com/watch?v=2NJbpdsu880",
+      "title": "Interview with Seymur Rasulov",
+      "publisher": "YouTube",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

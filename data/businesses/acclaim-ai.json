@@ -1,0 +1,97 @@
+{
+  "slug": "acclaim-ai",
+  "name": "Acclaim",
+  "formerNames": [
+    "Aiphoria"
+  ],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Voice-first AI agents for customer operations in regulated industries.",
+  "description": "Acclaim, formerly Aiphoria, builds voice-first AI agents for customer operations in regulated industries such as finance. The company announced Miami as its global headquarters when it expanded to the US.",
+  "programs": [],
+  "website": "https://www.acclaim.ai/",
+  "publicContact": {
+    "email": "info@acclaim.ai",
+    "contactUrl": "https://www.acclaim.ai/contact-us"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Konstantin Kruglov",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "AO Journal reports that Aiphoria was founded by entrepreneurs from Russia, including former Sber vice-president Konstantin Kruglov.",
+      "sourceIds": [
+        "ao"
+      ]
+    },
+    {
+      "person": "Denis Chernilevskiy",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "AO Journal reports that Aiphoria was founded by entrepreneurs from Russia, including former Sber vice-president Konstantin Kruglov.",
+      "sourceIds": [
+        "ao"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ao",
+      "url": "https://ao-journal.ru/bivshiy-vitse-prezidenta-sbera-privlek-34-mln-na-zarubezhniy-startap",
+      "title": "Former Sber vice-president raises $34M for a startup abroad",
+      "publisher": "AO Journal",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "rm",
+      "url": "https://refreshmiami.com/news/ai-company-acclaim-launches-u-s-expansion-selects-miami-for-global-hq/",
+      "title": "AI company Acclaim selects Miami for global HQ",
+      "publisher": "Refresh Miami",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "contact",
+      "url": "https://www.acclaim.ai/contact-us",
+      "title": "Contact Acclaim",
+      "publisher": "acclaim.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

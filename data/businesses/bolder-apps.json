@@ -1,0 +1,86 @@
+{
+  "slug": "bolder-apps",
+  "name": "Bolder Apps",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": [
+    "software",
+    "professional-services"
+  ],
+  "summary": "Miami agency that designs and builds mobile and web apps for clients.",
+  "description": "Bolder Apps is a Miami-based services firm that designs and develops mobile and web applications for startups and established companies. It is listed as a small and medium-sized business, not a startup.",
+  "programs": [],
+  "website": "https://www.bolderapps.com/",
+  "publicContact": {
+    "phone": "+1 305-415-8399",
+    "contactUrl": "https://www.bolderapps.com/locations/miami",
+    "careersUrl": "https://www.bolderapps.com/team"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sardor Akhmedov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Sardor Akhmedov's own site says he is from Tashkent, Uzbekistan, and the company's team page names him as co-founder.",
+      "sourceIds": [
+        "bio",
+        "team"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "team",
+      "url": "https://www.bolderapps.com/team",
+      "title": "Bolder Apps team",
+      "publisher": "bolderapps.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "connection"
+      ]
+    },
+    {
+      "id": "bio",
+      "url": "https://www.akhmedovs.co/",
+      "title": "Sardor Akhmedov",
+      "publisher": "akhmedovs.co",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "miami",
+      "url": "https://www.bolderapps.com/locations/miami",
+      "title": "Bolder Apps Miami",
+      "publisher": "bolderapps.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

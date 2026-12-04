@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SuggestForm } from "@/components/forms/suggest-form";
 import { getPublishedBusinesses } from "@/lib/directory/data";
-import { getTurnstileSiteKey, isSubmissionStorageConfigured } from "@/lib/submissions/config";
+import { getTurnstileSiteKey, isSuggestionDeliveryConfigured } from "@/lib/submissions/config";
 
 export const metadata: Metadata = {
   title: "Suggest a business or a correction",
@@ -24,7 +24,7 @@ export default function SuggestPage() {
           </p>
         </header>
         <div className="card p-5 sm:p-6">
-          <SuggestForm businesses={businesses} enabled={isSubmissionStorageConfigured()} turnstileSiteKey={getTurnstileSiteKey()} />
+          <SuggestForm businesses={businesses} enabled={isSuggestionDeliveryConfigured()} turnstileSiteKey={getTurnstileSiteKey()} />
         </div>
       </div>
 

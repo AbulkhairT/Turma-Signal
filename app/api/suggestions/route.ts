@@ -1,5 +1,5 @@
 import { getPublishedBusiness } from "@/lib/directory/data";
-import { isSubmissionStorageConfigured } from "@/lib/submissions/config";
+import { isSubmissionStorageConfigured, isSuggestionEmailConfigured } from "@/lib/submissions/config";
 import {
   clientIp,
   hashIp,
@@ -10,7 +10,7 @@ import {
   userAgent,
   verifyTurnstile
 } from "@/lib/submissions/guard";
-import { notifyMaintainers } from "@/lib/submissions/notify";
+import { emailSubmission, notifyMaintainers } from "@/lib/submissions/notify";
 import { flattenErrors, suggestionSchema, MARKETING_CONSENT_VERSION } from "@/lib/submissions/schemas";
 import { getSupabaseServiceClient } from "@/lib/supabase/server";
 
@@ -21,7 +21,8 @@ const KIND_LABELS = { new_business: "New business", correction: "Correction", re
 export async function POST(request: Request) {
   if (!isSameOrigin(request)) return json({ error: "forbidden" }, 403);
 
-  if (!isSubmissionStorageConfigured()) {
+  const useDatabase = isSubmissionStorageConfigured();
+  if (!useDatabase && !isSuggestionEmailConfigured()) {
     return json(
       { error: "not_configured", message: "This form is not connected to storage yet. Nothing was sent." },
       503
@@ -53,6 +54,20 @@ export async function POST(request: Request) {
   }
 
   const ipHash = hashIp(ip);
+
+  if (!useDatabase) {
+    if (emailRateLimited(ipHash)) {
+      return json({ error: "rate_limited", message: "Too many submissions. Please try again later." }, 429);
+    }
+    const sent = await emailSubmission(
+      `${KIND_LABELS[input.kind]}: ${input.businessName}${input.marketingConsent ? " [consents to Compass contact]" : ""}`,
+      submissionText(input, ipHash),
+      input.email
+    );
+    if (!sent) return json({ error: "delivery_failed", message: "We couldn't send your suggestion. Please try again." }, 500);
+    return json({ ok: true }, 201);
+  }
+
   if (await isRateLimited("directory_suggestions", ipHash)) {
     return json({ error: "rate_limited", message: "Too many submissions. Please try again later." }, 429);
   }
@@ -92,4 +107,43 @@ export async function POST(request: Request) {
   );
 
   return json({ ok: true }, 201);
+}
+
+type Suggestion = ReturnType<typeof suggestionSchema.parse>;
+
+/** Plain-text record of a submission for email delivery, including the consent wording version and time. */
+function submissionText(input: Suggestion, ipHash: string | null): string {
+  const now = new Date().toISOString();
+  const lines = [
+    `Type: ${KIND_LABELS[input.kind]}`,
+    `Business: ${input.businessName}${input.businessSlug ? ` (listing: ${input.businessSlug})` : ""}`,
+    `Website: ${input.website ?? "-"}`,
+    `City/state: ${[input.city, input.state].filter(Boolean).join(", ") || "-"}`,
+    `Submitter's connection: ${input.relationship ?? "not given"}`,
+    `Submitter email: ${input.email ?? "not given"}`,
+    "",
+    "Details:",
+    input.details,
+    "",
+    "Sources:",
+    ...(input.sourceUrls.length ? input.sourceUrls : ["-"]),
+    "",
+    `Review consent: given (wording version ${input.consentVersion}) at ${now}`,
+    input.marketingConsent
+      ? `MARKETING CONSENT: YES - agreed that Compass Accounting and Tax may contact them by email${input.phone ? " or phone" : ""} (wording version ${MARKETING_CONSENT_VERSION}) at ${now}. Phone: ${input.phone ?? "not given"}`
+      : "Marketing consent: NO - do not contact for Compass services.",
+    `IP hash: ${ipHash ?? "-"}`
+  ];
+  return lines.join("\n");
+}
+
+/** Small in-memory limit for email mode (resets when the server restarts). */
+const recent = new Map<string, number[]>();
+function emailRateLimited(ipHash: string | null): boolean {
+  if (!ipHash) return false;
+  const now = Date.now();
+  const hits = (recent.get(ipHash) ?? []).filter((time) => now - time < 60 * 60 * 1000);
+  hits.push(now);
+  recent.set(ipHash, hits);
+  return hits.length > 5;
 }

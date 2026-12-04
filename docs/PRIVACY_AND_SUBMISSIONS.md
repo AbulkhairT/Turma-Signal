@@ -61,3 +61,10 @@ Optional: set `RESEND_API_KEY`, `SUBMISSION_NOTIFY_EMAIL` and `SUBMISSION_FROM_E
 
 Update `/privacy` (`app/privacy/page.tsx`) and bump the consent version constants in `lib/submissions/schemas.ts` if
 any of this changes.
+
+## Running the suggestion form without a database
+
+Set `RESEND_API_KEY`, `SUBMISSION_FROM_EMAIL` and `SUGGESTIONS_INBOX`. Each suggestion is then emailed in full to the
+inbox, with the reply-to set to the submitter's email if given. The email states whether the person agreed to be
+contacted by Compass Accounting and Tax, the consent wording version and the time. Keep these emails as the record
+of consent, and honor any later "stop" request. The express-interest form still needs Supabase.

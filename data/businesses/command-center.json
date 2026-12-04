@@ -1,0 +1,99 @@
+{
+  "slug": "command-center",
+  "name": "Command Center",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Coding environment that helps developers review and understand code written by AI agents.",
+  "description": "Command Center (cc.dev) builds an agentic coding environment that helps developers quickly understand and review code produced by AI agents. It was co-founded by Jimmy Koppel, Nils Eriksson and Almaty-born Raiymbek Yegemberdin, and is based in San Francisco. It has raised a seed round from investors including Nimble Partners.",
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.cc.dev",
+  "publicContact": {
+    "email": "contact@cc.dev",
+    "careersUrl": "https://www.cc.dev/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Raiymbek Yegemberdin",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business lists Command Center among startups from Kazakhstan that entered the US market and names Raiymbek Yegemberdin as founder; a later Digital Business profile says he is from Almaty and now lives in San Francisco.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2025-11-18/startapi-iz-kazahstana-kotorie-uspeshno-vishli-na-rinok-ssha-vot-chem-oni-zanimayutsya/",
+      "title": "Стартапы из Казахстана, которые успешно вышли на рынок США. Вот чем они занимаются",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://digitalbusiness.kz/2026-02-05/molodoy-kazahstanets-popal-v-amerikanskiy-startap-i-stal-dollarovim-millionerom/",
+      "title": "Молодой казахстанец попал в американский стартап и стал долларовым миллионером",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.everydev.ai/developers/command-center-cc-dev",
+      "title": "Command Center (cc.dev)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "category"
+      ],
+      "publisher": "EveryDev.ai"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.cc.dev/",
+      "title": "Command Center",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Command Center"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

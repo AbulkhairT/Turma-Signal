@@ -1,0 +1,92 @@
+{
+  "slug": "call2action-ai",
+  "name": "Call2action.ai",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "logistics"
+  ],
+  "summary": "AI recruiting platform that sources, interviews and onboards CDL drivers for US trucking fleets.",
+  "description": "Call2Action is an AI recruiting platform for the US trucking industry that runs lead generation, AI phone interviews, screening and digital onboarding for CDL drivers and related roles. It was founded by Yersultan Dzhusakinov, who is from Almaty, and is headquartered in Palo Alto, California. It raised a $500,000 pre-seed round led by MOST Ventures.",
+  "stage": "pre-seed",
+  "programs": [
+    "AlchemistX",
+    "Antler"
+  ],
+  "website": "https://call2action.ai",
+  "publicContact": {
+    "email": "hello@call2action.ai",
+    "contactUrl": "https://call2action.ai/support"
+  },
+  "locations": [
+    {
+      "label": "Office",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.44542,
+      "lng": -122.16565,
+      "precision": "address",
+      "address": "320 High St, Palo Alto, CA 94301"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yersultan Dzhusakinov",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business describes Call2Action founder Yersultan Jussakinov as a Kazakh entrepreneur from Almaty.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-07-23/kazakh-entrepreneur-launches-ai-hiring-platform-for-us-trucking-industry-and-raises-500-000/amp/",
+      "title": "Kazakh Entrepreneur Launches AI Hiring Platform for US Trucking Industry and Raises $500,000",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://digitalbusiness.kz/2025-11-18/startapi-iz-kazahstana-kotorie-uspeshno-vishli-na-rinok-ssha-vot-chem-oni-zanimayutsya/",
+      "title": "Стартапы из Казахстана, которые успешно вышли на рынок США. Вот чем они занимаются",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s3",
+      "url": "https://call2action.ai/about",
+      "title": "About Call2Action",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Call2Action"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

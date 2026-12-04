@@ -1,0 +1,88 @@
+{
+  "slug": "wonder",
+  "name": "Wonder",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "design",
+    "ai",
+    "software"
+  ],
+  "summary": "AI-native design tool that generates interfaces and works alongside coding agents.",
+  "description": "Wonder, built by Aquila Labs, Inc., is an AI design tool that generates user interfaces on its own models and integrates with coding agents such as Claude Code and Codex. It was co-founded by Kazakhstani CEO Aibek Yegemberdin and raised a $2M pre-seed round. The team works from San Francisco and Belgrade, Serbia.",
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://wonder.design",
+  "publicContact": {
+    "email": "team@wonder.so",
+    "careersUrl": "https://wonder.design/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Aibek Yegemberdin",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business lists Wonder among startups from Kazakhstan that entered the US market and names Aibek Yegemberdin as co-founder; a separate Digital Business article calls him a Kazakhstani founder.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2025-11-18/startapi-iz-kazahstana-kotorie-uspeshno-vishli-na-rinok-ssha-vot-chem-oni-zanimayutsya/",
+      "title": "Стартапы из Казахстана, которые успешно вышли на рынок США. Вот чем они занимаются",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://digitalbusiness.kz/2025-11-25/kazahstanskiy-startap-wonder-privlek-2-mln/",
+      "title": "Казахстанский стартап Wonder привлек $2 млн",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s3",
+      "url": "https://wonder.design/careers",
+      "title": "Careers | Wonder",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Wonder"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

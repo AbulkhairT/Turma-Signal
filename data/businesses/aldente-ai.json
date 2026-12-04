@@ -1,0 +1,100 @@
+{
+  "slug": "aldente-ai",
+  "name": "Aldente AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "restaurant",
+    "software"
+  ],
+  "summary": "Computer-vision AI that turns restaurant camera footage into order checks and operational insights for chains.",
+  "description": "Aldente AI builds vision AI for restaurant chains, using in-store camera video to verify orders, track guest flow and staff activity, and support refund disputes. It was founded in 2023 by Laura Taganova and Temirlan Ziyatbekov and went through the 500 Global accelerator, later piloting with Panda Express. The company says it is based in Los Angeles.",
+  "founded": 2023,
+  "stage": "seed",
+  "programs": [
+    "500 Global"
+  ],
+  "website": "https://aldenteai.com",
+  "publicContact": {
+    "contactUrl": "https://aldenteai.com/demo"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Los Angeles",
+      "state": "CA",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Laura Taganova",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business lists Aldente AI among startups from Kazakhstan that entered the US market and names Laura Taganova as founder.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Temirlan Ziyatbekov",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business lists Aldente AI among startups from Kazakhstan that entered the US market and names Temirlan Ziyatbekov as founder.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2025-05-26/vishli-na-rinok-ssha-i-preuspeli-podborka-startapov-iz-kazahstana/",
+      "title": "Вышли на рынок США и преуспели! Подборка стартапов из Казахстана",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://aldenteai.com/company",
+      "title": "About us - Aldente AI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Aldente AI"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cbinsights.com/company/aldente-ai",
+      "title": "Aldente AI company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "CB Insights"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -17,10 +17,11 @@
     {
       "city": "New York",
       "state": "NY",
-      "lat": 40.7385,
-      "lng": -73.999,
-      "precision": "neighborhood",
-      "label": "Chelsea"
+      "lat": 40.7379,
+      "lng": -73.99797,
+      "precision": "address",
+      "label": "Chelsea",
+      "address": "149 W 14th St, New York, NY 10011"
     }
   ],
   "workArrangements": [
@@ -58,6 +59,16 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/chama-mama",
+      "title": "Chama Mama - Michelin Guide",
+      "publisher": "Michelin Guide",
+      "accessed": "2026-12-04",
+      "supports": [
         "location"
       ]
     }

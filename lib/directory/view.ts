@@ -35,9 +35,11 @@ export type DirectoryEntry = {
   programs: string[];
   website: string | null;
   founded: number | null;
+  /** Same-origin path to the company's site icon (public/logos), or null to show a monogram. */
+  logo: string | null;
 };
 
-export function toEntry(business: Business): DirectoryEntry {
+export function toEntry(business: Business, logo: string | null = null): DirectoryEntry {
   const countries = Array.from(
     new Set(business.connections.flatMap((connection) => connection.countries))
   ).sort() as CountryCode[];
@@ -75,7 +77,8 @@ export function toEntry(business: Business): DirectoryEntry {
     stage: business.stage ?? null,
     programs: business.programs,
     website: business.website ?? null,
-    founded: business.founded ?? null
+    founded: business.founded ?? null,
+    logo
   };
 }
 

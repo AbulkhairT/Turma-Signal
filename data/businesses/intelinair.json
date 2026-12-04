@@ -22,9 +22,10 @@
       "label": "Headquarters",
       "city": "Indianapolis",
       "state": "IN",
-      "lat": 39.7684,
-      "lng": -86.1581,
-      "precision": "city"
+      "lat": 39.92573,
+      "lng": -86.15812,
+      "precision": "address",
+      "address": "9510 N. Meridian Street, Suite 200, Indianapolis, IN 46260"
     }
   ],
   "workArrangements": [],
@@ -74,6 +75,16 @@
         "category"
       ],
       "publisher": "Business Wire"
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.intelinair.com/contact",
+      "title": "Contact - Intelinair",
+      "publisher": "Intelinair",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

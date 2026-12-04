@@ -29,7 +29,7 @@ export function SelectionPanel({ selection, entriesBySlug, onSelect, top }: Prop
                 className="flex w-full items-center gap-3 rounded-lg px-1 py-2 text-left hover:bg-paper"
                 onClick={() => onSelect({ type: "business", slug: entry.slug })}
               >
-                <Monogram name={entry.name} category={entry.displayCategory} size={32} />
+                <Monogram name={entry.name} category={entry.displayCategory} logo={entry.logo} size={32} />
                 <span className="min-w-0">
                   <span className="block truncate text-sm font-semibold">{entry.name}</span>
                   <span className="block truncate text-xs text-ink-muted">{metaLine(entry)}</span>
@@ -98,7 +98,7 @@ function PanelShell({
     >
       <div className="mb-3 flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
-          {entry && <Monogram name={entry.name} category={entry.displayCategory} size={40} />}
+          {entry && <Monogram name={entry.name} category={entry.displayCategory} logo={entry.logo} size={40} />}
           <div className="min-w-0">
             <h3 className="text-base font-bold leading-tight">{title}</h3>
             {entry && (

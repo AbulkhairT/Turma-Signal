@@ -21,9 +21,10 @@
       "label": "Headquarters",
       "city": "Glendale",
       "state": "CA",
-      "lat": 34.1425,
-      "lng": -118.2551,
-      "precision": "city"
+      "lat": 34.15817,
+      "lng": -118.25445,
+      "precision": "address",
+      "address": "800 N. Brand Blvd., Suite 100, Glendale, CA 91203"
     }
   ],
   "workArrangements": [],
@@ -52,6 +53,16 @@
         "existence"
       ],
       "publisher": "USC Dornsife"
+    },
+    {
+      "id": "address-source",
+      "url": "https://stockanalysis.com/stocks/ttan/company/",
+      "title": "ServiceTitan (TTAN) Company Profile",
+      "publisher": "Stock Analysis",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

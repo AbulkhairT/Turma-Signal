@@ -20,10 +20,11 @@
     {
       "city": "Mountain View",
       "state": "CA",
-      "lat": 37.422,
-      "lng": -122.0841,
-      "precision": "city",
-      "label": "Googleplex"
+      "lat": 37.42312,
+      "lng": -122.08352,
+      "precision": "address",
+      "label": "Googleplex",
+      "address": "1600 Amphitheatre Parkway, Mountain View, CA 94043"
     }
   ],
   "workArrangements": [],
@@ -59,6 +60,16 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://policies.google.com/terms",
+      "title": "Google Terms of Service",
+      "publisher": "Google",
+      "accessed": "2026-12-04",
+      "supports": [
         "location"
       ]
     }

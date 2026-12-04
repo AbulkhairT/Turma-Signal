@@ -18,10 +18,11 @@
     {
       "city": "Broomfield",
       "state": "CO",
-      "lat": 39.9205,
-      "lng": -105.0867,
-      "precision": "city",
-      "label": "Headquarters"
+      "lat": 39.9179,
+      "lng": -105.10457,
+      "precision": "address",
+      "label": "Headquarters",
+      "address": "105 Edgeview Drive, Suite 425, Broomfield, CO 80021"
     }
   ],
   "workArrangements": [],

@@ -19,9 +19,10 @@
       "label": "Headquarters",
       "city": "Emeryville",
       "state": "CA",
-      "lat": 37.8313,
-      "lng": -122.2852,
-      "precision": "city"
+      "lat": 37.83562,
+      "lng": -122.27598,
+      "precision": "address",
+      "address": "1001 46th Street, Emeryville, CA 94608"
     }
   ],
   "workArrangements": [],

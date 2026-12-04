@@ -19,10 +19,11 @@
     {
       "city": "Charlotte",
       "state": "NC",
-      "lat": 35.2271,
-      "lng": -80.8431,
-      "precision": "city",
-      "label": "US headquarters"
+      "lat": 35.13694,
+      "lng": -80.96885,
+      "precision": "address",
+      "label": "US headquarters",
+      "address": "11025 Westlake Dr, Charlotte, NC 28273"
     }
   ],
   "workArrangements": [],
@@ -70,6 +71,16 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.printful.com/about",
+      "title": "About Printful",
+      "publisher": "Printful",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

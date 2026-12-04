@@ -19,10 +19,11 @@
     {
       "city": "Menlo Park",
       "state": "CA",
-      "lat": 37.453,
-      "lng": -122.1817,
-      "precision": "city",
-      "label": "Corporate address"
+      "lat": 37.48183,
+      "lng": -122.16357,
+      "precision": "address",
+      "label": "Corporate address",
+      "address": "1 Meta Way, Menlo Park, CA 94025"
     }
   ],
   "workArrangements": [],
@@ -82,6 +83,16 @@
         "category"
       ],
       "note": "Records the 2014 acquisition by Meta."
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.whatsapp.com/legal/terms-of-service",
+      "title": "WhatsApp Terms of Service",
+      "publisher": "WhatsApp LLC",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

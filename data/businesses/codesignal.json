@@ -22,9 +22,10 @@
       "label": "Headquarters",
       "city": "San Francisco",
       "state": "CA",
-      "lat": 37.7749,
-      "lng": -122.4194,
-      "precision": "city"
+      "lat": 37.79302,
+      "lng": -122.39903,
+      "precision": "address",
+      "address": "201 California St, Suite 1240, San Francisco, CA 94111"
     }
   ],
   "workArrangements": [],
@@ -75,6 +76,16 @@
         "category"
       ],
       "publisher": "CNBC"
+    },
+    {
+      "id": "address-source",
+      "url": "https://builtinsf.com/company/codesignal",
+      "title": "CodeSignal | Built In SF",
+      "publisher": "Built In",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

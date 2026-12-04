@@ -17,10 +17,11 @@
     {
       "city": "Philadelphia",
       "state": "PA",
-      "lat": 40.096,
-      "lng": -75.026,
-      "precision": "neighborhood",
-      "label": "Northeast Philadelphia"
+      "lat": 40.11961,
+      "lng": -75.0175,
+      "precision": "address",
+      "label": "Northeast Philadelphia",
+      "address": "11749 Bustleton Ave, Philadelphia, PA"
     }
   ],
   "workArrangements": [
@@ -50,6 +51,16 @@
         "connection",
         "location",
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://inquirer.com/food/craig-laban/georgian-bakery-cafe-review-philadelphia-20190315.html",
+      "title": "Georgian Bakery & Café review: A voyage to the hearth-baked wonders of Georgia in Northeast Philly",
+      "publisher": "The Philadelphia Inquirer",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

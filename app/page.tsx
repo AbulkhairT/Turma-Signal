@@ -2,14 +2,14 @@ import Link from "next/link";
 import { Explorer } from "@/components/explorer";
 import { CATEGORY_INFO } from "@/lib/directory/categories";
 import { COUNTRIES } from "@/lib/directory/countries";
-import { getPublishedBusinesses } from "@/lib/directory/data";
+import { getPublishedBusinesses, logoFor } from "@/lib/directory/data";
 import { getBaseMapPaths } from "@/lib/directory/geo";
 import { toEntry } from "@/lib/directory/view";
 import { getMapStyleUrl } from "@/lib/map-config";
 import { site } from "@/lib/site";
 
 export default function HomePage() {
-  const entries = getPublishedBusinesses().map(toEntry);
+  const entries = getPublishedBusinesses().map((business) => toEntry(business, logoFor(business.slug)));
   const base = getBaseMapPaths();
 
   const countryCount = new Set(entries.flatMap((entry) => entry.countries)).size;

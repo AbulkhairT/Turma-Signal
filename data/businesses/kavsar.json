@@ -16,10 +16,11 @@
     {
       "city": "Pittsburgh",
       "state": "PA",
-      "lat": 40.431,
-      "lng": -80.014,
-      "precision": "neighborhood",
-      "label": "Mt. Washington"
+      "lat": 40.4288,
+      "lng": -80.00765,
+      "precision": "address",
+      "label": "Mt. Washington",
+      "address": "16 Southern Ave, Pittsburgh, PA"
     }
   ],
   "workArrangements": [
@@ -60,6 +61,16 @@
         "connection",
         "location",
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.pittsburghmagazine.com/review-kavsar-uzbek-halal-restaurant/",
+      "title": "Review: Kavsar Uzbek Halal Restaurant",
+      "publisher": "Pittsburgh Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

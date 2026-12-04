@@ -16,10 +16,11 @@
     {
       "city": "Pittsburgh",
       "state": "PA",
-      "lat": 40.441,
-      "lng": -80.034,
-      "precision": "neighborhood",
-      "label": "West End"
+      "lat": 40.44153,
+      "lng": -80.0333,
+      "precision": "address",
+      "label": "West End",
+      "address": "410 S Main St, Pittsburgh, PA 15220"
     }
   ],
   "workArrangements": [
@@ -58,6 +59,16 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.publicsource.org/pittsburgh-meal-map-chaykhana-west-end/",
+      "title": "Pittsburgh meal map: Chaykhana, West End",
+      "publisher": "PublicSource",
+      "accessed": "2026-12-04",
+      "supports": [
         "location"
       ]
     }

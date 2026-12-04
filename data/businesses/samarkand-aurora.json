@@ -17,9 +17,10 @@
     {
       "city": "Aurora",
       "state": "CO",
-      "lat": 39.7294,
-      "lng": -104.8319,
-      "precision": "city"
+      "lat": 39.66058,
+      "lng": -104.85503,
+      "precision": "neighborhood",
+      "address": "1842 South Parker Road, Aurora, CO"
     }
   ],
   "workArrangements": [

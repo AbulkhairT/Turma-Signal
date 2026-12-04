@@ -14,12 +14,13 @@
   "publicContact": {},
   "locations": [
     {
-      "city": "New York",
+      "city": "Rego Park (Queens)",
       "state": "NY",
-      "lat": 40.7262,
-      "lng": -73.8604,
-      "precision": "neighborhood",
-      "label": "Rego Park, Queens"
+      "lat": 40.73111,
+      "lng": -73.86034,
+      "precision": "address",
+      "label": "Rego Park, Queens",
+      "address": "97-26 63rd Rd, Rego Park, NY 11374"
     }
   ],
   "workArrangements": [
@@ -59,6 +60,16 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.timeout.com/newyork/restaurants/marani-restaurant",
+      "title": "Marani Restaurant",
+      "publisher": "Time Out New York",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

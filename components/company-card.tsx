@@ -16,7 +16,29 @@ type Props = {
   layout?: "rail" | "list";
 };
 
-export function Monogram({ name, category, size = 44 }: { name: string; category: DirectoryEntry["displayCategory"]; size?: number }) {
+export function Monogram({
+  name,
+  category,
+  logo = null,
+  size = 44
+}: {
+  name: string;
+  category: DirectoryEntry["displayCategory"];
+  logo?: string | null;
+  size?: number;
+}) {
+  if (logo) {
+    return (
+      <span
+        aria-hidden="true"
+        className="grid shrink-0 place-items-center overflow-hidden rounded-xl border border-slate-200 bg-white"
+        style={{ width: size, height: size }}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element -- small same-origin icon */}
+        <img src={logo} alt="" width={size} height={size} className="h-[72%] w-[72%] object-contain" loading="lazy" />
+      </span>
+    );
+  }
   const initials = name
     .replace(/[^\p{L}\p{N}\s]/gu, " ")
     .split(/\s+/)
@@ -66,7 +88,7 @@ export function CompanyCard({ entry, selected, onLocate, onHover, layout = "rail
         aria-label={`Show ${entry.name} on the map`}
       >
         <div className="flex items-center gap-3">
-          <Monogram name={entry.name} category={entry.displayCategory} />
+          <Monogram name={entry.name} category={entry.displayCategory} logo={entry.logo} />
           <div className="min-w-0">
             <h3 className="truncate text-base font-bold leading-tight">{entry.name}</h3>
             <p className="truncate text-xs text-ink-muted">{metaLine(entry)}</p>

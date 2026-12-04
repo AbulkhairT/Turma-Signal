@@ -7,7 +7,7 @@ import { CheckedOn } from "@/components/freshness";
 import { CATEGORY_INFO, displayCategory } from "@/lib/directory/categories";
 import { countryFlag, countryName } from "@/lib/directory/countries";
 import { Monogram } from "@/components/company-card";
-import { getPublishedBusiness, getPublishedBusinesses } from "@/lib/directory/data";
+import { getPublishedBusiness, getPublishedBusinesses, logoFor } from "@/lib/directory/data";
 import { formatDate, hostname } from "@/lib/directory/format";
 import { industryLabel } from "@/lib/directory/industries";
 import { STAGE_LABELS, WORK_ARRANGEMENT_LABELS } from "@/lib/directory/schema";
@@ -69,7 +69,7 @@ export default async function BusinessPage({ params }: PageProps) {
           ))}
         </div>
         <div className="flex items-center gap-4">
-          <Monogram name={business.name} category={category} size={64} />
+          <Monogram name={business.name} category={category} logo={logoFor(business.slug)} size={64} />
           <h1 className="text-4xl font-bold sm:text-5xl">{business.name}</h1>
         </div>
         {business.formerNames.length > 0 && (

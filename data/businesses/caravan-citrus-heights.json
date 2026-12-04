@@ -16,9 +16,10 @@
     {
       "city": "Citrus Heights",
       "state": "CA",
-      "lat": 38.7071,
-      "lng": -121.2811,
-      "precision": "city"
+      "lat": 38.70764,
+      "lng": -121.2717,
+      "precision": "address",
+      "address": "7800 Sunrise Blvd, Citrus Heights, CA"
     }
   ],
   "workArrangements": [
@@ -61,6 +62,16 @@
         "existence"
       ],
       "note": "Names the owners Farhod and Aziza Soatov."
+    },
+    {
+      "id": "address-source",
+      "url": "https://citrusheightssentinel.com/2023/07/11/uzbek-cuisine-to-open-in-citrus-heights/",
+      "title": "Uzbek cuisine to open in Citrus Heights",
+      "publisher": "Citrus Heights Sentinel",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

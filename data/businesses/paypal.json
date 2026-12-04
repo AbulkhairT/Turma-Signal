@@ -17,10 +17,11 @@
     {
       "city": "San Jose",
       "state": "CA",
-      "lat": 37.3382,
-      "lng": -121.8863,
-      "precision": "city",
-      "label": "Headquarters"
+      "lat": 37.3778,
+      "lng": -121.92168,
+      "precision": "address",
+      "label": "Headquarters",
+      "address": "2211 N 1st St, San Jose, CA 95131"
     }
   ],
   "workArrangements": [],
@@ -66,6 +67,16 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.paypal.com/us/smarthelp/contact-us",
+      "title": "Contact Us",
+      "publisher": "PayPal",
+      "accessed": "2026-12-04",
+      "supports": [
         "location"
       ]
     }

@@ -19,10 +19,11 @@
     {
       "city": "Austin",
       "state": "TX",
-      "lat": 30.2672,
-      "lng": -97.7431,
-      "precision": "city",
-      "label": "Principal executive office"
+      "lat": 30.27049,
+      "lng": -97.74028,
+      "precision": "address",
+      "label": "Principal executive office",
+      "address": "206 E. 9th Street, Suite 1400, Austin, TX 78701"
     }
   ],
   "workArrangements": [
@@ -62,6 +63,16 @@
       "supports": [
         "location",
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm",
+      "title": "CrowdStrike Holdings, Inc. Form 10-K FY2026",
+      "publisher": "U.S. SEC (EDGAR)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

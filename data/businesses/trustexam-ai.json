@@ -26,9 +26,10 @@
       "label": "Headquarters",
       "city": "Palo Alto",
       "state": "CA",
-      "lat": 37.4419,
-      "lng": -122.143,
-      "precision": "city"
+      "lat": 37.44542,
+      "lng": -122.16565,
+      "precision": "address",
+      "address": "320 High St, Palo Alto, CA 94301"
     }
   ],
   "workArrangements": [],

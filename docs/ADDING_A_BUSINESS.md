@@ -82,3 +82,13 @@ Submissions from `/suggest` land in the private `directory_suggestions` table in
    `reviewer_notes`.
 4. Removal requests from a listed business or a named person should be honoured promptly unless there is a strong
    public-interest reason not to; when in doubt, remove.
+
+## Logos and map position
+
+- Run `node scripts/fetch-logos.mjs` after adding a record. It saves the site's own icon to `public/logos/<slug>.png`
+  (same origin, so visitors' browsers never contact a logo service). With no usable icon, the map shows initials.
+  A company can ask for its logo to be changed or removed through the suggestion form; delete the file to remove it.
+- Prefer `precision: "address"` with the street address the business itself publishes (contact page, SEC filing,
+  its own listing). Never use a home address, a registered-agent address or a virtual-mailbox suite.
+  Add the page that shows the address as a source with `"supports": ["location"]`.
+- `public/us-mask.geojson` (from `node scripts/make-us-mask.mjs`) greys out everything outside the United States.

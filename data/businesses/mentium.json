@@ -20,9 +20,10 @@
       "label": "Headquarters",
       "city": "Austin",
       "state": "TX",
-      "lat": 30.2672,
-      "lng": -97.7431,
-      "precision": "city"
+      "lat": 30.26814,
+      "lng": -97.74286,
+      "precision": "address",
+      "address": "600 Congress Avenue, Austin, TX"
     }
   ],
   "workArrangements": [],
@@ -73,6 +74,16 @@
         "existence"
       ],
       "publisher": "FreightWaves"
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.cbinsights.com/company/mentium",
+      "title": "Mentium",
+      "publisher": "CB Insights",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

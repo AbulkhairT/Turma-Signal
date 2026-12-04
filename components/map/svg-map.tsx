@@ -34,7 +34,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
   const zoom = base.width / view.w;
   const unit = view.w / base.width; // map units per base pixel at this zoom
 
-  const markers = useMemo(() => clusterPoints(entries, 16 * unit), [entries, unit]);
+  const markers = useMemo(() => clusterPoints(entries, 30 * unit), [entries, unit]);
   const hiddenCount = entries.filter((entry) => entry.points.every((point) => point.x === null)).length;
 
   const selectedSlugs = useMemo(() => {
@@ -115,7 +115,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
           const isSelected = marker.slugs.some((slug) => selectedSlugs.has(slug));
           const isHighlighted = highlightedSlug !== null && marker.slugs.includes(highlightedSlug);
           const color = single ? CATEGORY_COLORS[marker.entries[0]!.displayCategory] : "#0B1324";
-          const radius = (single ? 9 : 12 + Math.min(marker.slugs.length, 20) * 0.5) * unit;
+          const radius = (single ? 17 : 12 + Math.min(marker.slugs.length, 20) * 0.5) * unit;
           const label = single
             ? `${marker.entries[0]!.name}, ${marker.label}`
             : `${marker.slugs.length} businesses near ${marker.label}`;
@@ -148,14 +148,11 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
                 strokeWidth={2 * unit}
                 style={{ opacity: isSelected || isHighlighted ? 1 : undefined }}
               />
-              <circle
-                cx={marker.x}
-                cy={marker.y}
-                r={isHighlighted ? radius * 1.2 : radius}
-                fill={color}
-                stroke="#FFFFFF"
-                strokeWidth={2 * unit}
-              />
+              {single ? (
+                <LogoTile entry={marker.entries[0]!} x={marker.x} y={marker.y} size={(isHighlighted ? 34 : 30) * unit} unit={unit} />
+              ) : (
+                <circle cx={marker.x} cy={marker.y} r={isHighlighted ? radius * 1.2 : radius} fill={color} stroke="#FFFFFF" strokeWidth={2 * unit} />
+              )}
               {!single && (
                 <text
                   x={marker.x}
@@ -248,4 +245,28 @@ function clusterPoints(entries: DirectoryEntry[], radius: number): Marker[] {
       spread
     };
   });
+}
+
+function LogoTile({ entry, x, y, size, unit }: { entry: DirectoryEntry; x: number; y: number; size: number; unit: number }) {
+  const color = CATEGORY_COLORS[entry.displayCategory];
+  const half = size / 2;
+  const initials = entry.name
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0]!.toUpperCase())
+    .join("");
+  return (
+    <g>
+      <rect x={x - half} y={y - half} width={size} height={size} rx={size * 0.25} fill={entry.logo ? "#FFFFFF" : color} stroke={color} strokeWidth={2.2 * unit} />
+      {entry.logo ? (
+        <image href={entry.logo} x={x - size * 0.32} y={y - size * 0.32} width={size * 0.64} height={size * 0.64} preserveAspectRatio="xMidYMid meet" />
+      ) : (
+        <text x={x} y={y} dy="0.36em" textAnchor="middle" fontSize={size * 0.38} fontWeight={700} fill="#FFFFFF" pointerEvents="none">
+          {initials}
+        </text>
+      )}
+    </g>
+  );
 }

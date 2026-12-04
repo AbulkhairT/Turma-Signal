@@ -18,10 +18,11 @@
     {
       "city": "San Francisco",
       "state": "CA",
-      "lat": 37.7749,
-      "lng": -122.4194,
-      "precision": "city",
-      "label": "Headquarters"
+      "lat": 37.79262,
+      "lng": -122.40506,
+      "precision": "address",
+      "label": "Headquarters",
+      "address": "650 California Street, San Francisco, CA 94108"
     }
   ],
   "workArrangements": [],
@@ -67,6 +68,16 @@
       "url": "https://www.wikiwand.com/en/Max_Levchin",
       "title": "Max Levchin",
       "publisher": "Wikiwand (Wikipedia)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://investors.affirm.com/static-files/07dafc6f-74b5-49cf-af53-65d5dce742f3",
+      "title": "Affirm Holdings, Inc. Form 10-K (fiscal year ended June 30, 2025)",
+      "publisher": "Affirm Investor Relations",
       "accessed": "2026-12-04",
       "supports": [
         "location"

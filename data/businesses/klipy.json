@@ -21,9 +21,10 @@
       "label": "Headquarters",
       "city": "San Francisco",
       "state": "CA",
-      "lat": 37.7749,
-      "lng": -122.4194,
-      "precision": "city"
+      "lat": 37.79385,
+      "lng": -122.40305,
+      "precision": "address",
+      "address": "505 Montgomery St, Suite 1100, San Francisco, CA 94111"
     }
   ],
   "workArrangements": [],
@@ -75,6 +76,16 @@
         "category"
       ],
       "publisher": "KLIPY"
+    },
+    {
+      "id": "address-source",
+      "url": "https://klipy.com",
+      "title": "KLIPY",
+      "publisher": "KLIPY",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

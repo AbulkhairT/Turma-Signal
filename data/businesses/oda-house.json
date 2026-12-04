@@ -17,10 +17,11 @@
     {
       "city": "New York",
       "state": "NY",
-      "lat": 40.7243,
-      "lng": -73.981,
-      "precision": "neighborhood",
-      "label": "East Village"
+      "lat": 40.72386,
+      "lng": -73.98219,
+      "precision": "address",
+      "label": "East Village",
+      "address": "76 Avenue B, New York, NY 10009"
     }
   ],
   "workArrangements": [
@@ -50,6 +51,16 @@
         "connection",
         "location",
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.timeout.com/newyork/restaurants/oda-house",
+      "title": "Oda House",
+      "publisher": "Time Out New York",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

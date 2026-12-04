@@ -18,10 +18,11 @@
     {
       "city": "Berkeley",
       "state": "CA",
-      "lat": 37.8715,
-      "lng": -122.273,
-      "precision": "city",
-      "label": "Headquarters"
+      "lat": 37.87025,
+      "lng": -122.26806,
+      "precision": "address",
+      "label": "Headquarters",
+      "address": "2150 Shattuck Ave, Penthouse 1300, Berkeley, CA 94704"
     }
   ],
   "workArrangements": [],
@@ -83,6 +84,16 @@
       "supports": [
         "location",
         "category"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://krisp.ai/privacy-policy/",
+      "title": "Krisp Privacy Policy",
+      "publisher": "Krisp Technologies, Inc.",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

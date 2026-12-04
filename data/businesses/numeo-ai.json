@@ -1,0 +1,91 @@
+{
+  "slug": "numeo-ai",
+  "name": "Numeo.ai",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "logistics",
+    "software"
+  ],
+  "summary": "AI dispatcher co-pilot that automates load booking and broker communication for US trucking carriers.",
+  "description": "Numeo builds an AI assistant for freight dispatch that helps US trucking companies find loads, negotiate with brokers and handle routine dispatch work. It was co-founded by CEO Akmal Paiziev, a Tashkent-born serial entrepreneur who previously built Express24 (acquired by Yandex) and MyTaxi, together with CTO Beka Kodirov and COO Otabek Yusupov. The company grew out of Paiziev's Stanford executive studies after his 2024 move to the US, is based in Palo Alto, California, and has raised about $2.7 million with NFX as an investor.",
+  "programs": [],
+  "website": "https://numeo.ai",
+  "publicContact": {
+    "contactUrl": "https://numeo.ai/contact",
+    "careersUrl": "https://numeo.ai/careers"
+  },
+  "locations": [
+    {
+      "label": "Office",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.40673,
+      "lng": -122.15556,
+      "precision": "address",
+      "address": "1881 Page Mill Rd, Palo Alto, CA"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Akmal Paiziev",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Digital Business profiles him as an IT entrepreneur from Tashkent who launched Numeo in the US, and The Tech says he is originally from Uzbekistan and moved to the US in 2024.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2025-10-30/an-it-entrepreneur-from-tashkent-launched-a-startup-in-the-usa-and-has-already-raised-2-7-million/",
+      "title": "An IT Entrepreneur from Tashkent Launched a Startup in the USA and Has Already Raised $2.7 Million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://the-tech.media/en/articles/how-an-entrepreneur-from-uzbekistan-sold-his-company-to-yandex-and-created-an-ai-startup-in-the-us",
+      "title": "How an entrepreneur from Uzbekistan sold his company to Yandex and created an AI startup in the US",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s3",
+      "url": "https://numeo.ai/about",
+      "title": "About Numeo",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Numeo"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

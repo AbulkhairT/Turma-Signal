@@ -4,25 +4,100 @@
   "formerNames": [],
   "category": "smb",
   "storefront": true,
-  "industries": ["restaurant", "food-and-drink"],
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
   "summary": "Central Asian and Uzbek restaurant in Sheepshead Bay, Brooklyn, known for kebabs and Silk Road dishes.",
   "description": "Nargis Cafe serves Uzbek and wider Central Asian cooking, including kebabs, dumplings and house-baked bread, in the Sheepshead Bay neighborhood of Brooklyn. It has been reviewed by local outlets and featured in national media. Confirm the current address on the restaurant's website before visiting.",
   "website": "https://nargiscafe.com",
   "publicContact": {},
   "locations": [
-    { "label": "Sheepshead Bay, Brooklyn", "city": "New York", "state": "NY", "lat": 40.5862, "lng": -73.954, "precision": "neighborhood" }
+    {
+      "label": "Sheepshead Bay, Brooklyn",
+      "city": "Brooklyn",
+      "state": "NY",
+      "lat": 40.58657,
+      "lng": -73.9523,
+      "precision": "address",
+      "address": "1655 Sheepshead Bay Road, Brooklyn, NY 11235"
+    }
   ],
-  "workArrangements": ["on_site"],
+  "workArrangements": [
+    "on_site"
+  ],
   "connections": [
-    { "person": "Boris Bangiyev", "role": "owner", "countries": ["UZ"], "basis": "A 2014 press release issued for the restaurant and a 2014 food review both describe the owner and head chef as born in Uzbekistan.", "sourceIds": ["prweb-2014", "review-2014"] }
+    {
+      "person": "Boris Bangiyev",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "A 2014 press release issued for the restaurant and a 2014 food review both describe the owner and head chef as born in Uzbekistan.",
+      "sourceIds": [
+        "prweb-2014",
+        "review-2014"
+      ]
+    }
   ],
   "sources": [
-    { "id": "official-site", "url": "https://nargiscafe.com/?p=20", "title": "About Nargis Cafe", "publisher": "Nargis Cafe", "accessed": "2026-12-04", "supports": ["existence", "location"] },
-    { "id": "prweb-2014", "url": "https://www.prweb.com/releases/2014/06/prweb11933085.htm", "title": "New York Times Calls Brooklyn's Restaurant The Ever-Expanding Uzbek Flower", "publisher": "PRWeb (press release)", "accessed": "2026-12-04", "supports": ["connection", "location"] },
-    { "id": "review-2014", "url": "https://www.ijustwanttoeat.com/post/2014/9/3/nargis-cafe-in-brooklyn-ny", "title": "Nargis Café in Brooklyn, NY", "publisher": "I Just Want To Eat", "accessed": "2026-12-04", "supports": ["connection"] },
-    { "id": "brooklyn-reporter", "url": "https://brooklynreporter.com/2017/11/dining-nargis-offers-culinary-oasis-silk-road", "title": "DINING OUT: Nargis offers a culinary oasis on the Silk Road", "publisher": "Brooklyn Reporter", "accessed": "2026-12-04", "supports": ["existence", "category"] }
+    {
+      "id": "official-site",
+      "url": "https://nargiscafe.com/?p=20",
+      "title": "About Nargis Cafe",
+      "publisher": "Nargis Cafe",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "prweb-2014",
+      "url": "https://www.prweb.com/releases/2014/06/prweb11933085.htm",
+      "title": "New York Times Calls Brooklyn's Restaurant The Ever-Expanding Uzbek Flower",
+      "publisher": "PRWeb (press release)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "review-2014",
+      "url": "https://www.ijustwanttoeat.com/post/2014/9/3/nargis-cafe-in-brooklyn-ny",
+      "title": "Nargis Café in Brooklyn, NY",
+      "publisher": "I Just Want To Eat",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "brooklyn-reporter",
+      "url": "https://brooklynreporter.com/2017/11/dining-nargis-offers-culinary-oasis-silk-road",
+      "title": "DINING OUT: Nargis offers a culinary oasis on the Silk Road",
+      "publisher": "Brooklyn Reporter",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://nargiscafe.com",
+      "title": "Nargis Cafe",
+      "publisher": "Nargis Cafe",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
   ],
-  "hiring": { "status": "unknown" },
+  "hiring": {
+    "status": "unknown"
+  },
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",

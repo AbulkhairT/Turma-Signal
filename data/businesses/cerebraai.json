@@ -24,9 +24,10 @@
       "label": "Headquarters",
       "city": "Palo Alto",
       "state": "CA",
-      "lat": 37.4419,
-      "lng": -122.143,
-      "precision": "city"
+      "lat": 37.44542,
+      "lng": -122.16565,
+      "precision": "address",
+      "address": "320 High Street, Palo Alto, CA 94301"
     }
   ],
   "workArrangements": [],
@@ -77,6 +78,16 @@
         "existence"
       ],
       "publisher": "CerebraAI"
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.cerebraai.ai",
+      "title": "CerebraAI",
+      "publisher": "CerebraAI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

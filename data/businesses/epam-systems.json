@@ -19,10 +19,11 @@
     {
       "city": "Newtown",
       "state": "PA",
-      "lat": 40.229,
-      "lng": -74.9368,
-      "precision": "city",
-      "label": "Headquarters"
+      "lat": 40.22358,
+      "lng": -74.90466,
+      "precision": "address",
+      "label": "Headquarters",
+      "address": "41 University Drive, Suite 202, Newtown, PA 18940"
     }
   ],
   "workArrangements": [],
@@ -72,6 +73,16 @@
         "existence",
         "location",
         "category"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.sec.gov/Archives/edgar/data/1352010/000135201024000008/epam-20231231.htm",
+      "title": "EPAM Systems, Inc. Form 10-K FY2023",
+      "publisher": "U.S. SEC (EDGAR)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

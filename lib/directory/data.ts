@@ -67,3 +67,8 @@ export function getPublishedBusinesses(): Business[] {
 export function getPublishedBusiness(slug: string): Business | undefined {
   return getPublishedBusinesses().find((business) => business.slug === slug);
 }
+
+/** Path of the downloaded logo for a business (see scripts/fetch-logos.mjs), or null. */
+export function logoFor(slug: string): string | null {
+  return fs.existsSync(path.join(process.cwd(), "public", "logos", `${slug}.png`)) ? `/logos/${slug}.png` : null;
+}

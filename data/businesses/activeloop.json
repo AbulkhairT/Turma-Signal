@@ -23,11 +23,12 @@
   "locations": [
     {
       "label": "Headquarters",
-      "city": "San Francisco",
+      "city": "Mountain View",
       "state": "CA",
-      "lat": 37.7749,
-      "lng": -122.4194,
-      "precision": "city"
+      "lat": 37.39391,
+      "lng": -122.07901,
+      "precision": "address",
+      "address": "196 Castro St, Mountain View, CA 94041"
     }
   ],
   "workArrangements": [],
@@ -76,6 +77,16 @@
         "existence"
       ],
       "publisher": "Tech News Armenia"
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.activeloop.ai/contact/",
+      "title": "Contact Us",
+      "publisher": "Activeloop",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

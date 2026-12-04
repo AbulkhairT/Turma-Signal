@@ -15,12 +15,13 @@
   "publicContact": {},
   "locations": [
     {
-      "city": "New York",
+      "city": "Rego Park (Queens)",
       "state": "NY",
-      "lat": 40.7282,
-      "lng": -73.8615,
-      "precision": "neighborhood",
-      "label": "Queens"
+      "lat": 40.72668,
+      "lng": -73.87053,
+      "precision": "address",
+      "label": "Queens",
+      "address": "62-16 Woodhaven Blvd, Rego Park, NY 11374"
     }
   ],
   "workArrangements": [

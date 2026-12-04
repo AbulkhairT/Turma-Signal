@@ -20,9 +20,10 @@
       "label": "Headquarters",
       "city": "San Francisco",
       "state": "CA",
-      "lat": 37.7749,
-      "lng": -122.4194,
-      "precision": "city"
+      "lat": 37.77675,
+      "lng": -122.41751,
+      "precision": "address",
+      "address": "1390 Market St, San Francisco, CA 94103"
     }
   ],
   "workArrangements": [],
@@ -73,6 +74,16 @@
         "category"
       ],
       "publisher": "Y Combinator"
+    },
+    {
+      "id": "address-source",
+      "url": "https://www.builtinsf.com/company/farel-inc-farelio",
+      "title": "Farel Inc (farel.io)",
+      "publisher": "Built In SF",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

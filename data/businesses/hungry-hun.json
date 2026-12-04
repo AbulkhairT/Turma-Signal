@@ -16,10 +16,11 @@
     {
       "city": "Kalispell",
       "state": "MT",
-      "lat": 48.1966,
-      "lng": -114.3127,
-      "precision": "neighborhood",
-      "label": "Kalispell Center Mall"
+      "lat": 48.2005,
+      "lng": -114.31453,
+      "precision": "address",
+      "label": "Kalispell Center Mall",
+      "address": "20 N Main St, Kalispell, MT 59901"
     }
   ],
   "workArrangements": [
@@ -60,6 +61,16 @@
         "connection",
         "location",
         "existence"
+      ]
+    },
+    {
+      "id": "address-source",
+      "url": "https://phoenix.aws.mapquest.com/us/montana/hungry-hun-kalispell-543133864",
+      "title": "Hungry Hun-Kalispell",
+      "publisher": "MapQuest",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
       ]
     }
   ],

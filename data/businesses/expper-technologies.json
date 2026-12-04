@@ -24,9 +24,10 @@
       "label": "Headquarters",
       "city": "Glendale",
       "state": "CA",
-      "lat": 34.1425,
-      "lng": -118.2551,
-      "precision": "city"
+      "lat": 34.12397,
+      "lng": -118.25658,
+      "precision": "address",
+      "address": "326 Mira Loma Ave, Glendale, CA 91204"
     }
   ],
   "workArrangements": [],
@@ -88,6 +89,16 @@
         "existence"
       ],
       "publisher": "Expper Technologies"
+    },
+    {
+      "id": "address-source",
+      "url": "https://robinrobot.com",
+      "title": "Robin the Robot",
+      "publisher": "Expper Technologies",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
     }
   ],
   "hiring": {

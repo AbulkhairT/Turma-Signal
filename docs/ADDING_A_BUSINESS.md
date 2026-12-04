@@ -91,4 +91,3 @@ Submissions from `/suggest` land in the private `directory_suggestions` table in
 - Prefer `precision: "address"` with the street address the business itself publishes (contact page, SEC filing,
   its own listing). Never use a home address, a registered-agent address or a virtual-mailbox suite.
   Add the page that shows the address as a source with `"supports": ["location"]`.
-- `public/us-mask.geojson` (from `node scripts/make-us-mask.mjs`) greys out everything outside the United States.

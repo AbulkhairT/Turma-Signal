@@ -84,3 +84,8 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* Space behind the globe: a soft daylight gradient instead of flat grey. */
+.map-space {
+  background: radial-gradient(120% 90% at 50% 45%, #F4F8FD 0%, #E3EEF9 45%, #C9DCF1 100%);
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "askalem",
+  "name": "askAlem",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "ai"
+  ],
+  "summary": "Payment infrastructure that lets AI agents handle invoices and payments within preset controls.",
+  "description": "Alem (askAlem) builds finance infrastructure for agentic commerce, starting with invoice, approval and payment-matching tools and giving AI agents controlled wallets. It was founded by Dinara Abdizhaparova, who comes from a village in Kazakhstan's Zhambyl region and previously worked at fintechs in Central Asia. Digital Business reports the startup is based in San Francisco and received early backing from Antler.",
+  "programs": [
+    "Antler"
+  ],
+  "website": "https://askalem.com",
+  "publicContact": {
+    "contactUrl": "https://askalem.com/#contact"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dinara Abdizhaparova",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business describes her as a Kazakhstani from Bauyrzhan Momyshuly village in Zhambyl region who left a corporate career to build a startup in the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2025-04-03/kazahstanka-otkazalas-ot-uspeshnoy-kareri-v-nayme-chtobi-delat-startap-v-ssha-vot-ee-istoriya/amp/",
+      "title": "Казахстанка отказалась от успешной карьеры в найме, чтобы делать стартап в США",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://askalem.com",
+      "title": "Alem",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Alem"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

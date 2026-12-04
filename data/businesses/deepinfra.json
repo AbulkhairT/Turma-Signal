@@ -1,0 +1,99 @@
+{
+  "slug": "deepinfra",
+  "name": "DeepInfra",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Inference cloud that lets developers run open-source and custom AI models in production via simple APIs.",
+  "description": "DeepInfra operates GPU infrastructure across US data centers and offers APIs for serving AI models at scale. It was founded in 2022 by Nikola Borisov, Georgios Papoutsis and Kazakhstani engineer Yessenzhar Kanapin, who previously built backend systems at the messaging app imo. The Palo Alto, California company raised a $107 million Series B in 2026 co-led by 500 Global.",
+  "founded": 2022,
+  "stage": "series-b",
+  "programs": [],
+  "website": "https://deepinfra.com",
+  "publicContact": {
+    "contactUrl": "https://deepinfra.com/contact-sales",
+    "careersUrl": "https://deepinfra.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yessenzhar Kanapin",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business describes DeepInfra as a startup of a Kazakhstani founder, noting he graduated from Kazakh-British Technical University before moving to the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2026-05-05/startap-kazahstantsa-poluchil-107-mln-v-ssha-sredi-investorov-nvidia-i-samsung/",
+      "title": "Стартап казахстанца получил $107 млн в США: среди инвесторов NVIDIA и Samsung",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.employbl.com/companies/Deep-Infra",
+      "title": "Deep Infra",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Employbl"
+    },
+    {
+      "id": "s3",
+      "url": "https://deepinfra.com/about",
+      "title": "About DeepInfra",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ],
+      "publisher": "DeepInfra"
+    },
+    {
+      "id": "s4",
+      "url": "https://500.co/content/deepinfra",
+      "title": "DeepInfra",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "500 Global"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "cerebraai",
+  "name": "CerebraAI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "health"
+  ],
+  "summary": "Medical AI software that analyzes non-contrast CT scans to help emergency teams detect strokes faster.",
+  "description": "CerebraAI builds AI software that reads non-contrast head CT scans to flag strokes early in emergency settings. It grew out of a Kazakh medtech project begun around 2018 by Doszhan Zhusupov, a Kazakhstani entrepreneur from Pavlodar. In 2024 the company moved its headquarters from Kazakhstan to Palo Alto, California, and it has taken part in Stanford's StartX program.",
+  "founded": 2018,
+  "stage": "seed",
+  "programs": [
+    "StartX"
+  ],
+  "website": "https://www.cerebraai.ai",
+  "publicContact": {
+    "contactUrl": "https://www.cerebraai.ai/contact.html"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Doszhan Zhusupov",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Forbes Kazakhstan describes the founder as a Kazakhstani from Pavlodar who moved to the US in 2024.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://forbes.kz/articles/kak-odin-iz-luchshih-medtech-startapov-strany-ushyol-iz-klinik-rk-i-teper-budet-razvivatsya-v-ssha/amp",
+      "title": "Как один из лучших medtech-стартапов страны ушёл из клиник РК и теперь будет развиваться в США",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Forbes Kazakhstan"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.businesswire.com/news/home/20240402257293/en/Kazakhstan-Startup-CerebraAI-Relocates-Headquarters-to-Silicon-Valley-to-Address-Severe-Emergency-Care-Diagnostics-Gap-through-Novel-Generative-AI-Medical-Imaging-Approach",
+      "title": "Kazakhstan Startup CerebraAI Relocates Headquarters to Silicon Valley",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Business Wire"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cerebraai.ai/",
+      "title": "CerebraAI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "CerebraAI"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

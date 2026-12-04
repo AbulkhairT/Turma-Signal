@@ -1,0 +1,74 @@
+{
+  "slug": "twolabs",
+  "name": "Twolabs",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai"
+  ],
+  "summary": "Collects first-person video of farm work to build training datasets for agricultural robots.",
+  "description": "Twolabs records egocentric (point-of-view) video of people doing farm tasks and packages it into datasets for training agricultural robots. It was founded in 2026 by CEO Sardor Rahmatulloev, reported as the first Uzbek founder admitted to Y Combinator, with CTO Danyal Ahmad. The company is based in San Francisco.",
+  "founded": 2026,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://twolabs.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sardor Rahmatulloev",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "UzDaily reports he is the first Uzbekistani founder accepted into Y Combinator, with his company twolabs.ai.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.uzdaily.uz/ru/sardor-rakhmatulloev-stal-pervym-uzbekskim-osnovatelem-v-programme-y-combinator-2026-winter/",
+      "title": "Сардор Рахматуллоев стал первым узбекским основателем в программе Y Combinator 2026 Winter",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "UzDaily"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/twolabs",
+      "title": "Twolabs",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "activeloop",
+  "name": "Activeloop",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Builds a database and data infrastructure for storing and streaming multimodal data to AI and deep learning teams.",
+  "description": "Activeloop develops Deep Lake, a database and data-lake technology that lets AI teams store, query and stream large multimodal datasets for training and retrieval. It was founded in 2018 by Yerevan-born Davit Buniatyan, a former Princeton PhD candidate, and went through Y Combinator's Summer 2018 batch. The company is based in San Francisco and has raised an $11M Series A.",
+  "founded": 2018,
+  "stage": "series-a",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.activeloop.ai",
+  "publicContact": {
+    "contactUrl": "https://www.activeloop.ai/contact/",
+    "careersUrl": "https://www.activeloop.ai/about/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Davit Buniatyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "News.am reports that he was born in Yerevan, Armenia, and studied at Quantum College there before UCL and Princeton.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://news.am/eng/news/488166.html",
+      "title": "Davit Buniatyan profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "News.am"
+    },
+    {
+      "id": "s2",
+      "url": "https://ycombinator.com/companies/activeloop",
+      "title": "Activeloop - Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://tech.news.am/eng/news/3203/",
+      "title": "Activeloop raises $11M Series A",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Tech News Armenia"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

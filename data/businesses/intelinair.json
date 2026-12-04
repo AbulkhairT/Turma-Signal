@@ -1,0 +1,86 @@
+{
+  "slug": "intelinair",
+  "name": "Intelinair",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "other"
+  ],
+  "summary": "Agtech company whose AGMRI platform uses aerial imagery and machine learning to flag crop issues at field level.",
+  "description": "Intelinair offers AGMRI, a crop intelligence platform that analyzes aerial and satellite imagery with machine learning to surface field-level problems for growers and agribusinesses. It was founded in 2014, with Yerevan-born control theorist Naira Hovakimyan as co-founder and chief scientist. The company is headquartered in Indianapolis, Indiana.",
+  "founded": 2014,
+  "programs": [],
+  "website": "https://www.intelinair.com",
+  "publicContact": {
+    "contactUrl": "https://www.intelinair.com/contact-us/",
+    "careersUrl": "https://www.intelinair.com/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Indianapolis",
+      "state": "IN",
+      "lat": 39.7684,
+      "lng": -86.1581,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Naira Hovakimyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Wikipedia states she was born in Yerevan, Armenia, and is co-founder and chief scientist of Intelinair.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Naira_Hovakimyan",
+      "title": "Naira Hovakimyan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.intelinair.com/hq/",
+      "title": "Intelinair HQ",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Intelinair"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.businesswire.com/news/home/20250821067894/en",
+      "title": "Intelinair named AgTech Data Analytics Company of the Year",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ],
+      "publisher": "Business Wire"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

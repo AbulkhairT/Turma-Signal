@@ -1,0 +1,85 @@
+{
+  "slug": "ntropy",
+  "name": "Ntropy",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "ai"
+  ],
+  "summary": "API that enriches financial transaction data by identifying merchants, categorizing spend and spotting recurring payments.",
+  "description": "Ntropy provides an API that cleans and enriches raw bank and card transaction data, identifying merchants, assigning categories and detecting recurring payments. It was co-founded in 2018 by CEO Naré Vardanyan, who grew up in Armenia, and CTO Ilia Zintchenko. The company is based in New York City and raised an $11 million Series A led by Lakestar in 2022.",
+  "founded": 2018,
+  "stage": "series-a",
+  "programs": [],
+  "website": "https://ntropy.com",
+  "publicContact": {
+    "careersUrl": "https://www.ntropy.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Naré Vardanyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "In a Unite.AI interview the Ntropy co-founder and CEO describes growing up in Armenia during wartime power shortages.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.unite.ai/nare-vardanyan-co-founder-ceo-of-ntropy-interview-series",
+      "title": "Naré Vardanyan, Co-Founder & CEO of Ntropy - Interview Series",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Unite.AI"
+    },
+    {
+      "id": "s2",
+      "url": "https://dealroom.co/companies/ntropy/",
+      "title": "Ntropy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Dealroom"
+    },
+    {
+      "id": "s3",
+      "url": "https://ntropy.com/blog/ntropy-raises-series-a-funding",
+      "title": "Ntropy raises Series A funding",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Ntropy"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

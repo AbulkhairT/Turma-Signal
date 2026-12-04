@@ -1,0 +1,88 @@
+{
+  "slug": "bluequbit",
+  "name": "BlueQubit",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Quantum software platform offering simulators, a Python SDK and access to quantum hardware.",
+  "description": "BlueQubit builds software that lets developers run and test quantum algorithms through cloud simulators, a Python SDK and access to real quantum processors. It was started in 2022 by physicist Hrant Gharibyan and engineer Hayk Tepanyan, who met at Stanford. The company is based in San Francisco and raised a $10 million seed round led by Nyca Partners in late 2024.",
+  "founded": 2022,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.bluequbit.io",
+  "publicContact": {
+    "contactUrl": "https://www.bluequbit.io/contact-us"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Hrant Gharibyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "News.am describes Gharibyan as a physicist native to Armenia, and Zartonk Media calls the BlueQubit founders Armenian entrepreneurs.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://news.am/en/news/477893",
+      "title": "Hrant Gharibyan profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "News.am"
+    },
+    {
+      "id": "s2",
+      "url": "https://zartonkmedia.com/2024/12/23/armenian-founded-bluequbit-raises-10-million-seed-round-to-bridge-the-quantum-computing-gap-take-quantum-software-into-real-world-applications",
+      "title": "Armenian-founded BlueQubit raises $10 million seed round",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Zartonk Media"
+    },
+    {
+      "id": "s3",
+      "url": "https://techcrunch.com/2024/12/19/bluequbit-raises-10m-to-take-quantum-software-into-real-world-applications",
+      "title": "BlueQubit raises $10M to take quantum software into real-world applications",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

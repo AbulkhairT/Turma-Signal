@@ -1,0 +1,96 @@
+{
+  "slug": "siml",
+  "name": "Siml",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "ecommerce"
+  ],
+  "summary": "AI commerce startup whose agents help run online stores and turn chat conversations into completed orders.",
+  "description": "Siml builds AI agents for e-commerce, including a network that lets AI apps complete checkout inside a chat and earn a share of each order. It was founded by Zuhayr Abdullazhanov and Nurtilek Raimzhanov, friends from Kyrgyzstan who came to the US as students. The company is based in San Francisco and has raised close to $1 million from investors including Z Fellows founder Cory Levy.",
+  "programs": [],
+  "website": "https://siml.sh",
+  "publicContact": {
+    "email": "info@siml.sh"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Zuhayr Abdullazhanov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "The Tech reports the CEO was born in Kyrgyzstan and moved to the US to study.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Nurtilek Raimzhanov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "The Tech reports the COO was born in Kyrgyzstan and moved to the US to study.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://the-tech.kz/?p=43484",
+      "title": "At 21, two best friends from Kyrgyzstan raised nearly $1 million in weeks from top Silicon Valley investors",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s2",
+      "url": "https://thenextweb.com/news/siml-ai-runs-online-stores-agentic-commerce",
+      "title": "Two 21-year-olds built an AI that runs online stores",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "The Next Web"
+    },
+    {
+      "id": "s3",
+      "url": "https://siml.sh/",
+      "title": "Siml",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Siml"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

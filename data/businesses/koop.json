@@ -1,0 +1,98 @@
+{
+  "slug": "koop",
+  "name": "Koop",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "software"
+  ],
+  "summary": "Compliance and insurance platform helping tech, AI and robotics companies get certified and insured to sell to enterprises.",
+  "description": "Koop (Koop Technologies) helps software, AI, robotics and defense companies obtain certifications such as SOC 2 and ISO 27001 and buy business insurance through one platform. It was co-founded by Sergey Litvinenko and Zak Gazizov from Russia and Kamron Khodjaev from Uzbekistan, along with Jim Duan. The startup is based in Pittsburgh, Pennsylvania, and raised a $2.5M seed round led by Ubiquity Ventures.",
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.koop.ai",
+  "publicContact": {
+    "contactUrl": "https://www.koop.ai/contact-us",
+    "careersUrl": "https://www.koop.ai/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "lat": 40.4406,
+      "lng": -79.9959,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sergey Litvinenko",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "Pittsburgh Technology Council lists him as Koop's CEO and a founder from Russia.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Zak Gazizov",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "Pittsburgh Technology Council lists him as Koop's CTO and a founder from Russia.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Kamron Khodjaev",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Pittsburgh Technology Council lists him as Koop's CCO and a founder from Uzbekistan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.pghtech.org/news-and-publications/Koop",
+      "title": "Koop",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Pittsburgh Technology Council"
+    },
+    {
+      "id": "s2",
+      "url": "https://koop.ai",
+      "title": "Koop",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Koop"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

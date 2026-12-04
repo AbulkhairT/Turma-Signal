@@ -1,0 +1,63 @@
+{
+  "slug": "arbuz",
+  "name": "Arbuz",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "retail"
+  ],
+  "summary": "Early-stage AI and augmented-reality tools that help furniture and home goods retailers sell online.",
+  "description": "Arbuz is building AI and AR tools for furniture and home goods retailers in the US market. It was started in early 2026 by Hikmatillo Umarhojiyev, an entrepreneur born in Andijan, Uzbekistan, who previously founded the startup Findecor. The team works from a Mountain View, California office and has so far been self-funded.",
+  "founded": 2026,
+  "stage": "bootstrapped",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Mountain View",
+      "state": "CA",
+      "lat": 37.3861,
+      "lng": -122.0839,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Hikmatillo Umarhojiyev",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Digital Business reports the founder was born in 1995 in Andijan, Uzbekistan, and is building Arbuz in Silicon Valley.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-09-28/uzbekistanets-prodaval-kovri-a-teper-stroit-v-ssha-ai-startap-dlya-rinka-mebeli-i-tovarov-dlya-doma/",
+      "title": "Uzbek Entrepreneur Goes from Selling Carpets to Building an AI Startup for the US Furniture and Home Goods Market",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "pointai",
+  "name": "PointAI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Omnichannel customer support platform that unifies messaging channels into one ticketing system with an AI assistant.",
+  "description": "PointAI combines chat, messenger, social and email channels into a single ticketing system, adding an AI assistant, staff performance reports and SLA tracking for support teams. It was founded in 2023, with Azamat Khamidov from Uzbekistan among its co-founders, and went through AlchemistX in Palo Alto. CB Insights lists its headquarters in North Conway, New Hampshire, and backers include Plug and Play, DOMiNO Ventures and Aloqa Ventures.",
+  "founded": 2023,
+  "programs": [
+    "AlchemistX",
+    "Plug and Play"
+  ],
+  "website": "https://pointai.tech",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "North Conway",
+      "state": "NH",
+      "lat": 44.0537,
+      "lng": -71.1284,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Azamat Khamidov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "The Tech describes PointAI co-founder Azamat Khamidov as coming from Uzbekistan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://the-tech.kz/how-the-ai-startup-pointai-attracted-investments-from-silicon-valley",
+      "title": "How the AI startup Pointai attracted investments from Silicon Valley",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cbinsights.com/company/pointai/",
+      "title": "PointAI company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "CB Insights"
+    },
+    {
+      "id": "s3",
+      "url": "https://pointai.tech",
+      "title": "PointAI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "PointAI Tech, Inc."
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

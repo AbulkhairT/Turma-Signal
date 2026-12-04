@@ -1,0 +1,85 @@
+{
+  "slug": "farel",
+  "name": "Farel",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Airline operating system that unifies inventory, reservations, check-in and revenue tools on one API-first platform.",
+  "description": "Farel provides airlines with a single cloud platform covering inventory, reservations, departure control and revenue management, replacing fragmented legacy systems. It was founded in 2020 by Askhat Omarov, a Kazakhstani entrepreneur who earlier built and sold the ticketing service Santufei to Kaspi, and went through Y Combinator's Summer 2020 batch. The company lists its headquarters in San Francisco, with another US office in Raleigh, North Carolina.",
+  "founded": 2020,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://farel.io",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Askhat Omarov",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business calls Omarov a Kazakhstani entrepreneur who founded Santufei, and Farel's About page identifies its founder as the Santufei builder.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2026-05-02/kazahstanets-vlozhil-v-svoy-it-proekt-300-tisyach-a-potom-uspeshno-prodal-ego-kaspi/",
+      "title": "Казахстанец вложил в свой ИТ-проект $300 тысяч, а потом успешно продал его Kaspi",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://farel.io/company/about/",
+      "title": "About us",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Farel"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ycombinator.com/companies/farel",
+      "title": "Farel",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "sololearn",
+  "name": "SoloLearn",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education",
+    "software"
+  ],
+  "summary": "Mobile-first app that teaches programming through short interactive lessons.",
+  "description": "Sololearn offers a mobile and web platform where learners pick up coding through bite-sized lessons, practice and community features. It was founded by Yeva Hyusyan, who grew up in Armenia and previously worked at Microsoft there, and raised a $24M Series B led by Drive Capital in 2021. Built In lists its headquarters in San Francisco.",
+  "founded": 2013,
+  "stage": "series-b",
+  "programs": [],
+  "website": "https://www.sololearn.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yeva Hyusyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Pulse 2.0 says Hyusyan grew up in Armenia during the Soviet era before founding Sololearn.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://pulse2.com/sololearn-yeva-hyusyan-profile/",
+      "title": "Sololearn: Building Accessible Technical Learning Experiences For 30+ Million People",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Pulse 2.0"
+    },
+    {
+      "id": "s2",
+      "url": "https://builtin.com/company/sololearn",
+      "title": "Sololearn",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Built In"
+    },
+    {
+      "id": "s3",
+      "url": "https://techcrunch.com/2021/07/21/sololearn-raises-24m-for-its-bite-sized-duolingo-like-mobile-first-coding-education-app/",
+      "title": "Sololearn raises $24M for its bite-sized, Duolingo-like mobile-first coding education app",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

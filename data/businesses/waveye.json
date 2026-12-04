@@ -1,0 +1,84 @@
+{
+  "slug": "waveye",
+  "name": "Waveye",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "other"
+  ],
+  "summary": "Develops high-resolution millimeter-wave imaging radar with AI perception for robots and autonomous vehicles.",
+  "description": "Waveye builds mm-wave imaging radar paired with AI perception software for robotics and autonomous vehicles. It was co-founded in 2022 by CEO Levon Budagyan, who grew up in Yerevan and earlier co-founded the ad-tech firm Aarki. The company is based in Palo Alto, California, and has opened a subsidiary in Germany.",
+  "founded": 2022,
+  "programs": [],
+  "website": "https://waveye.com",
+  "publicContact": {
+    "contactUrl": "https://waveye.com/contact"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Levon Budagyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "The FAST foundation profile says the Waveye founder and CEO grew up in Yerevan before studying in Moscow and moving to the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://fast.foundation/en/staff/5457",
+      "title": "Levon Budagyan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Foundation for Armenian Science and Technology (FAST)"
+    },
+    {
+      "id": "s2",
+      "url": "https://aybschool.am/en/page/levonbudaghyan",
+      "title": "Levon Budaghyan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Ayb School"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cbinsights.com/company/waveye",
+      "title": "Waveye company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "CB Insights"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

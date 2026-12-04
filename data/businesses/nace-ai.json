@@ -1,0 +1,90 @@
+{
+  "slug": "nace-ai",
+  "name": "Nace AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "fintech",
+    "software"
+  ],
+  "summary": "Builds compact, task-specific AI models that automate audit, accounting and other back-office finance work.",
+  "description": "Nace.AI develops small specialized language models for enterprise use, with an initial AI agent for financial audits that reviews documents, flags risks and tests transactions. It was co-founded by CEO Dos Bakytzhan, CTO Zhanibek Datbayev and chief scientist Abulkhair Saparov, researchers from Kazakhstan. The company is based in Palo Alto, California, and raised $21.5 million in a round led by General Catalyst.",
+  "programs": [],
+  "website": "https://www.nace.ai",
+  "publicContact": {
+    "email": "support@nace.ai",
+    "contactUrl": "https://www.nace.ai/contact",
+    "careersUrl": "https://www.nace.ai/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dos Bakytzhan",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Forbes Kazakhstan profiles him as a Kazakhstani entrepreneur from Pavlodar Region, and QazMonitor says Nace.AI was founded by researchers from Kazakhstan.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://forbes.kz/articles/kak-kazahstanets-vnedryaet-ii-v-sektor-operatsionnyh-finansov-v-ssha-8983c5",
+      "title": "Как казахстанец внедряет ИИ в сектор операционных финансов в США",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Forbes Kazakhstan"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.qazmonitor.com/digital/3286/central-asiafounded-ai-startup-raises-dollar215m-in-the-us",
+      "title": "Central Asia-founded AI startup raises $21.5M in the US",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "QazMonitor"
+    },
+    {
+      "id": "s3",
+      "url": "https://nace.ai",
+      "title": "Nace.AI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Nace.AI"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

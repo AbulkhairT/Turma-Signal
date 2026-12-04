@@ -1,0 +1,85 @@
+{
+  "slug": "quiltt",
+  "name": "Quiltt",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "software"
+  ],
+  "summary": "Unified open-banking API that links fintech apps to several financial data aggregators.",
+  "description": "Quiltt gives fintech developers a single integration and low-code tools to connect with multiple financial data aggregators. It was founded in 2020 by CEO Ruben Izmailyan, who grew up in Armenia before moving to Russia and then the US, together with Mark Bechhofer. The company is based in Dallas, Texas, and raised a $4 million seed round co-led by Greycroft and Newark Venture Partners.",
+  "founded": 2020,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.quiltt.io",
+  "publicContact": {
+    "contactUrl": "https://www.quiltt.io/contact-sales"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.7767,
+      "lng": -96.797,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ruben Izmailyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Quiltt's own podcast write-up says Izmailyan grew up in Armenia, moved to Russia at 12 and to the US at 14.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.quiltt.io/blog/podcast-code-story-quiltt-ceo-and-co-founder-ruben-izmailyan",
+      "title": "Podcast: Code Story - Quiltt CEO and Co-Founder Ruben Izmailyan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Quiltt"
+    },
+    {
+      "id": "s2",
+      "url": "https://dallasinnovates.com/dallas-startup-quiltt-emerges-from-stealth-to-help-businesses-build-their-fintech-infrastructure/",
+      "title": "Dallas Startup Quiltt Emerges from Stealth to Help Businesses Build Their Fintech Infrastructure",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Dallas Innovates"
+    },
+    {
+      "id": "s3",
+      "url": "https://quiltt.io/about",
+      "title": "About Quiltt",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Quiltt"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

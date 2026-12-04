@@ -1,0 +1,82 @@
+{
+  "slug": "harborsite",
+  "name": "HarborSite",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "biotech"
+  ],
+  "summary": "Harvard Wyss Institute spinout developing recombinase tools to insert therapeutic genes at safe genomic sites.",
+  "description": "HarborSite is developing gene-insertion technology that uses engineered recombinases to place therapeutic genes into genomic safe-harbor sites, aimed at inherited and age-related diseases. It spun out of George Church's lab at the Wyss Institute, and its co-founder and CEO is Erik Aznauryan, a bioengineer from Armenia. The company is based in Boston and is at the research stage.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3601,
+      "lng": -71.0589,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Erik Aznauryan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "A Wyss Institute profile has him referring to Armenia as where he comes from, and BIO lists him as HarborSite co-founder and CEO.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://wyss.harvard.edu/news/humans-of-the-wyss-erik-aznauryan-on-treatment-of-genetic-diseases",
+      "title": "Humans of the Wyss: Erik Aznauryan on treatment of genetic diseases",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Wyss Institute, Harvard University"
+    },
+    {
+      "id": "s2",
+      "url": "https://convention.bio.org/speaker/erik-aznauryan",
+      "title": "Erik Aznauryan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "BIO International Convention"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.massbio.org/mb-drive-participant/harborsite/",
+      "title": "HarborSite",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "MassBio"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "pearch-ai",
+  "name": "PEARCH.AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Candidate-sourcing API that turns natural-language queries into ranked people search results for recruiting tools.",
+  "description": "Pearch.ai offers a people search and candidate sourcing API, also available via MCP, aimed at applicant tracking systems, HR tech platforms and AI agents. It was founded by Hrachik Ajamian, who previously founded the YC-backed voice social app Wakie, and is operated by B4 Networking, Inc. The company lists a mailing address in Pacific Palisades, Los Angeles, California.",
+  "programs": [],
+  "website": "https://pearch.ai",
+  "publicContact": {
+    "contactUrl": "https://pearch.ai/contacts"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Los Angeles",
+      "state": "CA",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Hrachik Adjamian (Ajamian)",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Armenpress, Armenia's state news agency, profiles him as an Armenian entrepreneur launching the b4 networking tool; Y Combinator's Wakie page says he founded Pearch.ai.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://armenpress.am/en/article/1104161",
+      "title": "b4: Armenian entrepreneur unveils new ultimate networking tool",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Armenpress"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/1076",
+      "title": "Wakie - Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://pearch.ai/contacts",
+      "title": "Pearch contacts",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Pearch.ai"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

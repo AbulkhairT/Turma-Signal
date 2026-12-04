@@ -1,0 +1,73 @@
+{
+  "slug": "fleetmule",
+  "name": "Fleetmule",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "ai"
+  ],
+  "summary": "AI platform that handles safety and DOT compliance work such as driver files, permits and inspections for US trucking fleets.",
+  "description": "Fleetmule offers trucking carriers an AI-driven system for safety and DOT compliance, covering driver hiring and onboarding, permits, CSA scores, inspections, claims and maintenance records. Its founders are Asror Arabjanov, Akbar Karimov and Ruzimboy Bekjanov; Arabjanov is from Kurgantepa, Uzbekistan. The company is based in Palo Alto, California, and raised a $500,000 pre-seed round in 2026 from investors including Astana Hub Ventures and IT Park Ventures.",
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://fleetmule.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Asror Arabjanov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Digital Business names Arabjanov as a Fleetmule co-founder and says he is from Kurgantepa, Uzbekistan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-09-10/uzbek-founders-raise-500-000-for-an-ai-powered-service-for-us-freight-carriers/",
+      "title": "Uzbek Founders Raise $500,000 for an AI-Powered Service for US Freight Carriers",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://fleetmule.com",
+      "title": "Fleetmule",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Fleetmule"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -524,6 +524,7 @@ export function TileMap({
   const theme = useTheme();
   const themeRef = useRef(theme);
   themeRef.current = theme;
+  const providerKey = provider.kind === "mapbox" ? `mapbox:${provider.token}` : `maplibre:${provider.styleUrl}`;
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
 
@@ -864,10 +865,7 @@ export function TileMap({
     };
     // The map is created once per provider; data, theme, insets and selection are synced below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [
-    provider.kind,
-    provider.kind === "mapbox" ? provider.token : provider.styleUrl,
-  ]);
+  }, [providerKey]);
 
   useEffect(() => {
     const map = mapRef.current as

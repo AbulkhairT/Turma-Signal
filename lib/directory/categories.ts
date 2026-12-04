@@ -43,7 +43,7 @@ export type CategoryKey = keyof typeof CATEGORY_INFO;
 
 /** The single visual category for a record: storefront wins over plain SMB. */
 export const CATEGORY_COLORS: Record<CategoryKey, string> = {
-  startup: "#1F5BFF",
+  startup: "#3B6BFF",
   smb: "#0E9F6E",
   storefront: "#F08C00",
   large: "#7C3AED"

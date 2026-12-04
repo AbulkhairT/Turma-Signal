@@ -53,7 +53,7 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
           >
             <span aria-hidden="true" className={`h-2 w-2 rounded-full ${CATEGORY_INFO[chip.value].dotClass}`} />
             {chip.label}
-            <span className={`tabular-nums ${on ? "text-white/70" : "text-ink-muted"}`}>{categoryCounts[chip.value]}</span>
+            <span className={`tabular-nums ${on ? "text-on-ink/70" : "text-ink-muted"}`}>{categoryCounts[chip.value]}</span>
           </button>
         );
       })}
@@ -98,7 +98,7 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
           onClick={() => set("program", ycOn ? "" : "Y Combinator")}
           className={`chip ${ycOn ? "chip-active" : ""}`}
         >
-          YC <span className={ycOn ? "text-white/70" : "text-ink-muted"}>{ycCount}</span>
+          YC <span className={ycOn ? "text-on-ink/70" : "text-ink-muted"}>{ycCount}</span>
         </button>
       )}
 

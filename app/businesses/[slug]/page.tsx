@@ -190,7 +190,7 @@ export default async function BusinessPage({ params }: PageProps) {
             <h2 id="sources-heading" className="text-2xl font-bold">Sources</h2>
             <ol className="space-y-2 text-sm">
               {business.sources.map((source) => (
-                <li key={source.id} className="rounded-xl border border-line bg-white p-3">
+                <li key={source.id} className="rounded-xl border border-line bg-surface p-3">
                   <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-medium">
                     {source.title}
                   </a>

@@ -114,7 +114,7 @@ export function SuggestForm({ businesses, enabled, turnstileSiteKey }: Props) {
             <label
               key={option.value}
               className={`cursor-pointer rounded-xl border p-3 text-sm transition ${
-                kind === option.value ? "border-ink bg-white ring-1 ring-ink" : "border-line-strong bg-white hover:border-ink"
+                kind === option.value ? "border-ink bg-surface ring-1 ring-ink" : "border-line-strong bg-surface hover:border-ink"
               }`}
             >
               <input type="radio" name="kind" value={option.value} checked={kind === option.value} onChange={() => setKind(option.value)} className="sr-only" />

@@ -4,6 +4,7 @@ import type { Metadata, Viewport } from "next";
 import { SiteFooter } from "@/components/site-footer";
 import { HeaderGate } from "@/components/header-gate";
 import { site } from "@/lib/site";
+import { THEME_SCRIPT } from "@/lib/use-theme";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -13,12 +14,18 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F2F4F7"
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F3F4F8" },
+    { media: "(prefers-color-scheme: dark)", color: "#090B14" }
+  ]
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="flex min-h-screen flex-col">
         <a
           href="#main"

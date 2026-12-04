@@ -5,7 +5,7 @@ import { COUNTRIES } from "@/lib/directory/countries";
 import { getPublishedBusinesses, logoFor } from "@/lib/directory/data";
 import { getBaseMapPaths } from "@/lib/directory/geo";
 import { toEntry } from "@/lib/directory/view";
-import { getMapStyleUrl } from "@/lib/map-config";
+import { getMapProvider } from "@/lib/map-config";
 import { site } from "@/lib/site";
 
 export default function HomePage() {
@@ -20,7 +20,7 @@ export default function HomePage() {
       <h1 className="sr-only">
         {site.name}: a map of US startups and businesses founded or owned by people from post-Soviet countries
       </h1>
-      <Explorer entries={entries} base={base} mapStyleUrl={getMapStyleUrl()} />
+      <Explorer entries={entries} base={base} mapProvider={getMapProvider()} />
 
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <section className="grid gap-8 md:grid-cols-[1.3fr_1fr] md:items-end">
@@ -54,15 +54,15 @@ export default function HomePage() {
           ))}
         </section>
 
-        <section className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl bg-ink p-6 text-white sm:flex-row sm:items-center">
+        <section className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl bg-aurora p-6 text-white shadow-glow sm:flex-row sm:items-center">
           <div className="space-y-1">
             <p className="text-xl font-bold">Know a business that belongs here?</p>
-            <p className="text-sm text-white/70">
+            <p className="text-sm text-white/85">
               Send it with a public link that shows the founder or owner connection. Every suggestion is reviewed before it
               appears.
             </p>
           </div>
-          <Link href="/suggest" className="btn-accent">Suggest a business</Link>
+          <Link href="/suggest" className="btn shrink-0 bg-white text-[#2E2A8C] hover:bg-white/90">Suggest a business</Link>
         </section>
       </div>
     </>

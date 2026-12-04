@@ -1,0 +1,60 @@
+{
+  "slug": "weee",
+  "name": "Weee!",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "ecommerce"
+  ],
+  "summary": "Online grocery retailer focused on specialty foods.",
+  "description": "Weee! works on online grocery retailer focused on specialty foods. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Larry Liu (China) among its immigrant founders. It is headquartered in Fremont, CA.",
+  "programs": [],
+  "website": "https://sayweee.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Fremont",
+      "state": "CA",
+      "lat": 37.5483,
+      "lng": -121.9886,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Larry Liu",
+      "role": "founder",
+      "countries": [
+        "CN"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Larry Liu as an immigrant founder from China.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "supabase",
+  "name": "Supabase",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Open-source backend and database developer platform.",
+  "description": "Supabase works on open-source backend and database developer platform. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Paul Copplestone (New Zealand) and Ant Wilson (United Kingdom) among its immigrant founders. It is headquartered in San Francisco, CA.",
+  "programs": [],
+  "website": "https://supabase.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Paul Copplestone",
+      "role": "co-founder",
+      "countries": [
+        "NZ"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Paul Copplestone as an immigrant founder from New Zealand.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Ant Wilson",
+      "role": "co-founder",
+      "countries": [
+        "GB"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Ant Wilson as an immigrant founder from United Kingdom.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

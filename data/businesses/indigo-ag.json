@@ -1,0 +1,71 @@
+{
+  "slug": "indigo-ag",
+  "name": "Indigo Ag",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "other"
+  ],
+  "summary": "Agricultural technology and sustainable farming solutions.",
+  "description": "Indigo Ag works on agricultural technology and sustainable farming solutions. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Noubar Afeyan (Lebanon) and Ignacio Martinez (Spain) among its immigrant founders. It is headquartered in Boston, MA.",
+  "programs": [],
+  "website": "https://indigoag.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3588,
+      "lng": -71.0578,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Noubar Afeyan",
+      "role": "co-founder",
+      "countries": [
+        "LB"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Noubar Afeyan as an immigrant founder from Lebanon.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Ignacio Martinez",
+      "role": "co-founder",
+      "countries": [
+        "ES"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Ignacio Martinez as an immigrant founder from Spain.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

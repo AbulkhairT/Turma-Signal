@@ -1,0 +1,83 @@
+{
+  "slug": "replit",
+  "name": "Replit",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Collaborative software development and deployment platform.",
+  "description": "Replit works on collaborative software development and deployment platform. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Amjad Masad (Jordan), Faris Masad (Jordan) and Haya Odeh (Jordan) among its immigrant founders. It is headquartered in San Francisco, CA.",
+  "programs": [],
+  "website": "https://replit.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Amjad Masad",
+      "role": "co-founder",
+      "countries": [
+        "JO"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Amjad Masad as an immigrant founder from Jordan.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Faris Masad",
+      "role": "co-founder",
+      "countries": [
+        "JO"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Faris Masad as an immigrant founder from Jordan.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Haya Odeh",
+      "role": "co-founder",
+      "countries": [
+        "JO"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Haya Odeh as an immigrant founder from Jordan.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

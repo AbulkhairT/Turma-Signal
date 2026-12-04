@@ -1,0 +1,71 @@
+{
+  "slug": "seismic",
+  "name": "Seismic",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Sales enablement and learning software.",
+  "description": "Seismic works on sales enablement and learning software. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Fred Xie (China) and Nasser Barghouti (Jordan) among its immigrant founders. It is headquartered in San Diego, CA.",
+  "programs": [],
+  "website": "https://seismic.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Diego",
+      "state": "CA",
+      "lat": 32.7157,
+      "lng": -117.1638,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Fred Xie",
+      "role": "co-founder",
+      "countries": [
+        "CN"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Fred Xie as an immigrant founder from China.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Nasser Barghouti",
+      "role": "co-founder",
+      "countries": [
+        "JO"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Nasser Barghouti as an immigrant founder from Jordan.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "openevidence",
+  "name": "OpenEvidence",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "health"
+  ],
+  "summary": "AI-supported medical research and clinical information.",
+  "description": "OpenEvidence works on aI-supported medical research and clinical information. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Daniel Nadler (Canada) among its immigrant founders. It is headquartered in Cambridge, MA.",
+  "programs": [],
+  "website": "https://openevidence.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3656,
+      "lng": -71.104,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Daniel Nadler",
+      "role": "founder",
+      "countries": [
+        "CA"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Daniel Nadler as an immigrant founder from Canada.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

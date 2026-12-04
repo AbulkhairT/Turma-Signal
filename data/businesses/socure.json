@@ -1,0 +1,61 @@
+{
+  "slug": "socure",
+  "name": "Socure",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "software"
+  ],
+  "summary": "Digital identity verification and fraud prevention.",
+  "description": "Socure works on digital identity verification and fraud prevention. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Sunil Madhu (United Kingdom) among its immigrant founders. It is headquartered in New York, NY.",
+  "programs": [],
+  "website": "https://socure.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sunil Madhu",
+      "role": "founder",
+      "countries": [
+        "GB"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Sunil Madhu as an immigrant founder from United Kingdom.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

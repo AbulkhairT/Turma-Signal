@@ -1,0 +1,71 @@
+{
+  "slug": "flutterwave",
+  "name": "Flutterwave",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech"
+  ],
+  "summary": "Payments infrastructure for businesses.",
+  "description": "Flutterwave works on payments infrastructure for businesses. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Iyinoluwa Aboyeji (Nigeria) and Olugbenga Agboola (Nigeria) among its immigrant founders. It is headquartered in San Francisco, CA.",
+  "programs": [],
+  "website": "https://flutterwave.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Iyinoluwa Aboyeji",
+      "role": "co-founder",
+      "countries": [
+        "NG"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Iyinoluwa Aboyeji as an immigrant founder from Nigeria.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Olugbenga Agboola",
+      "role": "co-founder",
+      "countries": [
+        "NG"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Olugbenga Agboola as an immigrant founder from Nigeria.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

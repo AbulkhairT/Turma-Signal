@@ -1,0 +1,72 @@
+{
+  "slug": "nuro",
+  "name": "Nuro",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "manufacturing"
+  ],
+  "summary": "Autonomous vehicles for local goods delivery.",
+  "description": "Nuro works on autonomous vehicles for local goods delivery. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Jiajun Zhu (China) and Dave Ferguson (New Zealand) among its immigrant founders. It is headquartered in Mountain View, CA.",
+  "programs": [],
+  "website": "https://nuro.ai/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Mountain View",
+      "state": "CA",
+      "lat": 37.3894,
+      "lng": -122.0832,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Jiajun Zhu",
+      "role": "co-founder",
+      "countries": [
+        "CN"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Jiajun Zhu as an immigrant founder from China.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Dave Ferguson",
+      "role": "co-founder",
+      "countries": [
+        "NZ"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Dave Ferguson as an immigrant founder from New Zealand.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

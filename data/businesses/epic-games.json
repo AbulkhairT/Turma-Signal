@@ -1,0 +1,61 @@
+{
+  "slug": "epic-games",
+  "name": "Epic Games",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software",
+    "media"
+  ],
+  "summary": "Video games and software, including Unreal Engine.",
+  "description": "Epic Games works on video games and software, including Unreal Engine. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Mark Rein (Canada) among its immigrant founders. It is headquartered in Cary, NC.",
+  "programs": [],
+  "website": "https://epicgames.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Cary",
+      "state": "NC",
+      "lat": 35.7874,
+      "lng": -78.7812,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mark Rein",
+      "role": "founder",
+      "countries": [
+        "CA"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Mark Rein as an immigrant founder from Canada.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

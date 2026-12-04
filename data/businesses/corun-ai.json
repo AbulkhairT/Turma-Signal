@@ -1,0 +1,87 @@
+{
+  "slug": "corun-ai",
+  "name": "CoRun.ai",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "software",
+    "ai"
+  ],
+  "summary": "AI-driven fleet management membership helping trucking companies track profitability, operations and insurance renewals.",
+  "description": "CoRun.ai sells a per-truck fleet management membership covering profitability, dispatch performance, fuel, maintenance, safety and insurance renewal preparation, with a built-in ELD. CoRun Technology Inc. was founded in 2023 in Mountain View, California, by Nodir Ruzmatov together with German logistics executive Christian Schweckhorst. It raised a $3.5M seed round in 2025.",
+  "founded": 2023,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://corun.ai",
+  "publicContact": {
+    "contactUrl": "https://corun.ai/contact"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Mountain View",
+      "state": "CA",
+      "lat": 37.3861,
+      "lng": -122.0839,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Nodir Ruzmatov",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "The Tech describes CoRun.ai's co-founder and CEO as being from Uzbekistan and an Uzbek citizen.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://the-tech.media/en/articles/uzbekistanecz-sozdal-startap-v-ssha-kotoryj-oczenivaetsya-v-bolee-chem-17-millionov",
+      "title": "Uzbek founder built a US startup valued at over $17 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s2",
+      "url": "https://corun.ai/meet-the-founders",
+      "title": "Meet the Founders",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "CoRun.ai"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.businesswire.com/news/home/20251112094813/en",
+      "title": "CoRun.ai Raises $3.5 Million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Business Wire"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

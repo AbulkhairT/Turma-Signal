@@ -1,0 +1,85 @@
+{
+  "slug": "darstop",
+  "name": "Darstop",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education"
+  ],
+  "summary": "Online learning marketplace offering live group and one-on-one classes with vetted tutors for children.",
+  "description": "Darstop runs an online education platform where vetted tutors teach live group and individual classes for children, covering coding, AI, school subjects, test prep and Islamic studies. It was founded in 2019 by Shukhrat Fayziev, a native of Uzbekistan living in Pennsylvania. The company lists Fort Washington, Pennsylvania as its location and took venture funding from Imkon Ventures in 2026.",
+  "founded": 2019,
+  "programs": [],
+  "website": "https://darstop.com",
+  "publicContact": {
+    "email": "info@darstop.com",
+    "contactUrl": "https://darstop.com/contact-us"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Fort Washington",
+      "state": "PA",
+      "lat": 40.1418,
+      "lng": -75.2091,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Shukhrat Fayziev",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Dunyo.info describes the DARSTOP founder as a native of Uzbekistan who built the platform in the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://dunyo.info/en/sootechestvenniki/sozdannaya-sootechestvennikom-v-ssha-obrazovatelnaya-platforma-otkryvaet",
+      "title": "Educational platform created by a compatriot in the US opens new opportunities",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Dunyo.info"
+    },
+    {
+      "id": "s2",
+      "url": "https://darstop.com/",
+      "title": "Darstop",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Darstop"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.preqin.com/data/profile/asset/darstop/786403",
+      "title": "Darstop profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Preqin"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

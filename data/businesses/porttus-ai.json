@@ -1,0 +1,84 @@
+{
+  "slug": "porttus-ai",
+  "name": "Porttus AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "legal"
+  ],
+  "summary": "AI service that drafts EB-1A, EB-2 NIW and O-1 immigration petitions, with attorney review before filing.",
+  "description": "Porttus AI uses artificial intelligence to prepare US employment-based immigration petitions such as EB-1A, EB-2 NIW and O-1, with a licensed attorney checking each filing. It was started around late 2024 by a team of Kazakhstani founders including CEO Ablay Sarmantay, and in 2025 raised about $300K as part of a pre-seed round. The company, operated by ABL AI Corp, lists Redmond, Washington as its location.",
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://porttus.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Redmond",
+      "state": "WA",
+      "lat": 47.674,
+      "lng": -122.1215,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ablai Sarmantai",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business describes Porttus AI as a startup of Kazakhstanis and names Sarmantai as its CEO and co-founder.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Sergazy Nurbavliev",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The same article lists him as CTO among the Kazakhstani founding team.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2025-05-02/startap-kazahstantsev-porttus-ai-privlek-300-tisyach-investitsiy-v-ssha/",
+      "title": "Стартап казахстанцев Porttus AI привлек $300 тысяч инвестиций в США",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://porttus.ai",
+      "title": "Porttus.AI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Porttus AI"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "wayco-ai",
+  "name": "Wayco AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "legal"
+  ],
+  "summary": "AI platform that takes intake for accident and injury claims, assembles case files and matches people with partner law firms.",
+  "description": "Wayco runs an AI agent that handles intake for accident and injury claims around the clock, gathers evidence and records into a claim file, and connects claimants with partner law firms through its CaseHelp brand. It was founded in 2025 by Iqbol Temirkhojaev, who moved from Tajikistan to the United States as a teenager and is described as the first Y Combinator-backed founder from Tajikistan. The company is based in New York City and was part of Y Combinator's Winter 2026 batch.",
+  "founded": 2025,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://wayco.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Iqbol Temirkhojaev",
+      "role": "founder",
+      "countries": [
+        "TJ"
+      ],
+      "basis": "Wayco's About page says its founder moved from Tajikistan to the US as a teenager and was honored by Tajikistan's president.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://wayco.ai/about.html",
+      "title": "About Wayco",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Wayco"
+    },
+    {
+      "id": "s2",
+      "url": "https://ycombinator.com/companies/wayco",
+      "title": "Wayco",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://wayco.ai",
+      "title": "Wayco",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Wayco"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

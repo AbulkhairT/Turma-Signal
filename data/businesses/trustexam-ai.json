@@ -1,0 +1,101 @@
+{
+  "slug": "trustexam-ai",
+  "name": "TrustExam.ai",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education",
+    "ai"
+  ],
+  "summary": "AI-based online proctoring platform that helps institutions prevent cheating in remote exams.",
+  "description": "TrustExam.ai provides AI-powered remote proctoring and exam-integrity tools for universities, certification bodies and employers. It grew out of work begun in 2020 by Kazakh entrepreneurs Ersultan Ermanov and Eduard Zaukarnaev and has expanded to the US, Canada and the UK, joining Stanford's StartX. Its website lists a US address in Palo Alto, California, and the company reports being self-funded.",
+  "founded": 2020,
+  "stage": "bootstrapped",
+  "programs": [
+    "StartX"
+  ],
+  "website": "https://trustexam.ai",
+  "publicContact": {
+    "email": "info@trustexam.ai",
+    "contactUrl": "https://trustexam.ai/contact",
+    "careersUrl": "https://trustexam.ai/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ersultan Ermanov",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business presents him as one of the Kazakh entrepreneurs behind TrustExam.ai.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Eduard Zaukarnaev",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The same Digital Business article names him as co-founder and CTO among the Kazakh founding team.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2025-11-11/kazakh-entrepreneurs-invent-a-way-to-fight-cheating-stand-to-make-over-300m-in-the-uk/",
+      "title": "Kazakh Entrepreneurs Invent a Way to Fight Cheating, Stand to Make Over $300M in the UK",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://astanatimes.com/2025/10/kazakh-startup-uses-ai-to-redefine-how-world-takes-exams/",
+      "title": "Kazakh Startup Uses AI to Redefine How World Takes Exams",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "The Astana Times"
+    },
+    {
+      "id": "s3",
+      "url": "https://trustexam.ai",
+      "title": "TrustExam.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ],
+      "publisher": "TrustExam.ai"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

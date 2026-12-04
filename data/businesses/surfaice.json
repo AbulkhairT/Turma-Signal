@@ -1,0 +1,95 @@
+{
+  "slug": "surfaice",
+  "name": "Surfaice",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "real-estate",
+    "retail"
+  ],
+  "summary": "AI agents that handle lease administration, store construction and facilities work for retailers.",
+  "description": "Surfaice builds AI tools that manage the retail store lifecycle, from lease administration to store construction and facilities management. It was founded by CEO Alim Uderbekov, who was born and raised in Taraz, Kazakhstan, along with co-founders Joe Valeri and Genevieve Davis. The Palo Alto-based company has raised about $2.3 million from investors including Sturgeon Capital, Plug and Play and Astana Hub Ventures.",
+  "programs": [],
+  "website": "https://surfaice.pro",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Alim Uderbekov",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business reports that Uderbekov was born and grew up in Taraz, Kazakhstan, and founded Surfaice.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-08-31/kazakh-entrepreneur-raises-2-3m-for-an-ai-agent-designed-to-create-and-manage-online-stores/",
+      "title": "Kazakh Entrepreneur Raises $2.3M for an AI Agent Designed to Create and Manage Online Stores",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://forbes.kz/articles/kak-kazahstanskiy-startap-iz-kremnievoy-doliny-ispolzuet-ii-na-stroyke-67153f",
+      "title": "How a Kazakh startup from Silicon Valley uses AI in construction",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Forbes Kazakhstan"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.vcbacked.co/company/surfaice",
+      "title": "Surfaice company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "VC Backed"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.icsc.com/news-and-views/icsc-exchange/construction-proptech-ai-agent-for-store-development",
+      "title": "Construction proptech AI agent for store development",
+      "accessed": "2026-12-04",
+      "supports": [
+        "category",
+        "existence"
+      ],
+      "publisher": "ICSC"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

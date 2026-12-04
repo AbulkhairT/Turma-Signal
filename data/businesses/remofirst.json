@@ -1,0 +1,97 @@
+{
+  "slug": "remofirst",
+  "name": "RemoFirst",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "professional-services"
+  ],
+  "summary": "Employer-of-record platform for hiring, paying and managing remote employees across many countries.",
+  "description": "RemoFirst is an employer-of-record and global payroll platform that lets companies hire and pay employees and contractors abroad without setting up local entities. It was founded in 2021 by Nurasyl Serik, born in Almaty, Kazakhstan, with co-founder Vladimir Fedoriv, who was born in Ukraine. The company is headquartered in San Francisco and has raised a $25 million Series A.",
+  "founded": 2021,
+  "stage": "series-a",
+  "programs": [],
+  "website": "https://www.remofirst.com",
+  "publicContact": {
+    "careersUrl": "https://www.remofirst.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Nurasyl Serik",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Forbes Kazakhstan says the RemoFirst founder and CEO was born in Almaty.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Vladimir Fedoriv",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Forbes Kazakhstan identifies Fedoriv as a co-founder born in Ukraine.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://forbes.kz/articles/uroki_uspeha_1670814476",
+      "title": "Как казахстанец основал глобальный сервис и привлёк $14 млн инвестиций",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Forbes Kazakhstan"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cbinsights.com/company/remofirst",
+      "title": "RemoFirst company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CB Insights"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.remofirst.com/",
+      "title": "RemoFirst",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "RemoFirst"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

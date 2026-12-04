@@ -1,0 +1,97 @@
+{
+  "slug": "nineninesix-ai",
+  "name": "NineNineSix.ai",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Develops low-latency speech and text-to-speech models and APIs for real-time voice agents.",
+  "description": "NineNineSix builds speech AI, including the open KaniTTS text-to-speech models and a full-duplex voice agent offered through an API or as open weights. It was founded in 2025 by Nursultan Bakashov, Ulan Abdurazakov and Denis Pavlov, a team described in the press as Kyrgyz and supported by Kyrgyzstan's High Technology Park. Its website lists an office in Emeryville, California.",
+  "founded": 2025,
+  "programs": [],
+  "website": "https://nineninesix.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Emeryville",
+      "state": "CA",
+      "lat": 37.8313,
+      "lng": -122.2852,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ulanbek Abdurazakov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "24.kg identifies him as one of the three developers of the Kyrgyz team behind NineNineSix's voice model.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Nursultan Bakashov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "24.kg lists him among the developers of the Kyrgyz team that built NineNineSix's speech model.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://24.kg/english/346221__Kyrgyz_startup_develops_world-class_voice_model",
+      "title": "Kyrgyz startup develops world-class voice model",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "24.kg"
+    },
+    {
+      "id": "s2",
+      "url": "https://timesca.com/nineninesix-kyrgyz-startup-ai-voice-market/",
+      "title": "NineNineSix: Kyrgyz startup in the AI voice market",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "The Times of Central Asia"
+    },
+    {
+      "id": "s3",
+      "url": "https://nineninesix.ai",
+      "title": "NineNineSix",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "NineNineSix"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

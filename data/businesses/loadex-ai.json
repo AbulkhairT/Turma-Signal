@@ -1,0 +1,86 @@
+{
+  "slug": "loadex-ai",
+  "name": "Loadex AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "logistics"
+  ],
+  "summary": "AI dispatching software that helps US trucking companies evaluate loads and send offers to brokers.",
+  "description": "Loadex AI offers an AI dispatch platform for trucking carriers that parses rate confirmations, shows net profit per load, emails broker offers and tracks loads and drivers. It was co-founded by Aigerim Birnazarova from Kyrgyzstan together with Chicago trucking manager Aman Seidakmatov and developers from Bishkek. The company is based in Chicago and went through Alchemist's AlchemistX program, raising a $1.6 million pre-seed round.",
+  "stage": "pre-seed",
+  "programs": [
+    "Alchemist Accelerator"
+  ],
+  "website": "https://www.loadex.ai",
+  "publicContact": {
+    "contactUrl": "https://www.loadex.ai/#contact"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Aigerim Birnazarova",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "The Tech describes Birnazarova as a Kyrgyzstan-born co-founder and COO of Loadex AI now based in Chicago.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://the-tech.media/en/articles/raised-1-6-million-and-entered-top-3-of-alchemist-accelerator-the-story-of-loadex-ai-startup-from-kyrgyzstan",
+      "title": "Raised $1.6 million and entered top-3 of Alchemist Accelerator: the story of Loadex AI startup from Kyrgyzstan",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cbinsights.com/company/loadex",
+      "title": "Loadex company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ],
+      "publisher": "CB Insights"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.loadex.ai/",
+      "title": "Loadex",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Loadex AI"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

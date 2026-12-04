@@ -1,0 +1,86 @@
+{
+  "slug": "ekho-labs",
+  "name": "Ekho Labs",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "ai"
+  ],
+  "summary": "AI-assisted supply chain service that anticipates shipping disruptions and helps manufacturers reroute and replenish orders.",
+  "description": "Ekho Labs uses AI agents alongside human planners to forecast freight and supply disruptions, recommend shipping options and manage inventory replenishment for manufacturers. It was founded by Alina Park (Pak), who grew up in Astana, Kazakhstan, and was previously a founding engineer at Inca Digital. The company is based in New York City and took part in Y Combinator's Summer 2026 batch.",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://ekholabs.com",
+  "publicContact": {
+    "email": "contact@ekholabs.com"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Alina Pak",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business reports that the Ekho Labs founder grew up in Astana and calls her the first Kazakhstani solo founder accepted to Y Combinator.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2026-08-13/devushka-iz-astani-stala-pervoy-kazahstankoy-popavshey-v-y-combinator-kak-solo-faunder/",
+      "title": "Девушка из Астаны стала первой казахстанкой, попавшей в Y Combinator как соло-фаундер",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/ekho-labs",
+      "title": "Ekho Labs",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://ekholabs.com/",
+      "title": "Ekho Labs",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Ekho Labs"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

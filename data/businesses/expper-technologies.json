@@ -1,0 +1,100 @@
+{
+  "slug": "expper-technologies",
+  "name": "Expper Technologies",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "health",
+    "ai"
+  ],
+  "summary": "Maker of Robin, a companion robot that supports the emotional wellbeing of children and older patients in care settings.",
+  "description": "Expper Technologies builds Robin, a social robot that interacts with pediatric and geriatric patients to reduce loneliness and stress in healthcare facilities. It was founded in 2017 by Armenian entrepreneur Karen Khachikyan, who first developed robots in Armenia before moving to Los Angeles for a study with UCLA Mattel Children's Hospital. The company's US address is in Glendale, California, and it keeps engineering operations in Armenia.",
+  "founded": 2017,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://robinrobot.com",
+  "publicContact": {
+    "email": "info@expper.tech",
+    "contactUrl": "https://robinrobot.com/contact/",
+    "careersUrl": "https://robinrobot.com/tag/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Glendale",
+      "state": "CA",
+      "lat": 34.1425,
+      "lng": -118.2551,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Karen Khachikyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Berkeley Haas describes Khachikyan as being from Armenia, and LA TechWatch calls the founder Armenian.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://newsroom.haas.berkeley.edu/how-karen-khachikyan-emba-27-built-robin-the-robot-to-combat-loneliness-in-healthcare-facilities/",
+      "title": "How Karen Khachikyan built Robin the Robot to combat loneliness in healthcare facilities",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Berkeley Haas Newsroom"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.latechwatch.com/?p=24306",
+      "title": "Expper Technologies profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "LA TechWatch"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cbinsights.com/company/expper-technologies",
+      "title": "Expper Technologies company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CB Insights"
+    },
+    {
+      "id": "s4",
+      "url": "https://robinrobot.com/",
+      "title": "Robin the Robot",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Expper Technologies"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

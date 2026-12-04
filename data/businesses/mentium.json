@@ -1,0 +1,85 @@
+{
+  "slug": "mentium",
+  "name": "Mentium",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "logistics"
+  ],
+  "summary": "AI agents that handle calls, emails and texts for freight brokerages and logistics teams.",
+  "description": "Mentium provides AI digital workers that automate communication and back-office tasks across the freight load cycle for brokerages and logistics companies. It was co-founded in 2023 by CEO Aziz Satarov, a native of Kyrgyzstan with a logistics consulting background, and CTO Matthieu Berger. The Austin, Texas company raised a $3.2 million seed round led by Lerer Hippeau in October 2025.",
+  "founded": 2023,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.mentium.io",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Aziz Satarov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "The Tech reports that Mentium was founded by Aziz Satarov, a native of Kyrgyzstan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://the-tech.kz/kompaniya-mentium-osnovannaya-urozhenczem-kyrgyzstana-privlekla-32-milliona-v-novom-raunde-investiczij/",
+      "title": "Mentium, founded by a native of Kyrgyzstan, raised $3.2 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s2",
+      "url": "https://techstartups.com/2025/10/09/mentium-raises-3-2m-in-funding-to-bring-ai-digital-workers-to-freight-brokerages-and-logistics/",
+      "title": "Mentium raises $3.2M in funding to bring AI digital workers to freight brokerages and logistics",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Tech Startups"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.freightwaves.com/news/exclusive-mentium-raises-3-2-million-to-bring-modern-technology-to-freight-brokerages",
+      "title": "Exclusive: Mentium raises $3.2 million to bring modern technology to freight brokerages",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "FreightWaves"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

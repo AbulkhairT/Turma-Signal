@@ -1,0 +1,87 @@
+{
+  "slug": "codesignal",
+  "name": "CodeSignal",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "education",
+    "ai"
+  ],
+  "summary": "Technical skills assessment and AI-driven learning platform for hiring and upskilling engineers.",
+  "description": "CodeSignal offers coding assessments, interview tools and AI-powered learning used by companies to hire and train technical talent. It launched in 2015 (originally as CodeFights), co-founded by Tigran Sloyan, Aram Shatakhtsyan and Sophia Baik; Sloyan and Shatakhtsyan grew up in Yerevan, Armenia. The company is based in San Francisco.",
+  "founded": 2015,
+  "programs": [],
+  "website": "https://codesignal.com",
+  "publicContact": {
+    "careersUrl": "https://codesignal.com/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Tigran Sloyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Hyetert reports that Sloyan grew up in Yerevan, Armenia.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Aram Shatakhtsyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Hyetert reports that Shatakhtsyan grew up in Yerevan, Armenia.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://hyetert.org/2020/12/08/these-armenian-immigrants-raised-38-million-to-reduce-bias-in-hiring-with-codesignal/",
+      "title": "These Armenian immigrants raised $38 million to reduce bias in hiring with CodeSignal",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Hyetert"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cnbc.com/2019/11/12/codesignal-cnbc-upstart-100.html",
+      "title": "CodeSignal: 2019 CNBC Upstart 100",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CNBC"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

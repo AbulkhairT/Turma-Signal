@@ -1,0 +1,85 @@
+{
+  "slug": "4stay",
+  "name": "4stay",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "real-estate",
+    "education"
+  ],
+  "summary": "Online marketplace for furnished, flexible-term housing aimed at students and interns.",
+  "description": "4stay runs a marketplace for furnished rooms and apartments on flexible leases, mainly serving students, interns and educational institutions, with no upfront deposit. It was launched in 2017 by Akobir Azamovich Akhmedov, who was born in Khujand, Tajikistan, together with co-founder Faridun Nazarov. The company lists its headquarters in McLean, Virginia.",
+  "founded": 2017,
+  "programs": [],
+  "website": "https://4stay.com",
+  "publicContact": {
+    "email": "info@4stay.com",
+    "careersUrl": "https://4stay.com/jobs"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "McLean",
+      "state": "VA",
+      "lat": 38.9339,
+      "lng": -77.1773,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Akobir Azamovich Akhmedov",
+      "role": "co-founder",
+      "countries": [
+        "TJ"
+      ],
+      "basis": "AramcoWorld reports he was born in Khujand, Tajikistan and moved to the US at 18 before co-founding 4stay.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://aramcoworld.com/articles/2020/the-staying-power-of-4stay",
+      "title": "The Staying Power of 4stay",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "AramcoWorld"
+    },
+    {
+      "id": "s2",
+      "url": "https://about.4stay.com/",
+      "title": "About 4stay",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "4stay"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.arlnow.com/2017/04/03/making-the-student-housing-search-easier-with-4stay/",
+      "title": "Making the student housing search easier with 4stay",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "ARLnow"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

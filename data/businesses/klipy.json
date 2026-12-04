@@ -1,0 +1,87 @@
+{
+  "slug": "klipy",
+  "name": "KLIPY",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "media",
+    "software",
+    "ai"
+  ],
+  "summary": "APIs that let apps search, share and monetize GIFs, stickers, memes, clips and mini-games.",
+  "description": "KLIPY provides developer APIs and plugins for searching and sharing GIFs, stickers, memes, short clips and mini-games, with contextual ads for monetization. It was started in 2022 (originally as Kikliko) by Georgian founders including CEO Givi Beridze and Waska Chaduneli, and is based in San Francisco. It has raised seed funding and joined Google's AI Futures Fund.",
+  "founded": 2022,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://klipy.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Givi Beridze",
+      "role": "co-founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "AIN.UA reports KLIPY as a Georgian-founded startup started by Georgians, naming Beridze as co-founder and CEO.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Waska Chaduneli",
+      "role": "co-founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "AIN.UA names Chaduneli among the Georgian founders of KLIPY.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.ain.ua/2025/04/03/klipy-raises-12m-in-seed-funding",
+      "title": "Georgian-founded startup KLIPY raises $1.2M in seed funding",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "AIN.UA"
+    },
+    {
+      "id": "s2",
+      "url": "https://klipy.com/blog/backedbygoogle",
+      "title": "KLIPY Raises $3.8M from Google AIFF and other investors",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "KLIPY"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

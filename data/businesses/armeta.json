@@ -1,0 +1,88 @@
+{
+  "slug": "armeta",
+  "name": "Armeta",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "construction"
+  ],
+  "summary": "AI platform for construction design review, cost estimating and permit preparation.",
+  "description": "Armeta uses AI to help designers, developers and contractors estimate costs and prepare permit submissions, and to speed up official review of construction projects. It was founded in 2025 by Kazakhstani entrepreneurs Temirlan Rakhmetzhanov (CEO), Sanzhar Rakhmetzhanov and Nuraly Baktygaliev, with R&D in Astana. The CEO works from the company's San Francisco office, and the team joined the Alchemist Accelerator.",
+  "founded": 2025,
+  "programs": [
+    "Alchemist Accelerator"
+  ],
+  "website": "https://armeta.ai",
+  "publicContact": {
+    "careersUrl": "https://armeta.ai/company/careers/"
+  },
+  "locations": [
+    {
+      "label": "US office",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Temirlan Rakhmetzhanov",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business and Astana Hub describe Armeta's founders, including Temirlan Rakhmetzhanov, as Kazakhstani innovators.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Sanzhar Rakhmetzhanov",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business describes the Astana-based co-founder as one of the Kazakhstani founders of Armeta.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2025-12-01/kazakh-innovators-have-found-a-way-to-improve-construction-using-ai-and-have-already-raised-1-million/",
+      "title": "Kazakh Innovators Have Found a Way To Improve Construction Using AI And Have Already Raised $1 Million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://the-tech.media/en/articles/how-a-kazakh-startup-is-changing-the-rules-in-the-construction-industry-the-story-of-armeta",
+      "title": "How a Kazakh startup is changing the rules in the construction industry: the story of Armeta",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "The Tech"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "epam-systems",
+  "name": "EPAM Systems",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software",
+    "professional-services"
+  ],
+  "summary": "Global software engineering and digital product services company listed on the NYSE.",
+  "description": "EPAM Systems builds software, digital platforms and product designs for large clients around the world. Arkadiy Dobkin and Leo Lozner founded it in 1993 in New Jersey and Minsk, Belarus. The company is headquartered in Newtown, Pennsylvania, and employs tens of thousands of engineers globally.",
+  "founded": 1993,
+  "stage": "public",
+  "programs": [],
+  "website": "https://www.epam.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Newtown",
+      "state": "PA",
+      "lat": 40.229,
+      "lng": -74.9368,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Arkadiy Dobkin",
+      "role": "founder",
+      "countries": [
+        "BY"
+      ],
+      "basis": "His Wikipedia biography records his birth in Minsk, Belarus; bne IntelliNews says he founded EPAM in Minsk at 25.",
+      "sourceIds": [
+        "wikipedia-dobkin",
+        "intellinews"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-dobkin",
+      "url": "https://en.wikipedia.org/wiki/Arkadiy_Dobkin",
+      "title": "Arkadiy Dobkin",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "intellinews",
+      "url": "https://www.intellinews.com/epam-the-software-giant-that-strode-out-of-belarus-97620",
+      "title": "EPAM, the software giant that strode out of Belarus",
+      "publisher": "bne IntelliNews",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/EPAM_Systems",
+      "title": "EPAM Systems",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

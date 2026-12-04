@@ -5,11 +5,12 @@ import { CategoryBadge, Tag } from "@/components/badges";
 import { InterestForm } from "@/components/forms/interest-form";
 import { CheckedOn } from "@/components/freshness";
 import { CATEGORY_INFO, displayCategory } from "@/lib/directory/categories";
-import { countryName } from "@/lib/directory/countries";
+import { countryFlag, countryName } from "@/lib/directory/countries";
+import { Monogram } from "@/components/company-card";
 import { getPublishedBusiness, getPublishedBusinesses } from "@/lib/directory/data";
 import { formatDate, hostname } from "@/lib/directory/format";
 import { industryLabel } from "@/lib/directory/industries";
-import { WORK_ARRANGEMENT_LABELS } from "@/lib/directory/schema";
+import { STAGE_LABELS, WORK_ARRANGEMENT_LABELS } from "@/lib/directory/schema";
 import { stateName } from "@/lib/directory/us-states";
 import { getTurnstileSiteKey, isSubmissionStorageConfigured } from "@/lib/submissions/config";
 
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return { title: business.name, description: business.summary };
 }
 
-const ROLE_LABELS = { founder: "Founder", "co-founder": "Co-founder", owner: "Owner", "founding-family": "Founding family" } as const;
+const ROLE_LABELS = { founder: "Founder", "co-founder": "Co-founder", owner: "Owner", "co-owner": "Co-owner", "founding-family": "Founding family" } as const;
 const SUPPORT_LABELS = {
   existence: "Business",
   connection: "Founder/owner connection",
@@ -58,11 +59,19 @@ export default async function BusinessPage({ params }: PageProps) {
         <div className="flex flex-wrap items-center gap-2">
           <CategoryBadge category={category} size="md" />
           {business.storefront && <CategoryBadge category="smb" size="md" />}
+          {business.programs.map((program) => (
+            <span key={program} className="rounded-full bg-[#FF6600]/10 px-3 py-1 text-sm font-semibold text-[#C24E00]">
+              {program}
+            </span>
+          ))}
           {business.industries.map((industry) => (
             <Tag key={industry}>{industryLabel(industry)}</Tag>
           ))}
         </div>
-        <h1 className="text-4xl font-semibold sm:text-5xl">{business.name}</h1>
+        <div className="flex items-center gap-4">
+          <Monogram name={business.name} category={category} size={64} />
+          <h1 className="text-4xl font-bold sm:text-5xl">{business.name}</h1>
+        </div>
         {business.formerNames.length > 0 && (
           <p className="text-sm text-ink-muted">Also known as {business.formerNames.join(", ")}</p>
         )}
@@ -75,7 +84,7 @@ export default async function BusinessPage({ params }: PageProps) {
       <div className="grid gap-10 py-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="space-y-10">
           <section aria-labelledby="about-heading" className="space-y-3">
-            <h2 id="about-heading" className="text-2xl font-semibold">About</h2>
+            <h2 id="about-heading" className="text-2xl font-bold">About</h2>
             <p className="text-ink-soft">{business.description}</p>
             <p className="text-sm text-ink-muted">
               <strong className="font-medium text-ink">{CATEGORY_INFO[category].label}:</strong> {CATEGORY_INFO[category].definition}
@@ -84,7 +93,7 @@ export default async function BusinessPage({ params }: PageProps) {
 
           <section aria-labelledby="connection-heading" className="space-y-4">
             <div>
-              <h2 id="connection-heading" className="text-2xl font-semibold">Founder & owner connection</h2>
+              <h2 id="connection-heading" className="text-2xl font-bold">Founder & owner connection</h2>
               <p className="mt-1 text-sm text-ink-muted">
                 Listed only as stated by the cited public sources. We never infer anyone&apos;s origin from a name or language.
               </p>
@@ -120,7 +129,7 @@ export default async function BusinessPage({ params }: PageProps) {
 
           <section aria-labelledby="jobs-heading" className="space-y-4">
             <div>
-              <h2 id="jobs-heading" className="text-2xl font-semibold">Jobs</h2>
+              <h2 id="jobs-heading" className="text-2xl font-bold">Jobs</h2>
               <p className="mt-1 text-sm">
                 {business.hiring.status === "unknown" && business.jobs.length === 0 && (
                   <span className="text-ink-muted">
@@ -160,7 +169,7 @@ export default async function BusinessPage({ params }: PageProps) {
             )}
 
             <div className="card p-5 sm:p-6">
-              <h3 className="text-xl font-semibold">
+              <h3 className="text-xl font-bold">
                 {business.jobs.length > 0 ? "Don't see the right role?" : "Express interest"}
               </h3>
               <p className="mb-5 mt-1 text-sm text-ink-soft">
@@ -178,7 +187,7 @@ export default async function BusinessPage({ params }: PageProps) {
           </section>
 
           <section aria-labelledby="sources-heading" className="space-y-3">
-            <h2 id="sources-heading" className="text-2xl font-semibold">Sources</h2>
+            <h2 id="sources-heading" className="text-2xl font-bold">Sources</h2>
             <ol className="space-y-2 text-sm">
               {business.sources.map((source) => (
                 <li key={source.id} className="rounded-xl border border-line bg-white p-3">
@@ -212,8 +221,14 @@ export default async function BusinessPage({ params }: PageProps) {
             </div>
             <div>
               <p className="eyebrow mb-1">Founder/owner from</p>
-              <p>{countries.map(countryName).join(", ")}</p>
+              <p>{countries.map((code) => `${countryFlag(code)} ${countryName(code)}`).join(", ")}</p>
             </div>
+            {business.stage && (
+              <div>
+                <p className="eyebrow mb-1">Stage</p>
+                <p>{STAGE_LABELS[business.stage]}</p>
+              </div>
+            )}
             {business.founded && (
               <div>
                 <p className="eyebrow mb-1">Founded</p>

@@ -1,0 +1,73 @@
+{
+  "slug": "hungry-hun",
+  "name": "Hungry Hun",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Fast-casual Kazakh restaurant in Kalispell, Montana, with kebabs, lagman and 'Kazakh pho'.",
+  "description": "Hungry Hun serves fresh takes on Kazakh and Central Asian dishes, including kebabs, Uyghur lagman and kespe noodle soup, from the Kalispell Center Mall. It is run by longtime friends Almaz Yussupov, the head chef, and Anel Tucker.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Kalispell",
+      "state": "MT",
+      "lat": 48.1966,
+      "lng": -114.3127,
+      "precision": "neighborhood",
+      "label": "Kalispell Center Mall"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Almaz Yussupov",
+      "role": "co-owner",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Flathead Beacon says he and Anel Tucker are friends from Almaty, Kazakhstan, and that he ran a restaurant there before moving to the US in 2019.",
+      "sourceIds": [
+        "flatheadbeacon"
+      ]
+    },
+    {
+      "person": "Anel Tucker",
+      "role": "co-owner",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Flathead Beacon describes Almaty, Kazakhstan, as the hometown of both restaurateurs.",
+      "sourceIds": [
+        "flatheadbeacon"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "flatheadbeacon",
+      "url": "https://flatheadbeacon.com/2023/10/20/hungry-hun-kazakhstani-restaurant-kalispell/",
+      "title": "Hungry Hun, Kazakhstani restaurant in Kalispell",
+      "publisher": "Flathead Beacon",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -53,7 +53,7 @@ export function SuggestForm({ businesses, enabled, turnstileSiteKey }: Props) {
   if (state.status === "success") {
     return (
       <div role="status" className="space-y-3 rounded-2xl border border-smb-200 bg-smb-50 p-6">
-        <p className="font-display text-xl font-semibold text-smb-700">Thank you, it&apos;s in the review queue.</p>
+        <p className="text-xl font-bold text-smb-700">Thank you, it&apos;s in the review queue.</p>
         <p className="text-sm text-ink-soft">
           A maintainer checks every suggestion against public sources before anything changes on the site. If you left an
           email, we may write to you if we need more information.

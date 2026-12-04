@@ -1,0 +1,72 @@
+{
+  "slug": "chama-mama",
+  "name": "Chama Mama",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Georgian restaurant in Chelsea, Manhattan, with a bakery concept in Bushwick.",
+  "description": "Chama Mama shares Georgian food and hospitality, from adjaruli khachapuri to khinkali, at its Chelsea restaurant, which opened in 2019, and has expanded with a Georgian bakery in Brooklyn.",
+  "founded": 2019,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7385,
+      "lng": -73.999,
+      "precision": "neighborhood",
+      "label": "Chelsea"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Tamara Chubinidze",
+      "role": "owner",
+      "countries": [
+        "GE"
+      ],
+      "basis": "Culture Trip describes her as a native Georgian and the owner of Chama Mama.",
+      "sourceIds": [
+        "culturetrip"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "culturetrip",
+      "url": "https://theculturetrip.com/north-america/usa/new-york/new-york-city/articles/khachapuri-finds-a-home-in-new-york-city",
+      "title": "Khachapuri Finds a Home in New York City",
+      "publisher": "Culture Trip",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "resy",
+      "url": "https://blog.resy.com/2024/04/chama-mama-nyc/",
+      "title": "How Chama Mama Celebrates Georgian Cuisine and Culture, in Five Dishes",
+      "publisher": "Resy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

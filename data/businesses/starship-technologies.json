@@ -1,0 +1,82 @@
+{
+  "slug": "starship-technologies",
+  "name": "Starship Technologies",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "ai"
+  ],
+  "summary": "Autonomous sidewalk robots that deliver food and groceries on campuses and in cities.",
+  "description": "Starship Technologies builds small self-driving delivery robots that handle food and grocery orders on college campuses and in neighborhoods in several countries. Skype co-founders Ahti Heinla and Janus Friis launched it in 2014. Its business headquarters is in San Francisco, with engineering in Estonia and R&D in Helsinki.",
+  "founded": 2014,
+  "programs": [],
+  "website": "https://www.starship.xyz",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city",
+      "label": "Business headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ahti Heinla",
+      "role": "co-founder",
+      "countries": [
+        "EE"
+      ],
+      "basis": "Digital Trends describes Heinla as an Estonian entrepreneur and Friis as Danish.",
+      "sourceIds": [
+        "digitaltrends"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digitaltrends",
+      "url": "https://www.digitaltrends.com/cool-tech/how-starship-technologies-created-delivery-robots/",
+      "title": "How Starship Technologies created delivery robots",
+      "publisher": "Digital Trends",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "starship-about",
+      "url": "https://starship.xyz/about/",
+      "title": "About Starship",
+      "publisher": "Starship Technologies",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Starship_Technologies",
+      "title": "Starship Technologies",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

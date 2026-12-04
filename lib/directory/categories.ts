@@ -1,4 +1,4 @@
-export const CATEGORY_IDS = ["startup", "smb"] as const;
+export const CATEGORY_IDS = ["startup", "smb", "large"] as const;
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
 /** What the visitor picks in the filter. "storefront" is a subset of "smb". */
@@ -21,6 +21,14 @@ export const CATEGORY_INFO = {
     badgeClass: "bg-smb-50 text-smb-700 ring-smb-200",
     dotClass: "bg-smb-600"
   },
+  large: {
+    label: "Large company",
+    pluralLabel: "Large companies",
+    definition:
+      "An established company operating at scale: publicly traded, acquired by a major company, or privately held with a large global workforce. Kept apart from startups so early-stage companies stay easy to find.",
+    badgeClass: "bg-large-50 text-large-700 ring-large-200",
+    dotClass: "bg-large-600"
+  },
   storefront: {
     label: "Store & local",
     pluralLabel: "Stores & local businesses",
@@ -34,6 +42,13 @@ export const CATEGORY_INFO = {
 export type CategoryKey = keyof typeof CATEGORY_INFO;
 
 /** The single visual category for a record: storefront wins over plain SMB. */
+export const CATEGORY_COLORS: Record<CategoryKey, string> = {
+  startup: "#1F5BFF",
+  smb: "#0E9F6E",
+  storefront: "#F08C00",
+  large: "#7C3AED"
+};
+
 export function displayCategory(category: CategoryId, storefront: boolean): CategoryKey {
   if (category === "smb" && storefront) return "storefront";
   return category;

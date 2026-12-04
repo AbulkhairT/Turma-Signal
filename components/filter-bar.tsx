@@ -11,153 +11,175 @@ type Props = {
   onReset: () => void;
   industries: Option[];
   countries: Option[];
+  stages: Option[];
   places: { states: PlaceOption[]; cities: PlaceOption[] };
   categoryCounts: Record<CategoryFilter, number>;
+  ycCount: number;
 };
 
-const CATEGORY_TABS: { value: CategoryFilter; label: string; hint?: string }[] = [
-  { value: "all", label: "All" },
-  { value: "startup", label: CATEGORY_INFO.startup.pluralLabel, hint: CATEGORY_INFO.startup.definition },
-  { value: "smb", label: "Small & medium", hint: CATEGORY_INFO.smb.definition },
-  { value: "storefront", label: "Stores & local", hint: CATEGORY_INFO.storefront.definition }
+const CATEGORY_CHIPS: { value: Exclude<CategoryFilter, "all">; label: string }[] = [
+  { value: "startup", label: "Startups" },
+  { value: "smb", label: "Small & medium" },
+  { value: "storefront", label: "Stores & local" },
+  { value: "large", label: "Large companies" }
 ];
 
-export function FilterBar({ filters, onChange, onReset, industries, countries, places, categoryCounts }: Props) {
+export function FilterChips({ filters, onChange, onReset, industries, countries, stages, places, categoryCounts, ycCount }: Props) {
   const set = <K extends keyof Filters>(key: K, value: Filters[K]) => onChange({ ...filters, [key]: value });
   const active = activeFilterCount(filters);
+  const ycOn = filters.program === "Y Combinator";
 
   return (
-    <div className="space-y-3">
-      <div role="radiogroup" aria-label="Business category" className="flex flex-wrap gap-2">
-        {CATEGORY_TABS.map((tab) => {
-          const selected = filters.category === tab.value;
-          return (
-            <button
-              key={tab.value}
-              type="button"
-              role="radio"
-              aria-checked={selected}
-              title={tab.hint}
-              onClick={() => set("category", tab.value)}
-              className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm transition ${
-                selected ? "border-ink bg-ink text-paper" : "border-line-strong bg-white text-ink hover:border-ink"
-              }`}
-            >
-              {tab.value !== "all" && (
-                <span
-                  aria-hidden="true"
-                  className={`h-2 w-2 rounded-full ${CATEGORY_INFO[tab.value].dotClass} ${selected ? "ring-2 ring-white/70" : ""}`}
-                />
-              )}
-              {tab.label}
-              <span className={`text-xs tabular-nums ${selected ? "text-paper/70" : "text-ink-muted"}`}>
-                {categoryCounts[tab.value]}
-              </span>
-            </button>
-          );
-        })}
-      </div>
+    <div className="no-scrollbar -mx-3 flex items-center gap-2 overflow-x-auto px-3 py-1" role="toolbar" aria-label="Filters">
+      <button
+        type="button"
+        aria-pressed={filters.category === "all"}
+        onClick={() => set("category", "all")}
+        className={`chip ${filters.category === "all" ? "chip-active" : ""}`}
+      >
+        All <span className={filters.category === "all" ? "text-accent-warm" : "text-ink-muted"}>{categoryCounts.all}</span>
+      </button>
 
-      <div className="grid grid-cols-2 gap-2 md:grid-cols-3 lg:grid-cols-[minmax(12rem,1.6fr)_repeat(5,minmax(0,1fr))]">
-        <label className="col-span-2 md:col-span-3 lg:col-span-1">
-          <span className="sr-only">Search</span>
-          <span className="relative block">
-            <svg className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-muted" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-              <circle cx="7" cy="7" r="4.5" />
-              <path d="M10.5 10.5L14 14" strokeLinecap="round" />
-            </svg>
-            <input
-              type="search"
-              value={filters.q}
-              onChange={(event) => set("q", event.target.value)}
-              placeholder="Search name, city, industry…"
-              className="field pl-9"
-              maxLength={120}
-            />
-          </span>
-        </label>
+      {CATEGORY_CHIPS.map((chip) => {
+        const on = filters.category === chip.value;
+        return (
+          <button
+            key={chip.value}
+            type="button"
+            aria-pressed={on}
+            title={CATEGORY_INFO[chip.value].definition}
+            onClick={() => set("category", on ? "all" : chip.value)}
+            className={`chip ${on ? "chip-active" : ""}`}
+          >
+            <span aria-hidden="true" className={`h-2 w-2 rounded-full ${CATEGORY_INFO[chip.value].dotClass}`} />
+            {chip.label}
+            <span className={`tabular-nums ${on ? "text-white/70" : "text-ink-muted"}`}>{categoryCounts[chip.value]}</span>
+          </button>
+        );
+      })}
 
-        <Select label="Industry" value={filters.industry} onChange={(value) => set("industry", value)} placeholder="Any industry" options={industries} />
+      <SelectChip label="Sector" value={filters.industry} onChange={(value) => set("industry", value)} options={industries} />
+      <SelectChip label="Origin" value={filters.country} onChange={(value) => set("country", value)} options={countries} />
+      <SelectChip
+        label="Location"
+        value={filters.place}
+        onChange={(value) => set("place", value)}
+        groups={[
+          { label: "States", options: places.states },
+          { label: "Cities", options: places.cities }
+        ]}
+      />
+      <SelectChip label="Stage" value={filters.stage} onChange={(value) => set("stage", value)} options={stages} />
+      <SelectChip
+        label="Hiring"
+        value={filters.hiring}
+        onChange={(value) => set("hiring", value as Filters["hiring"])}
+        options={[
+          { value: "hiring", label: "Verified openings" },
+          { value: "unknown", label: "Status unknown" },
+          { value: "not_hiring", label: "No openings found" }
+        ]}
+      />
+      <SelectChip
+        label="Work"
+        value={filters.work}
+        onChange={(value) => set("work", value as Filters["work"])}
+        options={[
+          { value: "on_site", label: "On-site" },
+          { value: "hybrid", label: "Hybrid" },
+          { value: "remote", label: "Remote" }
+        ]}
+      />
 
-        <label>
-          <span className="sr-only">City or state</span>
-          <select className="field" value={filters.place} onChange={(event) => set("place", event.target.value)}>
-            <option value="">Anywhere in the US</option>
-            {places.states.length > 0 && (
-              <optgroup label="States">
-                {places.states.map((option) => (
-                  <option key={option.value} value={option.value}>{option.label}</option>
-                ))}
-              </optgroup>
-            )}
-            {places.cities.length > 0 && (
-              <optgroup label="Cities">
-                {places.cities.map((option) => (
-                  <option key={option.value} value={option.value}>{option.label}</option>
-                ))}
-              </optgroup>
-            )}
-          </select>
-        </label>
+      {ycCount > 0 && (
+        <button
+          type="button"
+          aria-pressed={ycOn}
+          onClick={() => set("program", ycOn ? "" : "Y Combinator")}
+          className={`chip ${ycOn ? "chip-active" : ""}`}
+        >
+          YC <span className={ycOn ? "text-white/70" : "text-ink-muted"}>{ycCount}</span>
+        </button>
+      )}
 
-        <Select label="Founder or owner from" value={filters.country} onChange={(value) => set("country", value)} placeholder="Any country" options={countries} />
-
-        <Select
-          label="Hiring"
-          value={filters.hiring}
-          onChange={(value) => set("hiring", value as Filters["hiring"])}
-          placeholder="Any hiring status"
-          options={[
-            { value: "hiring", label: "Hiring / verified openings" },
-            { value: "unknown", label: "Hiring status unknown" },
-            { value: "not_hiring", label: "No openings found" }
-          ]}
-        />
-
-        <Select
-          label="Work arrangement"
-          value={filters.work}
-          onChange={(value) => set("work", value as Filters["work"])}
-          placeholder="Any work setup"
-          options={[
-            { value: "on_site", label: "On-site" },
-            { value: "hybrid", label: "Hybrid" },
-            { value: "remote", label: "Remote" }
-          ]}
-        />
-      </div>
+      <label className="chip relative cursor-pointer">
+        <span className="text-ink-muted">Sort</span>
+        <span>{filters.sort === "verified" ? "Recently verified" : filters.sort === "founded" ? "Newest" : "Name A–Z"}</span>
+        <Chevron />
+        <select
+          aria-label="Sort businesses"
+          className="absolute inset-0 cursor-pointer opacity-0"
+          value={filters.sort}
+          onChange={(event) => set("sort", event.target.value as Filters["sort"])}
+        >
+          <option value="name">Name A–Z</option>
+          <option value="verified">Recently verified</option>
+          <option value="founded">Newest founded</option>
+        </select>
+      </label>
 
       {active > 0 && (
-        <button type="button" onClick={onReset} className="text-sm text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-ink">
-          Clear {active} filter{active === 1 ? "" : "s"}
+        <button type="button" onClick={onReset} className="chip border-dashed !shadow-none">
+          Clear {active}
         </button>
       )}
     </div>
   );
 }
 
-function Select({
+function SelectChip({
   label,
   value,
   onChange,
-  placeholder,
-  options
+  options,
+  groups
 }: {
   label: string;
   value: string;
   onChange: (value: string) => void;
-  placeholder: string;
-  options: Option[];
+  options?: Option[];
+  groups?: { label: string; options: Option[] }[];
 }) {
+  const all = options ?? groups?.flatMap((group) => group.options) ?? [];
+  const current = all.find((option) => option.value === value);
+  const on = Boolean(value);
+
   return (
-    <label>
-      <span className="sr-only">{label}</span>
-      <select className="field" value={value} onChange={(event) => onChange(event.target.value)} aria-label={label}>
-        <option value="">{placeholder}</option>
-        {options.map((option) => (
-          <option key={option.value} value={option.value}>{option.label}</option>
+    <label className={`chip relative cursor-pointer ${on ? "chip-active" : ""}`}>
+      <span className="max-w-[11rem] truncate">{current ? current.label.replace(/ \(\d+\)$/, "") : label}</span>
+      <Chevron />
+      <select
+        aria-label={label}
+        className="absolute inset-0 cursor-pointer opacity-0"
+        value={value}
+        onChange={(event) => onChange(event.target.value)}
+      >
+        <option value="">Any {label.toLowerCase()}</option>
+        {options?.map((option) => (
+          <option key={option.value} value={option.value}>
+            {option.label}
+          </option>
         ))}
+        {groups?.map((group) =>
+          group.options.length > 0 ? (
+            <optgroup key={group.label} label={group.label}>
+              {group.options.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </optgroup>
+          ) : null
+        )}
       </select>
     </label>
+  );
+}
+
+function Chevron() {
+  return (
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="opacity-70">
+      <path d="M3 4.5L6 7.5L9 4.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
   );
 }

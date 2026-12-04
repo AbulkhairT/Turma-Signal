@@ -13,15 +13,13 @@ const TileMap = dynamic(() => import("./tile-map").then((module) => module.TileM
 
 function MapLoading() {
   return (
-    <div className="grid h-full w-full place-items-center rounded-2xl bg-[#F6F2EB] text-sm text-ink-muted" role="status">
+    <div className="grid h-full w-full place-items-center bg-[#E6EBF1] text-sm text-ink-muted" role="status">
       Loading map…
     </div>
   );
 }
 
-/**
- * Uses the tile map when a style URL is configured, otherwise (or if the tiles fail) the built-in SVG map.
- */
+/** Tile map when a style is available (OpenFreeMap by default); the built-in SVG map otherwise or on failure. */
 export function DirectoryMap(props: MapProps & { base: BaseMapPaths; styleUrl: string | null }) {
   const [tilesFailed, setTilesFailed] = useState(false);
   const { base, styleUrl, ...mapProps } = props;

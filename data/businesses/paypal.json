@@ -1,0 +1,80 @@
+{
+  "slug": "paypal",
+  "name": "PayPal",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "fintech"
+  ],
+  "summary": "Digital payments platform for consumers and merchants, including Venmo and Braintree.",
+  "description": "PayPal runs one of the world's largest online payment networks, letting people and businesses pay, get paid and send money across borders. It grew out of Confinity, which Max Levchin co-founded in 1998. PayPal's corporate headquarters is on North First Street in San Jose, California.",
+  "stage": "public",
+  "programs": [],
+  "website": "https://www.paypal.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Jose",
+      "state": "CA",
+      "lat": 37.3382,
+      "lng": -121.8863,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Max Levchin",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "His Wikipedia biography says he was born in Kyiv, then part of the Ukrainian SSR, and co-founded the company that became PayPal.",
+      "sourceIds": [
+        "wikipedia-levchin"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-levchin",
+      "url": "https://en.wikipedia.org/wiki/Max_Levchin",
+      "title": "Max Levchin",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "komo",
+      "url": "https://komo.ai/directory/paypal-offices",
+      "title": "Where is PayPal headquartered?",
+      "publisher": "Komo",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    },
+    {
+      "id": "wikipedia-archive",
+      "url": "https://webarchive.library.unt.edu/web/20130114165422/http://en.wikipedia.org/wiki/PayPal",
+      "title": "PayPal (archived Wikipedia article)",
+      "publisher": "UNT Web Archive",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

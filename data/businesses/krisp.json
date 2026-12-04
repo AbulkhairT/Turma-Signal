@@ -1,0 +1,96 @@
+{
+  "slug": "krisp",
+  "name": "Krisp",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "productivity"
+  ],
+  "summary": "AI voice technology for calls: noise cancellation, accent conversion, translation and meeting notes.",
+  "description": "Krisp makes AI software that removes background noise from calls, converts accents and translates voice in real time, plus an AI meeting assistant; its SDKs power other communication platforms. Davit Baghdasaryan and Artavazd (Arto) Minasyan founded it in Yerevan in 2017. It is based in Berkeley, California, with its research team in Armenia.",
+  "founded": 2017,
+  "programs": [],
+  "website": "https://krisp.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Berkeley",
+      "state": "CA",
+      "lat": 37.8715,
+      "lng": -122.273,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Davit Baghdasaryan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "TechCrunch says he and his co-founder are from Armenia; Golden notes both were born there.",
+      "sourceIds": [
+        "techcrunch",
+        "golden"
+      ]
+    },
+    {
+      "person": "Artavazd Minasyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "TechCrunch says both co-founders are from Armenia; Golden notes both were born there.",
+      "sourceIds": [
+        "techcrunch",
+        "golden"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/2021/02/16/krisp-nearly-triples-fundraise-with-9m-expansion-after-blockbuster-2020",
+      "title": "Krisp nearly triples fundraise with $9M expansion after blockbuster 2020",
+      "publisher": "TechCrunch",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "golden",
+      "url": "https://golden.com/wiki/Krisp-JNGNM83",
+      "title": "Krisp",
+      "publisher": "Golden",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "wikiwand",
+      "url": "https://www.wikiwand.com/en/articles/Krisp",
+      "title": "Krisp",
+      "publisher": "Wikiwand (Wikipedia)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

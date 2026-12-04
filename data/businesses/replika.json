@@ -1,0 +1,96 @@
+{
+  "slug": "replika",
+  "name": "Replika",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai"
+  ],
+  "summary": "AI companion app that holds personal conversations with millions of users.",
+  "description": "Replika is a chatbot app built as a personal AI companion. Eugenia Kuyda created it in 2017 at Luka, the company she co-founded through Y Combinator. Replika is registered in San Francisco, and its website says the team works remotely without physical offices.",
+  "founded": 2017,
+  "programs": [
+    "Y Combinator"
+  ],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city",
+      "label": "Registered address"
+    }
+  ],
+  "workArrangements": [
+    "remote"
+  ],
+  "connections": [
+    {
+      "person": "Eugenia Kuyda",
+      "role": "founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "MindSite News states she was born in Moscow; Light Reading describes Luka's founders as Russian emigres based in San Francisco.",
+      "sourceIds": [
+        "mindsite",
+        "lightreading"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mindsite",
+      "url": "https://mindsitenews.org/?p=15076",
+      "title": "AI Can't Replace a Therapist, But Millions Use It Like One. Replika's Founder Answers the Critics",
+      "publisher": "MindSite News",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "lightreading",
+      "url": "https://www.lightreading.com/enterprise-cloud/machine-learning-and-ai/after-raising-the-dead-ai-startup-plans-next-step/d/d-id/729944",
+      "title": "After Raising the Dead, AI Startup Plans Next Step",
+      "publisher": "Light Reading",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "yc",
+      "url": "https://ycombinator.com/companies/replika",
+      "title": "Replika",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Replika",
+      "title": "Replika",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "category"
+      ],
+      "note": "Notes the team works remotely."
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

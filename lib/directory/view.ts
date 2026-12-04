@@ -1,7 +1,7 @@
 import { displayCategory, type CategoryId, type CategoryKey } from "./categories";
 import type { CountryCode } from "./countries";
 import { projectPoint } from "./geo";
-import type { Business, HiringStatus, WorkArrangement } from "./schema";
+import type { Business, HiringStatus, Stage, WorkArrangement } from "./schema";
 
 export type EntryPoint = {
   city: string;
@@ -31,6 +31,10 @@ export type DirectoryEntry = {
   jobCount: number;
   workArrangements: WorkArrangement[];
   lastVerified: string;
+  stage: Stage | null;
+  programs: string[];
+  website: string | null;
+  founded: number | null;
 };
 
 export function toEntry(business: Business): DirectoryEntry {
@@ -67,7 +71,11 @@ export function toEntry(business: Business): DirectoryEntry {
     hiringCheckedOn: business.hiring.checkedOn ?? null,
     jobCount: business.jobs.length,
     workArrangements: Array.from(arrangements),
-    lastVerified: business.lastVerified
+    lastVerified: business.lastVerified,
+    stage: business.stage ?? null,
+    programs: business.programs,
+    website: business.website ?? null,
+    founded: business.founded ?? null
   };
 }
 

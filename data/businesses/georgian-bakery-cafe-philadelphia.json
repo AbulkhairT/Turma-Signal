@@ -1,0 +1,63 @@
+{
+  "slug": "georgian-bakery-cafe-philadelphia",
+  "name": "Georgian Bakery & Café",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Georgian restaurant and bakery in Northeast Philadelphia with breads baked in a traditional tone oven.",
+  "description": "Georgian Bakery & Café bakes oblong shoti bread and khachapuri in large tone hearths and serves Georgian stews and grills in Northeast Philadelphia. Its owner also runs a trucking business.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Philadelphia",
+      "state": "PA",
+      "lat": 40.096,
+      "lng": -75.026,
+      "precision": "neighborhood",
+      "label": "Northeast Philadelphia"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Tengiz Okropilashvili",
+      "role": "owner",
+      "countries": [
+        "GE"
+      ],
+      "basis": "The Philadelphia Inquirer describes the restaurant as serving the flavors of his native Georgia.",
+      "sourceIds": [
+        "inquirer"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "inquirer",
+      "url": "https://www.inquirer.com/food/craig-laban/georgian-bakery-cafe-review-philadelphia-20190315.html",
+      "title": "Georgian Bakery & Café review",
+      "publisher": "The Philadelphia Inquirer",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

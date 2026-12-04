@@ -1,0 +1,63 @@
+{
+  "slug": "taste-of-samarkand",
+  "name": "Taste of Samarkand",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Uzbek restaurant in Queens opened in 2015, with live music on weekday evenings.",
+  "description": "Taste of Samarkand opened in 2015 to serve traditional Uzbek food in Queens and hosts live music on weekday evenings. Co-owner Rasul Hoshimov runs the kitchen.",
+  "founded": 2015,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7282,
+      "lng": -73.8615,
+      "precision": "neighborhood",
+      "label": "Queens"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Rasul Hoshimov",
+      "role": "co-owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Epicenter NYC describes him as an Uzbek Muslim who opened the restaurant years after immigrating to the US.",
+      "sourceIds": [
+        "epicenter"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "epicenter",
+      "url": "https://epicenter-nyc.com/a-taste-of-learning-samarkand-style/",
+      "title": "A taste of learning, Samarkand style",
+      "publisher": "Epicenter NYC",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "farida",
+  "name": "Farida",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Central Asian restaurant in Manhattan serving Kazakh, Uzbek and Uyghur dishes.",
+  "description": "Farida brings dishes from across Central Asia, from plov and manti to grilled shashlik, to Lower Manhattan. Siblings Farida Gabbasova and Zhanibek Gabbasov opened their first Kazakh restaurant in Manhattan after missing the food of home while studying in the US, and the business has since expanded.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7074,
+      "lng": -74.0093,
+      "precision": "address",
+      "label": "Lower Manhattan",
+      "address": "32 Cedar St, New York, NY"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Farida Gabbasova",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Astana Times describes her and her brother as siblings from Karaganda; Downtown NY says she moved to New York from Kazakhstan in 2011.",
+      "sourceIds": [
+        "astanatimes",
+        "downtownny"
+      ]
+    },
+    {
+      "person": "Zhanibek Gabbasov",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Astana Times describes him and his sister as siblings from Karaganda, Kazakhstan.",
+      "sourceIds": [
+        "astanatimes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "astanatimes",
+      "url": "https://astanatimes.com/2017/11/kazakh-restaurant-opens-in-manhattan/",
+      "title": "Kazakh restaurant opens in Manhattan",
+      "publisher": "The Astana Times",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "downtownny",
+      "url": "https://downtownny.com/?p=148705",
+      "title": "How One Woman Brought Central Asian Cuisine to Lower Manhattan",
+      "publisher": "Downtown Alliance",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "petcube",
+  "name": "Petcube",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ecommerce",
+    "software"
+  ],
+  "summary": "Smart pet cameras and treat dispensers that let owners watch, talk to and play with pets remotely.",
+  "description": "Petcube designs connected cameras, treat dispensers and a subscription care service so pet owners can check in on their animals from a phone. It was founded in Kyiv in 2012 by Yaroslav Azhnyuk, Andrey Klen and Alex Neskin, went through Y Combinator, and is officially headquartered in San Francisco.",
+  "founded": 2012,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://petcube.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yaroslav Azhnyuk",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Ukrinform reports that he was born in Kyiv in 1989.",
+      "sourceIds": [
+        "ukrinform"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ukrinform",
+      "url": "https://www.ukrinform.net/rubric-society/2654166-yaroslav-azhnyuk-founder-and-ceo-of-petcube.html",
+      "title": "Yaroslav Azhnyuk, founder and CEO of Petcube",
+      "publisher": "Ukrinform",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Petcube",
+      "title": "Petcube",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "yc",
+      "url": "https://ycombinator.com/companies/petcube",
+      "title": "Petcube",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

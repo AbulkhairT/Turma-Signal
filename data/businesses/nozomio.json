@@ -1,0 +1,74 @@
+{
+  "slug": "nozomio",
+  "name": "Nozomio",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Product lab building tools that help AI agents work with large codebases and personal context.",
+  "description": "Nozomio builds context tools for AI, including products that help coding agents understand large software codebases. Founder Arlan Rakhmetzhanov went through Y Combinator's Summer 2025 batch, and the company is listed in San Francisco. The Times of Central Asia reports $6.2 million raised after YC.",
+  "stage": "seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Arlan Rakhmetzhanov",
+      "role": "founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Times of Central Asia lists Nozomio among 2025 YC startups with Kazakhstani founders; YC lists him as its solo founder.",
+      "sourceIds": [
+        "timesca",
+        "yc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "timesca",
+      "url": "https://timesca.com/central-asian-startups-go-global/",
+      "title": "Central Asian Startups Go Global",
+      "publisher": "The Times of Central Asia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "yc",
+      "url": "https://www.ycombinator.com/companies/nozomio",
+      "title": "Nozomio",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category",
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

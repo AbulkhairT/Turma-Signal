@@ -12,14 +12,15 @@ export default function PrivacyPage() {
     <div className="mx-auto max-w-3xl space-y-8 px-4 py-10 sm:px-6">
       <header className="space-y-3">
         <p className="eyebrow">Privacy</p>
-        <h1 className="text-4xl font-semibold">Privacy notice</h1>
+        <h1 className="text-4xl font-bold">Privacy notice</h1>
         <p className="text-ink-soft">Plain-language summary of what {site.name} collects and why.</p>
       </header>
 
       <Section title="Browsing the directory">
         <p>
-          You can browse without an account. The site sets no advertising or tracking cookies. If the interactive tile map
-          is enabled, map tiles load from the configured map provider, which receives your IP address as part of the request.
+          You can browse without an account. The site sets no advertising or tracking cookies. Map tiles load from a map
+          provider (OpenFreeMap by default), which receives your IP address as part of each request, as any website you visit
+          would.
         </p>
       </Section>
 
@@ -78,7 +79,7 @@ export default function PrivacyPage() {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="space-y-2">
-      <h2 className="text-xl font-semibold">{title}</h2>
+      <h2 className="text-xl font-bold">{title}</h2>
       <div className="space-y-2 text-ink-soft">{children}</div>
     </section>
   );

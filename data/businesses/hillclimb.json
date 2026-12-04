@@ -1,0 +1,71 @@
+{
+  "slug": "hillclimb",
+  "name": "Hillclimb",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai"
+  ],
+  "summary": "Training data and environments that teach AI agents to do research through reinforcement learning.",
+  "description": "Hillclimb works with frontier AI labs to build data and virtual environments for training AI agents with reinforcement learning. It is a Y Combinator Fall 2025 company based in San Francisco.",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://hillclimb.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ibrakhim Ustelbay",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Times of Central Asia names him as a Hillclimb co-founder from Kazakhstan.",
+      "sourceIds": [
+        "timesca"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "timesca",
+      "url": "https://timesca.com/central-asian-startups-go-global/",
+      "title": "Central Asian Startups Go Global",
+      "publisher": "The Times of Central Asia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "yc",
+      "url": "https://www.ycombinator.com/companies/hillclimb",
+      "title": "Hillclimb",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

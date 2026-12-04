@@ -1,0 +1,63 @@
+{
+  "slug": "silk-way",
+  "name": "Silk Way",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Kazakh family-run restaurant in Philadelphia's Queen Village with a Central Asian menu.",
+  "description": "Silk Way celebrates the food of the old Silk Road, with a menu largely set by the owner's father, who oversees restaurant kitchens in Almaty. Olzhas Karymsakov opened it on South 6th Street with support from his family. It is BYO.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Philadelphia",
+      "state": "PA",
+      "lat": 39.9411,
+      "lng": -75.1515,
+      "precision": "address",
+      "label": "Queen Village",
+      "address": "507 S. 6th St, Philadelphia, PA"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Olzhas Karymsakov",
+      "role": "owner",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Billy Penn calls Silk Way a Kazakh family-owned restaurant and describes his family's businesses in Almaty, Kazakhstan.",
+      "sourceIds": [
+        "billypenn"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "billypenn",
+      "url": "https://billypenn.com/2024/09/20/silk-way-queen-villages-new-kazakh-family-owned-restaurant-offers-a-culinary-tour-through-central-asia/",
+      "title": "Silk Way, Queen Village's new Kazakh family-owned restaurant",
+      "publisher": "Billy Penn",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

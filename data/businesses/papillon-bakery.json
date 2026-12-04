@@ -1,0 +1,71 @@
+{
+  "slug": "papillon-bakery",
+  "name": "Papillon Bakery",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Los Angeles-area bakery chain with Armenian treats and five locations, including two in Glendale.",
+  "description": "Papillon Bakery sells Armenian and European pastries and cakes across five Los Angeles-area shops, including two in Glendale. CEO Ella Madatyan took over the then-struggling business from her father and grew it from one location to five.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Glendale",
+      "state": "CA",
+      "lat": 34.1425,
+      "lng": -118.2551,
+      "precision": "city",
+      "label": "Glendale locations"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Ella Madatyan",
+      "role": "owner",
+      "countries": [
+        "AM"
+      ],
+      "basis": "The Jerusalem Post says she was born in Armenia and moved to America at age three.",
+      "sourceIds": [
+        "jpost"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "jpost",
+      "url": "https://www.jpost.com/special-content/ella-madatyan-brings-the-community-delectable-armenian-treats-with-a-side-of-hope-709566",
+      "title": "Ella Madatyan brings the community delectable Armenian treats with a side of hope",
+      "publisher": "The Jerusalem Post",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "roundtable",
+      "url": "https://roundtable.io/news/politics/hollywoodprogressive/food/ella-madatyan",
+      "title": "Ella Madatyan",
+      "publisher": "Hollywood Progressive",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

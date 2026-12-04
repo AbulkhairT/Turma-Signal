@@ -1,0 +1,72 @@
+{
+  "slug": "samarkand-aurora",
+  "name": "Samarkand",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Uzbek restaurant in Aurora, Colorado, serving homestyle dumplings and noodle soups since 2015.",
+  "description": "Samarkand offers traditional Uzbek fare such as manti, lagman and plov in a homey dining room on Denver's eastern edge, and has served the local Uzbek community since 2015.",
+  "founded": 2015,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Aurora",
+      "state": "CO",
+      "lat": 39.7294,
+      "lng": -104.8319,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Shavkat Mumin",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "5280 Magazine describes the Uzbek restaurant's owner as serving food from his native land.",
+      "sourceIds": [
+        "5280"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "5280",
+      "url": "https://5280.com/samarkand-restaurant-in-aurora-offers-a-taste-of-uzbek-cuisine",
+      "title": "Samarkand restaurant in Aurora offers a taste of Uzbek cuisine",
+      "publisher": "5280 Magazine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    },
+    {
+      "id": "westword",
+      "url": "https://www.westword.com/?p=40740826",
+      "title": "Find Uzbek Dumplings and Noodle Soups at Samarkand Foods",
+      "publisher": "Westword",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

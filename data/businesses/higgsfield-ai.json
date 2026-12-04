@@ -4,26 +4,92 @@
   "formerNames": [],
   "category": "startup",
   "storefront": false,
-  "industries": ["ai", "media"],
+  "industries": [
+    "ai",
+    "media"
+  ],
   "summary": "Generative AI platform for creating and editing video and images, built for creators and brands.",
   "description": "Higgsfield AI develops generative video and image tools aimed at creators, marketers and production teams. It was founded in 2023 and is headquartered in San Francisco. The company says it keeps close ties to Kazakhstan through Astana Hub, and its co-founders include Alex Mashrabov, previously head of generative AI at Snap, and AI researcher Yerzat Dulat.",
   "founded": 2023,
+  "stage": "series-b",
+  "programs": [],
   "website": "https://higgsfield.ai",
   "publicContact": {},
   "locations": [
-    { "label": "Headquarters", "city": "San Francisco", "state": "CA", "lat": 37.7749, "lng": -122.4194, "precision": "city" }
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
   ],
   "workArrangements": [],
   "connections": [
-    { "person": "Alex Mashrabov", "role": "co-founder", "countries": ["UZ"], "basis": "The Times of Central Asia describes him as an Uzbekistan-born co-founder of the San Francisco company.", "sourceIds": ["times-central-asia"] },
-    { "person": "Yerzat Dulat", "role": "co-founder", "countries": ["KZ"], "basis": "The Times of Central Asia identifies co-founder Yerzat Dulat as being from Kazakhstan.", "sourceIds": ["times-central-asia"] }
+    {
+      "person": "Alex Mashrabov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "The Times of Central Asia describes him as an Uzbekistan-born co-founder of the San Francisco company.",
+      "sourceIds": [
+        "times-central-asia"
+      ]
+    },
+    {
+      "person": "Yerzat Dulat",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Times of Central Asia identifies co-founder Yerzat Dulat as being from Kazakhstan.",
+      "sourceIds": [
+        "times-central-asia"
+      ]
+    }
   ],
   "sources": [
-    { "id": "times-central-asia", "url": "https://timesca.com/?p=57459", "title": "Report on Central Asian founders building in the US", "publisher": "The Times of Central Asia", "accessed": "2026-12-04", "supports": ["connection", "location"] },
-    { "id": "wikipedia", "url": "https://en.wikipedia.org/wiki/Higgsfield_AI", "title": "Higgsfield AI", "publisher": "Wikipedia", "accessed": "2026-12-04", "supports": ["existence", "location", "category"] },
-    { "id": "company-blog", "url": "https://higgsfield.ai/blog/higgsfield-series-b-extension-tcv-nvidia", "title": "Higgsfield Series B extension announcement", "publisher": "Higgsfield", "accessed": "2026-12-04", "supports": ["location", "existence"], "note": "States San Francisco headquarters and roots in Kazakhstan through Astana Hub." }
+    {
+      "id": "times-central-asia",
+      "url": "https://timesca.com/?p=57459",
+      "title": "Report on Central Asian founders building in the US",
+      "publisher": "The Times of Central Asia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Higgsfield_AI",
+      "title": "Higgsfield AI",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    },
+    {
+      "id": "company-blog",
+      "url": "https://higgsfield.ai/blog/higgsfield-series-b-extension-tcv-nvidia",
+      "title": "Higgsfield Series B extension announcement",
+      "publisher": "Higgsfield",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "note": "States San Francisco headquarters and roots in Kazakhstan through Astana Hub."
+    }
   ],
-  "hiring": { "status": "unknown" },
+  "hiring": {
+    "status": "unknown"
+  },
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",

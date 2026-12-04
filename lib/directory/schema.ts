@@ -22,6 +22,30 @@ export const WORK_ARRANGEMENT_LABELS: Record<WorkArrangement, string> = {
   remote: "Remote"
 };
 
+export const STAGES = [
+  "bootstrapped",
+  "pre-seed",
+  "seed",
+  "series-a",
+  "series-b",
+  "series-c-plus",
+  "private",
+  "public",
+  "acquired"
+] as const;
+export type Stage = (typeof STAGES)[number];
+export const STAGE_LABELS: Record<Stage, string> = {
+  bootstrapped: "Bootstrapped",
+  "pre-seed": "Pre-seed",
+  seed: "Seed",
+  "series-a": "Series A",
+  "series-b": "Series B",
+  "series-c-plus": "Series C+",
+  private: "Private",
+  public: "Public",
+  acquired: "Acquired"
+};
+
 export const HIRING_STATUSES = ["hiring", "not_hiring", "unknown"] as const;
 export type HiringStatus = (typeof HIRING_STATUSES)[number];
 
@@ -41,7 +65,7 @@ export const sourceSchema = z.object({
 export const connectionSchema = z.object({
   /** Only people publicly named as founders or owners by a cited source. */
   person: z.string().min(2),
-  role: z.enum(["founder", "co-founder", "owner", "founding-family"]),
+  role: z.enum(["founder", "co-founder", "owner", "co-owner", "founding-family"]),
   countries: z.array(z.enum(COUNTRY_CODES)).min(1),
   /** One or two sentences, in your own words, of what the source says. Never an inference from a name. */
   basis: z.string().min(10).max(400),
@@ -82,6 +106,10 @@ export const businessSchema = z
     summary: z.string().min(20).max(200),
     description: z.string().min(40).max(1500),
     founded: z.number().int().min(1800).max(2100).optional(),
+    /** Funding stage or ownership, only when a source supports it. */
+    stage: z.enum(STAGES).optional(),
+    /** Accelerators such as "Y Combinator", only when a source supports it. */
+    programs: z.array(z.string().min(2).max(40)).default([]),
     website: webUrl.optional(),
     /** Only channels the business itself publishes for the public. Never a personal address or number. */
     publicContact: z

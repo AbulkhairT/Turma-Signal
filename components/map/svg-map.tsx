@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { BaseMapPaths } from "@/lib/directory/geo";
 import type { DirectoryEntry } from "@/lib/directory/view";
 import { CATEGORY_COLORS, type MapProps } from "./types";
+import { ZoomControls } from "./zoom-controls";
 
 type ViewBox = { x: number; y: number; w: number; h: number };
 
@@ -24,7 +25,7 @@ const MAX_ZOOM = 24;
  * Credential-free map: a projected outline of the US drawn as SVG, with clustered markers.
  * Works offline and is fully keyboard accessible. Used whenever no tile style is configured.
  */
-export function SvgMap({ entries, selection, highlightedSlug, onSelect, base }: MapProps & { base: BaseMapPaths }) {
+export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, insets }: MapProps & { base: BaseMapPaths }) {
   const full: ViewBox = useMemo(() => ({ x: 0, y: 0, w: base.width, h: base.height }), [base.width, base.height]);
   const [view, setView] = useState<ViewBox>(full);
   const svgRef = useRef<SVGSVGElement>(null);
@@ -78,7 +79,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base }: 
   }
 
   return (
-    <div className="relative h-full w-full overflow-hidden rounded-2xl bg-[#F6F2EB]">
+    <div className="relative h-full w-full overflow-hidden bg-[#E6EBF1]" style={{ paddingTop: insets.top, paddingBottom: insets.bottom, paddingLeft: insets.left }}>
       <svg
         ref={svgRef}
         viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`}
@@ -106,14 +107,14 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base }: 
           if (state && !state.moved && !(event.target as Element).closest("[data-marker]")) onSelect(null);
         }}
       >
-        <path d={base.nation} fill="#ECE5DA" stroke="#D3C9BA" strokeWidth={unit * 0.8} />
-        <path d={base.borders} fill="none" stroke="#FBF8F3" strokeWidth={unit * 1.1} strokeLinejoin="round" />
+        <path d={base.nation} fill="#FFFFFF" stroke="#C9D2DE" strokeWidth={unit * 0.8} />
+        <path d={base.borders} fill="none" stroke="#DCE2EA" strokeWidth={unit * 0.9} strokeLinejoin="round" />
 
         {markers.map((marker) => {
           const single = marker.slugs.length === 1;
           const isSelected = marker.slugs.some((slug) => selectedSlugs.has(slug));
           const isHighlighted = highlightedSlug !== null && marker.slugs.includes(highlightedSlug);
-          const color = single ? CATEGORY_COLORS[marker.entries[0]!.displayCategory] : "#1D1B19";
+          const color = single ? CATEGORY_COLORS[marker.entries[0]!.displayCategory] : "#0B1324";
           const radius = (single ? 9 : 12 + Math.min(marker.slugs.length, 20) * 0.5) * unit;
           const label = single
             ? `${marker.entries[0]!.name}, ${marker.label}`
@@ -143,7 +144,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base }: 
                 cy={marker.y}
                 r={radius + 5 * unit}
                 fill="none"
-                stroke="#1D1B19"
+                stroke="#1F5BFF"
                 strokeWidth={2 * unit}
                 style={{ opacity: isSelected || isHighlighted ? 1 : undefined }}
               />
@@ -174,76 +175,20 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base }: 
         })}
       </svg>
 
-      <div className="absolute right-3 top-3 flex flex-col overflow-hidden rounded-lg border border-line bg-white shadow-card">
-        <MapButton label="Zoom in" onClick={() => zoomBy(2)} disabled={zoom >= MAX_ZOOM}>
-          <path d="M8 3v10M3 8h10" />
-        </MapButton>
-        <MapButton label="Zoom out" onClick={() => zoomBy(0.5)} disabled={zoom <= 1}>
-          <path d="M3 8h10" />
-        </MapButton>
-        <MapButton label="Show whole country" onClick={() => setView(full)} disabled={zoom <= 1}>
-          <path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" />
-        </MapButton>
-      </div>
-
-      <Legend />
+      <ZoomControls
+        top={insets.top + 8}
+        onZoomIn={() => zoomBy(2)}
+        onZoomOut={() => zoomBy(0.5)}
+        onReset={() => setView(full)}
+        canZoomIn={zoom < MAX_ZOOM}
+        canZoomOut={zoom > 1}
+      />
 
       {hiddenCount > 0 && (
-        <p className="absolute right-3 top-32 max-w-[11rem] rounded-md bg-white/90 px-2 py-1 text-xs text-ink-muted">
-          {hiddenCount} listing{hiddenCount === 1 ? " is" : "s are"} outside this map view; see the list.
+        <p className="absolute left-3 rounded-md bg-white/90 px-2 py-1 text-xs text-ink-muted" style={{ top: insets.top + 8 }}>
+          {hiddenCount} listing{hiddenCount === 1 ? " is" : "s are"} outside this map view.
         </p>
       )}
-    </div>
-  );
-}
-
-function MapButton({
-  label,
-  onClick,
-  disabled,
-  children
-}: {
-  label: string;
-  onClick: () => void;
-  disabled?: boolean;
-  children: React.ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      aria-label={label}
-      title={label}
-      onClick={onClick}
-      disabled={disabled}
-      className="grid h-9 w-9 place-items-center border-b border-line text-ink last:border-b-0 hover:bg-paper disabled:text-ink-muted/40"
-    >
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
-        {children}
-      </svg>
-    </button>
-  );
-}
-
-export function Legend({ className = "right-3 bottom-3" }: { className?: string }) {
-  const items = [
-    { label: "Startup", color: CATEGORY_COLORS.startup },
-    { label: "Small & medium business", color: CATEGORY_COLORS.smb },
-    { label: "Store & local", color: CATEGORY_COLORS.storefront }
-  ];
-  return (
-    <div className={`pointer-events-none absolute ${className} hidden rounded-lg bg-white/90 px-3 py-2 text-xs shadow-card sm:block`}>
-      <ul className="space-y-1">
-        {items.map((item) => (
-          <li key={item.label} className="flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full ring-2 ring-white" style={{ background: item.color }} />
-            {item.label}
-          </li>
-        ))}
-        <li className="flex items-center gap-2">
-          <span className="grid h-3.5 w-3.5 place-items-center rounded-full bg-ink text-[8px] font-semibold text-white">3</span>
-          Several nearby
-        </li>
-      </ul>
     </div>
   );
 }

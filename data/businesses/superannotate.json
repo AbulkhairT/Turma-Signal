@@ -1,0 +1,96 @@
+{
+  "slug": "superannotate",
+  "name": "SuperAnnotate",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Platform for building, managing and evaluating training data for AI models.",
+  "description": "SuperAnnotate helps companies create, curate and evaluate the data used to train and fine-tune AI models, combining software with a network of vetted experts. Brothers Vahan and Tigran Petrosyan founded it in 2018 after leaving their PhD programs. It is based in San Francisco and has teams in Armenia.",
+  "founded": 2018,
+  "stage": "series-b",
+  "programs": [],
+  "website": "https://www.superannotate.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city",
+      "label": "Headquarters"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Vahan Petrosyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "PanArmenian reports that the two founders are from Armenia and that the company is based in California.",
+      "sourceIds": [
+        "panarmenian"
+      ]
+    },
+    {
+      "person": "Tigran Petrosyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "PanArmenian reports that the two founders are from Armenia; News.am calls the Petrosyans brothers from Armenia.",
+      "sourceIds": [
+        "panarmenian",
+        "newsam"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "panarmenian",
+      "url": "https://panarmenian.net/m/eng/news/281950",
+      "title": "AI data labelling startup created by Armenians raises $3m seed",
+      "publisher": "PanArmenian.net",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "newsam",
+      "url": "https://news.am/en/news/653713",
+      "title": "News.am report on SuperAnnotate founders",
+      "publisher": "News.am",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "url": "https://techcrunch.com/2024/11/18/superannotate-helps-companies-manage-their-ai-data-sets/",
+      "title": "SuperAnnotate helps companies manage their AI data sets",
+      "publisher": "TechCrunch",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

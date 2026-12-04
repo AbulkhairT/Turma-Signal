@@ -14,16 +14,18 @@ public sources for its founder or owner connection; nothing is inferred from nam
 - Next.js 15 (App Router), TypeScript (strict), Tailwind CSS. Deploys to Vercel as before.
 - Directory data: JSON files in `data/businesses/`, validated with zod at build time. Every directory page is
   statically generated.
-- Map: a built-in SVG map of the US (us-atlas + d3-geo, rendered on the server, no API key) with clustering, zoom,
-  pan and keyboard-accessible markers. If `NEXT_PUBLIC_MAP_STYLE_URL` is set, a MapLibre GL tile map is used instead,
-  and the site falls back to the SVG map if the tiles fail to load.
+- Map: a full-screen MapLibre GL map with clustering, using free OpenFreeMap vector tiles by default (no key or
+  account). `NEXT_PUBLIC_MAP_STYLE_URL` switches provider, or `none` forces the built-in SVG map of the US (us-atlas +
+  d3-geo, no third-party requests), which is also the automatic fallback if tiles fail to load.
+- Layout inspired by map-first directories: floating search bar, filter chips, a horizontal card rail and a list
+  view. Branding, text and assets are original; company "logos" are generated monograms, not copied images.
 - Private submissions (interest notes, suggestions): Supabase Postgres via server-only API routes.
 
 ## Pages
 
 | Route | What it does |
 | --- | --- |
-| `/` | Map + synchronized results list, search and filters (category, industry, city/state, founder/owner country, hiring status, work arrangement). Filters are kept in the URL so views can be shared. |
+| `/` | Full-screen map with a card rail and list view, search and filter chips (category, sector, founder/owner country, city/state, stage, hiring, work arrangement, YC) and sorting. Filters are kept in the URL so views can be shared. |
 | `/businesses/[slug]` | Profile: description, category, location, founder/owner connection with sources, public contact channels, jobs, "Express interest" form, sources, last-verified date, report-a-problem link. |
 | `/jobs` | Verified openings with source, apply link and last-checked date; companies with no listings for expressing interest. |
 | `/suggest` | Suggest a business, report incorrect information or request removal. |
@@ -50,7 +52,7 @@ nothing.
 | Variable | Needed for | Notes |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Metadata | Your production URL. |
-| `NEXT_PUBLIC_MAP_STYLE_URL` | Tile map (optional) | Any MapLibre style URL, e.g. MapTiler `https://api.maptiler.com/maps/dataviz/style.json?key=…`. The key is public: restrict it to your domain. |
+| `NEXT_PUBLIC_MAP_STYLE_URL` | Map tiles (optional) | Empty = OpenFreeMap (free, no key). Any MapLibre style URL switches provider; `none` = built-in SVG map only. |
 | `SUPABASE_URL` (or `NEXT_PUBLIC_SUPABASE_URL`) | Forms | Supabase project URL. |
 | `SUPABASE_SERVICE_ROLE_KEY` | Forms | Server-only. Never expose with a `NEXT_PUBLIC_` prefix. |
 | `SUBMISSION_HASH_SALT` | Rate limiting | Random secret, e.g. `openssl rand -hex 32`. |
@@ -91,11 +93,17 @@ Ways to populate the directory responsibly:
 
 ## Starting data
 
-The repository ships with seven example listings (Grammarly, Higgsfield AI, Nargis Cafe, PandaDoc, Perceptis,
-Picsart, Veselka). Each was researched from the public sources cited in its file on 2026-12-04 and is marked
+The repository ships with 46 listings researched from public sources on 2026-12-04: 15 startups (e.g. Higgsfield AI,
+Preply, Krisp, SuperAnnotate, Leaping AI, Biodock), 11 large companies (e.g. GitLab, EPAM, CrowdStrike, DigitalOcean,
+PayPal, Google, WhatsApp, Veeam) and 20 stores and restaurants across 11 states (Georgian, Uzbek, Kazakh, Ukrainian and
+Armenian-owned). Each cites the sources for its founder/owner connection and location and is marked
 `reviewedBy: "AI-assisted research - pending maintainer confirmation"`. A maintainer should open each source, confirm
-the claims and replace `reviewedBy` with their own name, or set `status` to `draft`/delete the file. No jobs are
-listed and every hiring status is `unknown` until someone checks the companies' own careers pages.
+the claims and replace `reviewedBy` with their own name, or set `status` to `draft`/delete the file. No jobs are listed
+and every hiring status is `unknown` until someone checks the companies' own careers pages.
+
+Some well-known names were deliberately left out because no source confirmed a post-Soviet founder: for example
+Robinhood (Vlad Tenev was born in Bulgaria) and Discord, WorkFusion and Miro (no reliable source found for the
+founders' origin, or no clear US base). Surnames were used only as search starting points, never as evidence.
 
 ## Project layout
 

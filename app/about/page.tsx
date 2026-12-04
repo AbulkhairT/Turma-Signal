@@ -15,7 +15,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-3xl space-y-12 px-4 py-10 sm:px-6">
       <header className="space-y-3">
         <p className="eyebrow">How it works</p>
-        <h1 className="text-4xl font-semibold">A directory you can check</h1>
+        <h1 className="text-4xl font-bold">A directory you can check</h1>
         <p className="text-lg text-ink-soft">
           {site.name} maps US businesses founded or owned by people from the former Soviet republics. It is a growing,
           hand-reviewed collection, not a complete list, and every listing shows the public sources behind it.
@@ -23,7 +23,7 @@ export default function AboutPage() {
       </header>
 
       <section className="space-y-4" aria-labelledby="categories">
-        <h2 id="categories" className="text-2xl font-semibold">Categories</h2>
+        <h2 id="categories" className="text-2xl font-bold">Categories</h2>
         <p className="text-ink-soft">
           Each business has exactly one primary category, plus up to five industry tags. Industry tags describe what a
           business does; they never change its category.
@@ -43,7 +43,7 @@ export default function AboutPage() {
       </section>
 
       <section className="space-y-3" aria-labelledby="inclusion">
-        <h2 id="inclusion" className="text-2xl font-semibold">Who is included</h2>
+        <h2 id="inclusion" className="text-2xl font-bold">Who is included</h2>
         <p className="text-ink-soft">
           A business is listed when at least one founder or owner is publicly described as being from, or born in, one of
           these countries, and the business operates in the United States:
@@ -58,7 +58,7 @@ export default function AboutPage() {
       </section>
 
       <section className="space-y-3" aria-labelledby="review">
-        <h2 id="review" className="text-2xl font-semibold">How listings are reviewed</h2>
+        <h2 id="review" className="text-2xl font-bold">How listings are reviewed</h2>
         <ol className="list-decimal space-y-2 pl-5 text-ink-soft">
           <li>Someone suggests a business with public links, or a maintainer finds one.</li>
           <li>A maintainer checks each claim against the sources: that the business exists, where it operates, its category, and the founder or owner connection.</li>
@@ -68,7 +68,7 @@ export default function AboutPage() {
       </section>
 
       <section className="space-y-3" aria-labelledby="jobs">
-        <h2 id="jobs" className="text-2xl font-semibold">Jobs and hiring status</h2>
+        <h2 id="jobs" className="text-2xl font-bold">Jobs and hiring status</h2>
         <p className="text-ink-soft">
           Openings are only shown after being confirmed on the employer&apos;s own listing, with a link to it and the date
           it was checked. Where we haven&apos;t confirmed anything, the profile says the hiring status is unknown rather than

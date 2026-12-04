@@ -17,7 +17,7 @@ export default function SuggestPage() {
       <div className="space-y-6">
         <header className="space-y-3">
           <p className="eyebrow">Help the directory grow</p>
-          <h1 className="text-4xl font-semibold">Suggest a business or a correction</h1>
+          <h1 className="text-4xl font-bold">Suggest a business or a correction</h1>
           <p className="text-ink-soft">
             The directory only lists a business when a public source confirms that a founder or owner is from one of the
             former Soviet republics. A link is the most useful thing you can send.

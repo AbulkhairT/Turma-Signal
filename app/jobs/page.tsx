@@ -21,7 +21,7 @@ export default function JobsPage() {
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
       <header className="space-y-3">
         <p className="eyebrow">Jobs</p>
-        <h1 className="text-4xl font-semibold">Verified openings</h1>
+        <h1 className="text-4xl font-bold">Verified openings</h1>
         <p className="text-ink-soft">
           Every opening here links to the employer&apos;s own listing and shows when we last checked it. Listings not
           re-checked in {STALE_AFTER_DAYS} days are marked as possibly out of date. Always apply on the company&apos;s site.
@@ -33,7 +33,7 @@ export default function JobsPage() {
           <JobsBoard jobs={jobs} />
         ) : (
           <div className="card space-y-3 p-6">
-            <h2 className="text-2xl font-semibold">No verified openings yet</h2>
+            <h2 className="text-2xl font-bold">No verified openings yet</h2>
             <p className="text-sm text-ink-soft">
               We only list a job after confirming it on the employer&apos;s own careers page or job post, and we&apos;d rather
               show nothing than an opening that has already closed. Until listings are added, you can tell any company
@@ -46,7 +46,7 @@ export default function JobsPage() {
       {withoutListings.length > 0 && (
         <section className="mt-12 space-y-4" aria-labelledby="interest-heading">
           <div>
-            <h2 id="interest-heading" className="text-2xl font-semibold">Companies with no listed openings</h2>
+            <h2 id="interest-heading" className="text-2xl font-bold">Companies with no listed openings</h2>
             <p className="mt-1 text-sm text-ink-soft">
               Their hiring status is unknown or no openings were found. Open a profile to send an expression of interest.
             </p>

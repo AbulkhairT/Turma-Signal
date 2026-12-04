@@ -1,0 +1,63 @@
+{
+  "slug": "elite-bakery-cafe",
+  "name": "Elite Bakery Cafe",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Family-run bakery and café with Armenian roots in Carmichael near Sacramento.",
+  "description": "Elite Bakery Cafe offers cakes, pastries and café food aimed at American tastes, with Armenian roots. Owner Donara Matsoyan opened it in 2017 with her daughters, all of whom have worked in the business.",
+  "founded": 2017,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Carmichael",
+      "state": "CA",
+      "lat": 38.628,
+      "lng": -121.3367,
+      "precision": "address",
+      "address": "5150 Fair Oaks Blvd, Suite 107, Carmichael, CA"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Donara Matsoyan",
+      "role": "owner",
+      "countries": [
+        "AM"
+      ],
+      "basis": "The Carmichael Times says she was born in Yerevan and immigrated from Armenia in 1993.",
+      "sourceIds": [
+        "carmichaeltimes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "carmichaeltimes",
+      "url": "https://www.carmichaeltimes.com/2024/07/09/497759/a-humble-armenian-american-bakes-at-elite-bakery-cafe",
+      "title": "A Humble Armenian American Bakes at Elite Bakery Cafe",
+      "publisher": "Carmichael Times",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

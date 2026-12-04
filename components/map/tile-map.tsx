@@ -4,10 +4,14 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import maplibregl, { type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
 import { useEffect, useMemo, useRef } from "react";
 import type { DirectoryEntry } from "@/lib/directory/view";
-import { Legend } from "./svg-map";
 import { CATEGORY_COLORS, type MapProps } from "./types";
+import { ZoomControls } from "./zoom-controls";
 
 const SOURCE_ID = "businesses";
+const US_BOUNDS: [[number, number], [number, number]] = [
+  [-125, 24],
+  [-66.5, 49.5]
+];
 
 function toGeoJson(entries: DirectoryEntry[]): GeoJSON.FeatureCollection<GeoJSON.Point> {
   return {
@@ -24,14 +28,15 @@ function toGeoJson(entries: DirectoryEntry[]): GeoJSON.FeatureCollection<GeoJSON
 }
 
 /**
- * Interactive tile map, used only when NEXT_PUBLIC_MAP_STYLE_URL points at a MapLibre style
- * (for example MapTiler, Stadia or a self-hosted style). Falls back via onFailure if the style can't load.
+ * Interactive vector-tile map (MapLibre GL). By default it uses OpenFreeMap tiles, which need no key.
+ * If the style cannot load, onFailure switches the page to the built-in SVG map.
  */
 export function TileMap({
   entries,
   selection,
   highlightedSlug,
   onSelect,
+  insets,
   styleUrl,
   onFailure
 }: MapProps & { styleUrl: string; onFailure: () => void }) {
@@ -40,6 +45,8 @@ export function TileMap({
   const readyRef = useRef(false);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
+  const insetsRef = useRef(insets);
+  insetsRef.current = insets;
 
   const data = useMemo(() => toGeoJson(entries), [entries]);
   const dataRef = useRef(data);
@@ -50,13 +57,16 @@ export function TileMap({
     const map = new maplibregl.Map({
       container: containerRef.current,
       style: styleUrl,
-      center: [-97.5, 39],
-      zoom: 3.2,
+      bounds: US_BOUNDS,
+      fitBoundsOptions: { padding: { top: insetsRef.current.top + 20, bottom: insetsRef.current.bottom + 20, left: 20, right: 20 } },
       minZoom: 2,
-      attributionControl: { compact: true }
+      attributionControl: false,
+      dragRotate: false,
+      pitchWithRotate: false
     });
+    map.touchZoomRotate.disableRotation();
+    map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-left");
     mapRef.current = map;
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
 
     let loaded = false;
     const failTimer = window.setTimeout(() => {
@@ -72,7 +82,7 @@ export function TileMap({
     map.on("load", () => {
       loaded = true;
       window.clearTimeout(failTimer);
-      map.addSource(SOURCE_ID, { type: "geojson", data: dataRef.current, cluster: true, clusterRadius: 42, clusterMaxZoom: 13 });
+      map.addSource(SOURCE_ID, { type: "geojson", data: dataRef.current, cluster: true, clusterRadius: 44, clusterMaxZoom: 13 });
 
       map.addLayer({
         id: "clusters",
@@ -80,10 +90,10 @@ export function TileMap({
         source: SOURCE_ID,
         filter: ["has", "point_count"],
         paint: {
-          "circle-color": "#1D1B19",
-          "circle-radius": ["step", ["get", "point_count"], 14, 10, 18, 50, 24],
+          "circle-color": "#0B1324",
+          "circle-radius": ["step", ["get", "point_count"], 15, 10, 19, 50, 25],
           "circle-stroke-color": "#FFFFFF",
-          "circle-stroke-width": 2
+          "circle-stroke-width": 2.5
         }
       });
       map.addLayer({
@@ -91,7 +101,7 @@ export function TileMap({
         type: "symbol",
         source: SOURCE_ID,
         filter: ["has", "point_count"],
-        layout: { "text-field": ["get", "point_count_abbreviated"], "text-size": 12 },
+        layout: { "text-field": ["get", "point_count_abbreviated"], "text-size": 12, "text-allow-overlap": true },
         paint: { "text-color": "#FFFFFF" }
       });
       map.addLayer({
@@ -99,7 +109,7 @@ export function TileMap({
         type: "circle",
         source: SOURCE_ID,
         filter: ["==", ["get", "slug"], ""],
-        paint: { "circle-radius": 13, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": "#1D1B19", "circle-stroke-width": 2 }
+        paint: { "circle-radius": 15, "circle-color": "rgba(31,91,255,0.15)", "circle-stroke-color": "#1F5BFF", "circle-stroke-width": 2 }
       });
       map.addLayer({
         id: "points",
@@ -114,11 +124,13 @@ export function TileMap({
             CATEGORY_COLORS.startup,
             "storefront",
             CATEGORY_COLORS.storefront,
+            "large",
+            CATEGORY_COLORS.large,
             CATEGORY_COLORS.smb
           ],
-          "circle-radius": 7,
+          "circle-radius": 8,
           "circle-stroke-color": "#FFFFFF",
-          "circle-stroke-width": 2
+          "circle-stroke-width": 2.5
         }
       });
       readyRef.current = true;
@@ -162,9 +174,15 @@ export function TileMap({
       map.remove();
       mapRef.current = null;
     };
-    // The map is created once per style; data and selection updates are handled below.
+    // The map is created once per style; data, insets and selection are synced below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [styleUrl]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    map.setPadding({ top: insets.top, bottom: insets.bottom, left: insets.left, right: 0 });
+  }, [insets]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -181,14 +199,24 @@ export function TileMap({
     if (selection?.type === "business" && selection.focus) {
       const entry = entries.find((item) => item.slug === selection.slug);
       const point = entry?.points[0];
-      if (point) map.flyTo({ center: [point.lng, point.lat], zoom: Math.max(map.getZoom(), 10) });
+      if (point) map.flyTo({ center: [point.lng, point.lat], zoom: Math.max(map.getZoom(), 14) });
     }
   }, [selection, highlightedSlug, entries]);
 
   return (
-    <div className="relative h-full w-full overflow-hidden rounded-2xl">
+    <div
+      className="map-shell relative h-full w-full"
+      style={{ ["--map-bottom" as string]: `${insets.bottom}px` }}
+    >
       <div ref={containerRef} className="h-full w-full" aria-label="Interactive map of business locations" role="region" />
-      <Legend className="left-3 top-3" />
+      <ZoomControls
+        top={insets.top + 8}
+        onZoomIn={() => mapRef.current?.zoomIn()}
+        onZoomOut={() => mapRef.current?.zoomOut()}
+        onReset={() =>
+          mapRef.current?.fitBounds(US_BOUNDS, { padding: { top: 20, bottom: 20, left: 20, right: 20 } })
+        }
+      />
     </div>
   );
 }

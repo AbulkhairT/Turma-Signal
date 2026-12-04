@@ -1,0 +1,73 @@
+{
+  "slug": "kavsar",
+  "name": "Kavsar",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Family-run Uzbek halal restaurant in Pittsburgh's Mt. Washington, the city's first Uzbek eatery.",
+  "description": "Kavsar was Pittsburgh's first restaurant to put Uzbek food front and center, serving plov, samsa and other traditional dishes. It is run by husband and wife Hayrullo Umaraliev and Tahmina Umaralieva, owner and chef.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Pittsburgh",
+      "state": "PA",
+      "lat": 40.431,
+      "lng": -80.014,
+      "precision": "neighborhood",
+      "label": "Mt. Washington"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Hayrullo Umaraliev",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "TribLive reports that he and his wife opened the restaurant after moving from Uzbekistan.",
+      "sourceIds": [
+        "triblive"
+      ]
+    },
+    {
+      "person": "Tahmina Umaralieva",
+      "role": "owner",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "TribLive reports that she and her husband opened the restaurant after moving from Uzbekistan.",
+      "sourceIds": [
+        "triblive"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "triblive",
+      "url": "https://archive.triblive.com/news/kavsar-pittsburghs-only-uzbek-eatery-will-make-you-a-fan",
+      "title": "Kavsar, Pittsburgh's only Uzbek eatery, will make you a fan",
+      "publisher": "TribLive",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

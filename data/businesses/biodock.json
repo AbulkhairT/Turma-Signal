@@ -1,0 +1,74 @@
+{
+  "slug": "biodock",
+  "name": "Biodock",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "biotech",
+    "ai"
+  ],
+  "summary": "Cloud AI platform that automates microscopy image analysis for pharma and research labs.",
+  "description": "Biodock gives drug developers and research labs AI tools to analyze microscope images at scale without building their own infrastructure. Nurlybek Mursali co-founded it in 2020 after a Stanford PhD, went through Y Combinator in Winter 2021, and moved the company from Silicon Valley to Austin, Texas, in 2024.",
+  "founded": 2020,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.biodock.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Nurlybek Mursali",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business profiles him as a scientist from Atyrau, Kazakhstan, who moved to the US.",
+      "sourceIds": [
+        "digital-business"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital-business",
+      "url": "https://digitalbusiness.kz/en/2026-01-16/kazakh-scientist-moves-to-the-us-and-builds-a-biotech-startup-thats-already-raised-3-8-million/",
+      "title": "Kazakh Scientist Moves to the US and Builds a Biotech Startup That's Already Raised $3.8 Million",
+      "publisher": "Digital Business",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "yc",
+      "url": "https://www.ycombinator.com/companies/biodock",
+      "title": "Biodock",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

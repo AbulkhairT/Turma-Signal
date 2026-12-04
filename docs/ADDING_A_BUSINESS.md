@@ -13,7 +13,7 @@ Include a business only when **all** of these are true:
    or born in, one of the 15 former Soviet republics: Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakhstan,
    Kyrgyzstan, Latvia, Lithuania, Moldova, Russia, Tajikistan, Turkmenistan, Ukraine, Uzbekistan.
 3. **Nothing is inferred.** Never use a surname, photo, language, cuisine or community involvement as evidence of
-   anyone's origin. If the source doesn't say it, it doesn't go in.
+   anyone's origin. Surnames can be a search starting point, but only a source's explicit statement counts. If the source doesn't say it, it doesn't go in.
 4. **People are named only as the source names them,** and only in their role as founder or owner. Never add personal
    phone numbers, personal emails, home addresses or family details.
 
@@ -29,6 +29,11 @@ ways their terms forbid.
 | `"category": "startup"`, `"storefront": false` | Venture-scale or innovation-led product/technology company (software, AI, biotech, fintech…). Being new or small is **not** enough. |
 | `"category": "smb"`, `"storefront": false` | Established or local business that isn't a startup: agencies, trades, professional services, distributors… |
 | `"category": "smb"`, `"storefront": true` | A customer-facing place: shop, restaurant, café, bakery, salon… |
+
+| `"category": "large"`, `"storefront": false` | Established company at scale: publicly traded, acquired by a major company, or private with a large global workforce. |
+
+Optional fields: `stage` (`bootstrapped`, `pre-seed`, `seed`, `series-a`, `series-b`, `series-c-plus`, `private`,
+`public`, `acquired`) and `programs` (e.g. `["Y Combinator"]`); fill them only when a source supports them.
 
 Startups can never be storefronts (the validator enforces this). Use up to five `industries` from
 `lib/directory/industries.ts` to describe what the business does.

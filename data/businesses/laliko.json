@@ -1,0 +1,72 @@
+{
+  "slug": "laliko",
+  "name": "Laliko",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant",
+    "food-and-drink"
+  ],
+  "summary": "Modern Georgian restaurant in the West Village from a Tbilisi restaurant group founder.",
+  "description": "Laliko offers a contemporary take on Georgian cuisine, with khachapuri, khinkali and Georgian wines in a room decorated with Tbilisi tiles. It is the first New York restaurant from Gurami Oniani, whose Guliani Group runs dozens of Georgian restaurants abroad.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7302,
+      "lng": -74.0039,
+      "precision": "address",
+      "label": "West Village",
+      "address": "80 Carmine St, New York, NY"
+    }
+  ],
+  "workArrangements": [
+    "on_site"
+  ],
+  "connections": [
+    {
+      "person": "Gurami Oniani",
+      "role": "owner",
+      "countries": [
+        "GE"
+      ],
+      "basis": "WhatNow describes him as a native of Georgia who has opened more than 30 Georgian restaurants.",
+      "sourceIds": [
+        "whatnow"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "whatnow",
+      "url": "https://whatnow.com/new-york/restaurants/laliko-opens-in-the-west-village",
+      "title": "Laliko Opens in the West Village",
+      "publisher": "WhatNow",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "timeout",
+      "url": "https://www.timeout.com/newyork/restaurants/laliko",
+      "title": "Laliko",
+      "publisher": "Time Out New York",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

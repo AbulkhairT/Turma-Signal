@@ -30,7 +30,7 @@ export function InterestForm({ businessSlug, businessName, enabled, turnstileSit
   if (state.status === "success") {
     return (
       <div role="status" className="space-y-3 rounded-2xl border border-smb-200 bg-smb-50 p-5">
-        <p className="font-display text-xl font-semibold text-smb-700">Thanks, your note is saved.</p>
+        <p className="text-xl font-bold text-smb-700">Thanks, your note is saved.</p>
         <p className="text-sm text-ink-soft">
           A {site.name} maintainer will review it and pass it on to {businessName} through the company&apos;s public
           business contact. We don&apos;t email you automatically, and {businessName} decides whether to reply.

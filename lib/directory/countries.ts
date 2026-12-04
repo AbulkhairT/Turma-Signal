@@ -26,3 +26,10 @@ const byCode = new Map<string, string>(COUNTRIES.map((country) => [country.code,
 export function countryName(code: string): string {
   return byCode.get(code) ?? code;
 }
+
+/** Flag emoji from the ISO code (regional indicator symbols). */
+export function countryFlag(code: string): string {
+  return code
+    .toUpperCase()
+    .replace(/./g, (char) => String.fromCodePoint(127397 + char.charCodeAt(0)));
+}

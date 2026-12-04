@@ -13,6 +13,10 @@ export type Filters = {
   country: string;
   hiring: "" | "hiring" | "unknown" | "not_hiring";
   work: "" | "on_site" | "hybrid" | "remote";
+  stage: string;
+  /** "" or a program name, e.g. "Y Combinator" */
+  program: string;
+  sort: "name" | "verified" | "founded";
 };
 
 export const EMPTY_FILTERS: Filters = {
@@ -22,7 +26,10 @@ export const EMPTY_FILTERS: Filters = {
   place: "",
   country: "",
   hiring: "",
-  work: ""
+  work: "",
+  stage: "",
+  program: "",
+  sort: "name"
 };
 
 const KEYS = Object.keys(EMPTY_FILTERS) as (keyof Filters)[];
@@ -34,7 +41,8 @@ export function filtersFromSearch(search: string): Filters {
     const value = params.get(key);
     if (value !== null) (next as Record<string, string>)[key] = value.slice(0, 120);
   }
-  if (!["all", "startup", "smb", "storefront"].includes(next.category)) next.category = "all";
+  if (!["all", "startup", "smb", "storefront", "large"].includes(next.category)) next.category = "all";
+  if (!["name", "verified", "founded"].includes(next.sort)) next.sort = "name";
   return next;
 }
 
@@ -52,7 +60,14 @@ export function filtersToSearch(filters: Filters, extra: Record<string, string |
 }
 
 export function activeFilterCount(filters: Filters): number {
-  return KEYS.filter((key) => filters[key] && filters[key] !== EMPTY_FILTERS[key]).length;
+  return KEYS.filter((key) => key !== "sort" && filters[key] && filters[key] !== EMPTY_FILTERS[key]).length;
+}
+
+export function sortEntries(entries: DirectoryEntry[], sort: Filters["sort"]): DirectoryEntry[] {
+  const copy = [...entries];
+  if (sort === "verified") return copy.sort((a, b) => b.lastVerified.localeCompare(a.lastVerified) || a.name.localeCompare(b.name));
+  if (sort === "founded") return copy.sort((a, b) => (b.founded ?? 0) - (a.founded ?? 0) || a.name.localeCompare(b.name));
+  return copy.sort((a, b) => a.name.localeCompare(b.name));
 }
 
 function normalize(text: string): string {
@@ -66,6 +81,9 @@ export function matchesFilters(entry: DirectoryEntry, filters: Filters): boolean
   if (filters.category === "startup" && entry.category !== "startup") return false;
   if (filters.category === "smb" && entry.category !== "smb") return false;
   if (filters.category === "storefront" && !entry.storefront) return false;
+  if (filters.category === "large" && entry.category !== "large") return false;
+  if (filters.stage && entry.stage !== filters.stage) return false;
+  if (filters.program && !entry.programs.includes(filters.program)) return false;
 
   if (filters.industry && !entry.industries.includes(filters.industry)) return false;
   if (filters.country && !entry.countries.includes(filters.country as never)) return false;

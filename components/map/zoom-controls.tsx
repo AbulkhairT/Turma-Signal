@@ -21,7 +21,7 @@ export function ZoomControls({ top, onZoomIn, onZoomOut, onReset, canZoomIn = tr
       <MapButton label="Zoom out" onClick={onZoomOut} disabled={!canZoomOut}>
         <path d="M3 8h10" />
       </MapButton>
-      <MapButton label="Show the whole country" onClick={onReset}>
+      <MapButton label="Back to the US view" onClick={onReset}>
         <path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" />
       </MapButton>
     </div>

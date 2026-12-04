@@ -11,15 +11,114 @@ import { CATEGORY_COLORS, type MapProps } from "./types";
 import { ZoomControls } from "./zoom-controls";
 
 const SOURCE_ID = "businesses";
-const US_BOUNDS: [[number, number], [number, number]] = [
-  [-125, 24],
-  [-66.5, 49.5],
-];
-/** Panning stops here: the contiguous US, Alaska and Hawaii, with some margin. */
-const MAX_BOUNDS: [[number, number], [number, number]] = [
-  [-172, 12],
-  [-48, 73],
-];
+/** Opening view: the globe turned to North America. */
+const HOME = { center: [-97, 37.5] as [number, number] };
+const homeZoom = (width: number) =>
+  width < 640 ? 1.9 : width < 1100 ? 2.6 : 3.1;
+
+/** Recolors the OpenFreeMap "positron" layers into a softer, more colorful light theme. */
+function applyTheme(map: maplibregl.Map) {
+  const set = (id: string, property: string, value: unknown) => {
+    if (map.getLayer(id)) map.setPaintProperty(id, property, value);
+  };
+  set("background", "background-color", "#F6F5F1");
+  set("water", "fill-color", [
+    "interpolate",
+    ["linear"],
+    ["zoom"],
+    0,
+    "#A9CDEB",
+    6,
+    "#B9D7F0",
+    12,
+    "#C6DFF3",
+  ]);
+  set("waterway", "line-color", "#B4D3EE");
+  set("park", "fill-color", "#DDEDD5");
+  set("landcover_wood", "fill-color", "#E1EDD9");
+  set("landuse_residential", "fill-color", "#F0EEE8");
+  set("landcover_glacier", "fill-color", "#FFFFFF");
+  set("landcover_ice_shelf", "fill-color", "#FFFFFF");
+  set("building", "fill-color", "#E9E6DF");
+  set("building", "fill-outline-color", "#DCD8CF");
+  for (const id of ["highway_minor", "highway_path", "tunnel_motorway_inner"])
+    set(id, "line-color", "#FFFFFF");
+  for (const id of ["highway_major_casing", "tunnel_motorway_casing"])
+    set(id, "line-color", "#E4E0D7");
+  for (const id of [
+    "highway_motorway_casing",
+    "highway_motorway_bridge_casing",
+  ])
+    set(id, "line-color", "#EBCB94");
+  for (const id of ["highway_motorway_inner", "highway_motorway_bridge_inner"])
+    set(id, "line-color", [
+      "interpolate",
+      ["linear"],
+      ["zoom"],
+      5.8,
+      "hsla(38,80%,80%,0.55)",
+      6,
+      "#FCE3B4",
+    ]);
+  set("highway_motorway_subtle", "line-color", "hsla(38,70%,78%,0.6)");
+  for (const id of ["boundary_2", "boundary_3", "boundary_disputed"])
+    set(id, "line-color", "#9FA9BC");
+  for (const id of ["water_name_point_label", "water_name_line_label"])
+    set(id, "text-color", "#4C77A8");
+  for (const id of [
+    "label_city",
+    "label_city_capital",
+    "label_town",
+    "label_village",
+  ])
+    set(id, "text-color", "#1F2937");
+  for (const id of [
+    "label_country_1",
+    "label_country_2",
+    "label_country_3",
+    "label_state",
+  ])
+    set(id, "text-color", "#5B6578");
+
+  // Buildings rise in 3D when zoomed in and tilted.
+  if (map.getSource("openmaptiles") && !map.getLayer("buildings-3d")) {
+    map.addLayer(
+      {
+        id: "buildings-3d",
+        type: "fill-extrusion",
+        source: "openmaptiles",
+        "source-layer": "building",
+        minzoom: 14.5,
+        paint: {
+          "fill-extrusion-color": [
+            "interpolate",
+            ["linear"],
+            ["coalesce", ["get", "render_height"], 8],
+            0,
+            "#F1EEE8",
+            60,
+            "#E4E9F2",
+            200,
+            "#CFDCEE",
+          ],
+          "fill-extrusion-height": ["coalesce", ["get", "render_height"], 8],
+          "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
+          "fill-extrusion-opacity": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            14.5,
+            0,
+            15.5,
+            0.85,
+          ],
+        },
+      },
+      map.getLayer("waterway_line_label") ? "waterway_line_label" : undefined,
+    );
+  }
+}
+
 const CLUSTER_MAX_ZOOM = 16;
 const FONT = ["Noto Sans Bold"];
 /** Logo tile size in CSS pixels; drawn at 2x for sharp screens. */
@@ -160,24 +259,13 @@ export function TileMap({
     const map = new maplibregl.Map({
       container: containerRef.current,
       style: styleUrl,
-      bounds: US_BOUNDS,
-      maxBounds: MAX_BOUNDS,
-      maxZoom: 17,
-      renderWorldCopies: false,
-      fitBoundsOptions: {
-        padding: {
-          top: insetsRef.current.top + 20,
-          bottom: insetsRef.current.bottom + 20,
-          left: 20,
-          right: 20,
-        },
-      },
-      minZoom: 2,
+      center: HOME.center,
+      zoom: homeZoom(containerRef.current.clientWidth),
+      maxZoom: 18,
+      minZoom: 1,
+      maxPitch: 65,
       attributionControl: false,
-      dragRotate: false,
-      pitchWithRotate: false,
     });
-    map.touchZoomRotate.disableRotation();
     map.addControl(
       new maplibregl.AttributionControl({ compact: true }),
       "bottom-left",
@@ -218,27 +306,32 @@ export function TileMap({
       loaded = true;
       window.clearTimeout(failTimer);
 
-      // Cover everything outside the United States, labels included, so only the US map shows.
-      map.addSource("us-mask", { type: "geojson", data: "/us-mask.geojson" });
-      map.addLayer({
-        id: "us-mask",
-        type: "fill",
-        source: "us-mask",
-        paint: {
-          "fill-color": "#E6EBF1",
-          // The outline is coarse (1:10m), so it fades out at city zoom where it would hide real streets.
-          "fill-opacity": ["interpolate", ["linear"], ["zoom"], 6.5, 1, 8, 0],
-        },
+      applyTheme(map);
+      map.setLight({
+        anchor: "viewport",
+        color: "#FFFFFF",
+        intensity: 0.3,
+        position: [1.2, 210, 40],
       });
-      map.addLayer({
-        id: "us-outline",
-        type: "line",
-        source: "us-mask",
-        paint: {
-          "line-color": "#B8C2D1",
-          "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.8, 8, 1.6],
-          "line-opacity": ["interpolate", ["linear"], ["zoom"], 6.5, 1, 8, 0],
-        },
+      map.setProjection({ type: "globe" });
+      map.setSky({
+        "sky-color": "#DCEBFA",
+        "horizon-color": "#F3F8FD",
+        "fog-color": "#F3F8FD",
+        "sky-horizon-blend": 0.6,
+        "horizon-fog-blend": 0.6,
+        "fog-ground-blend": 0.9,
+        "atmosphere-blend": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          0,
+          1,
+          5,
+          1,
+          7,
+          0,
+        ],
       });
 
       map.addSource(SOURCE_ID, {
@@ -250,12 +343,24 @@ export function TileMap({
       });
 
       map.addLayer({
+        id: "clusters-halo",
+        type: "circle",
+        source: SOURCE_ID,
+        filter: ["has", "point_count"],
+        paint: {
+          "circle-color": "#1F5BFF",
+          "circle-opacity": 0.18,
+          "circle-radius": ["step", ["get", "point_count"], 22, 10, 27, 50, 34],
+          "circle-blur": 0.4,
+        },
+      });
+      map.addLayer({
         id: "clusters",
         type: "circle",
         source: SOURCE_ID,
         filter: ["has", "point_count"],
         paint: {
-          "circle-color": "#0B1324",
+          "circle-color": "#14213D",
           "circle-radius": ["step", ["get", "point_count"], 15, 10, 19, 50, 25],
           "circle-stroke-color": "#FFFFFF",
           "circle-stroke-width": 2.5,
@@ -404,14 +509,16 @@ export function TileMap({
       if (point)
         map.flyTo({
           center: [point.lng, point.lat],
-          zoom: Math.max(map.getZoom(), CLUSTER_MAX_ZOOM + 1),
+          zoom: Math.max(map.getZoom(), CLUSTER_MAX_ZOOM + 0.5),
+          pitch: 50,
+          speed: 1.4,
         });
     }
   }, [selection, highlightedSlug, entries]);
 
   return (
     <div
-      className="map-shell relative h-full w-full"
+      className="map-shell map-space relative h-full w-full"
       style={{ ["--map-bottom" as string]: `${insets.bottom}px` }}
     >
       <div
@@ -425,8 +532,11 @@ export function TileMap({
         onZoomIn={() => mapRef.current?.zoomIn()}
         onZoomOut={() => mapRef.current?.zoomOut()}
         onReset={() =>
-          mapRef.current?.fitBounds(US_BOUNDS, {
-            padding: { top: 20, bottom: 20, left: 20, right: 20 },
+          mapRef.current?.flyTo({
+            center: HOME.center,
+            zoom: homeZoom(mapRef.current.getContainer().clientWidth),
+            pitch: 0,
+            bearing: 0,
           })
         }
       />

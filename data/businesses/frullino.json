@@ -1,0 +1,63 @@
+{
+  "slug": "frullino",
+  "name": "Frullino",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Bellaire bakery making custom cakes, cupcakes, cookies and pastries with flavors from around the world.",
+  "description": "Frullino is a bakery in Bellaire, Texas, in the Houston area, selling custom cakes, cupcakes, cookies and other pastries. Its owner, surnamed Dosmuratova, was born in Kazakhstan, previously ran a bakery in Romania, and opened the Bellaire shop after moving to Texas in 2024.",
+  "programs": [],
+  "website": "https://www.frullinotx.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Bellaire",
+      "state": "TX",
+      "lat": 29.71297,
+      "lng": -95.46064,
+      "precision": "address",
+      "address": "6300 W. Loop S., Ste. 130, Bellaire, TX"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dosmuratova",
+      "role": "owner",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Community Impact reports the Bellaire baker was born in Kazakhstan and lived in several countries before opening her shop.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://communityimpact.com/houston/bellaire-meyerland-west-university/dining/2026/02/06/bellaire-baker-turns-a-life-of-travel-into-cakes-inspired-by-the-worlds-flavors/",
+      "title": "Bellaire baker turns a life of travel into cakes inspired by the world's flavors",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Community Impact"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

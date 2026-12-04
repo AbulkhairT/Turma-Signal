@@ -1,0 +1,72 @@
+{
+  "slug": "el-tejaban-mexican-grill",
+  "name": "El Tejaban Mexican Grill",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Family-run Mexican restaurant on Nicollet Avenue in Richfield, Minnesota, since 2008.",
+  "description": "El Tejaban Mexican Grill is a Mexican restaurant on Nicollet Avenue in Richfield, Minnesota, whose first location opened in 2008. It is owned by Miguel Hernandez Sr. and Rosa Zambrano, who both came to the US from Mexico.",
+  "founded": 2008,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Richfield",
+      "state": "MN",
+      "lat": 44.8833,
+      "lng": -93.283,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Miguel Hernandez Sr.",
+      "role": "co-owner",
+      "countries": [
+        "MX"
+      ],
+      "basis": "MPR News reports Hernandez Sr. and Rosa Zambrano both immigrated from Mexico and own the restaurant.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Rosa Zambrano",
+      "role": "co-owner",
+      "countries": [
+        "MX"
+      ],
+      "basis": "MPR News reports Zambrano came from Mexico and co-owns El Tejaban.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mprnews.org/story/2025/10/06/immigrant-owned-businesses-bring-global-flavors-to-richfield",
+      "title": "Immigrant-owned businesses bring global flavors to Richfield",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "MPR News"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

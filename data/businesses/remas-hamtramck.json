@@ -1,0 +1,61 @@
+{
+  "slug": "remas-hamtramck",
+  "name": "Remas",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Yemeni restaurant on Joseph Campau Avenue in Hamtramck, Michigan.",
+  "description": "Remas is a Yemeni restaurant in Hamtramck, Michigan, listed by the Detroit Metro Times among the area's immigrant-owned restaurants. Its owner, Fahmi Alfarei, is described by the paper as Yemeni.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Hamtramck",
+      "state": "MI",
+      "lat": 42.40118,
+      "lng": -83.06075,
+      "precision": "address",
+      "address": "11444 Joseph Campau Ave, Hamtramck, MI"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Fahmi Alfarei",
+      "role": "owner",
+      "countries": [
+        "YE"
+      ],
+      "basis": "The Metro Times immigrant-owned restaurant list names Alfarei as the owner and states that he is Yemeni.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://metrotimes.com/detroit/immigrant-owned-restaurants-in-metro-detroit-you-should-have-tried-by-now/Slideshow/29234178",
+      "title": "Immigrant-owned restaurants in metro Detroit you should have tried by now",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Detroit Metro Times"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

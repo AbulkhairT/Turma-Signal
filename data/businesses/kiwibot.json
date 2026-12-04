@@ -1,0 +1,75 @@
+{
+  "slug": "kiwibot",
+  "name": "Kiwibot",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "food-and-drink"
+  ],
+  "summary": "Sidewalk delivery robots that bring food orders to students on college campuses.",
+  "description": "Kiwibot (Kiwi Campus) runs small autonomous delivery robots for last-mile food delivery, mostly at US universities, with remote operators in Medellín. CEO Felipe Chávez, who previously ran a courier business in Bogotá, started the company with Colombian co-founders at UC Berkeley's SkyDeck around 2017. It later set up its headquarters in Miami and partnered with Sodexo to expand across campuses.",
+  "founded": 2017,
+  "programs": [
+    "Berkeley SkyDeck"
+  ],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Felipe Chávez Cortés",
+      "role": "co-founder",
+      "countries": [
+        "CO"
+      ],
+      "basis": "Refresh Miami describes Kiwibot as a startup founded in Colombia led by co-founder and CEO Chávez, and Wikipedia calls the company Colombian-owned and notes he ran a courier service in Bogotá.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://refreshmiami.com/news/kiwibot-wheels-its-way-to-7-5m-fundraise-plus-20m-partnership-with-fortune-500-food-services-company/",
+      "title": "The last-mile robot delivery startup founded in Colombia also has big plans for Miami HQ expansion",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Refresh Miami"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wikiwand.com/en/articles/Kiwibot",
+      "title": "Kiwibot",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Wikiwand (Wikipedia)"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

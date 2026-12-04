@@ -1,0 +1,62 @@
+{
+  "slug": "the-bakero",
+  "name": "The Bakero",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "restaurant"
+  ],
+  "summary": "Downtown Sarasota bakery and cafe drawing on its owners' European baking roots.",
+  "description": "The Bakero is a bakery and cafe in downtown Sarasota, Florida, that opened in April 2026. It is owned by married couple Nataliia and Piotr Lugowski; Nataliia was born in Ukraine and later lived in Poland.",
+  "founded": 2026,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Sarasota",
+      "state": "FL",
+      "lat": 27.3364,
+      "lng": -82.5307,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Nataliia Lugowski",
+      "role": "co-owner",
+      "countries": [
+        "UA"
+      ],
+      "basis": "WUSF reports Nataliia was born in Ukraine and moved to Poland at 21 before opening the bakery with her husband.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://wusf.org/economy-business/2026-08-02/new-downtown-sarasota-bakery-draws-on-owners-european-roots",
+      "title": "New downtown Sarasota bakery draws on owners' European roots",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "WUSF"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

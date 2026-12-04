@@ -1,0 +1,75 @@
+{
+  "slug": "ontop",
+  "name": "Ontop",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "software"
+  ],
+  "summary": "Platform for hiring and paying international contractors and employees.",
+  "description": "Ontop helps companies hire, manage and pay workers in other countries, handling contracts and cross-border payroll. It was founded in 2020 by Julian Torres, originally from Bogotá, Colombia, and went through Y Combinator's Winter 2021 batch. The company is based in Miami, Florida.",
+  "founded": 2020,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.getontop.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Julian Torres",
+      "role": "co-founder",
+      "countries": [
+        "CO"
+      ],
+      "basis": "Colombia One says Torres is originally from Bogotá and runs Ontop from Miami, where he has lived since 2022.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/ontop",
+      "title": "Ontop",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s2",
+      "url": "https://m.colombiaone.com/wordpress/c/1/i/87830/colombian-success-story-bogota-bedroom-global-fintech-ceo-miami",
+      "title": "Colombian Success Story: From Bogota Bedroom to Global Fintech CEO in Miami",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ],
+      "publisher": "Colombia One"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

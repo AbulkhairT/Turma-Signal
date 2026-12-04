@@ -1,0 +1,61 @@
+{
+  "slug": "ludis-restaurant",
+  "name": "Ludi's Restaurant",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Downtown Seattle diner serving Filipino dishes and breakfast, run by a Filipino immigrant's family.",
+  "description": "Ludi's is a downtown Seattle restaurant near 2nd Avenue and Stewart Street serving Filipino food and diner breakfasts. It grew out of the Turf, which Gregorio 'Greg' Rosas took over after emigrating from the Philippines; it became Ludi's in 2012 and reopened in a new space in 2022, co-owned by his daughter Rita Glenister.",
+  "founded": 2012,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Seattle",
+      "state": "WA",
+      "lat": 47.6062,
+      "lng": -122.3321,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Gregorio Rosas",
+      "role": "owner",
+      "countries": [
+        "PH"
+      ],
+      "basis": "Seattle Refined reports Rosas emigrated to Seattle from the Philippines and became owner of the restaurant that became Ludi's.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://seattlerefined.com/eat-drink/ludis-restaurant-seattle-staple-where-every-bite-tells-a-story-filipino-food-gregorio-rosas-greg-pnw-dining-breakfast",
+      "title": "Ludi's Restaurant: Seattle staple where every bite tells a story",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Seattle Refined"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

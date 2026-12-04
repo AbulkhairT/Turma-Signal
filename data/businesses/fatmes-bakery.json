@@ -1,0 +1,62 @@
+{
+  "slug": "fatmes-bakery",
+  "name": "Fatme's Bakery",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Lebanese bakery in Garden City, Michigan, that grew from a garage operation into a storefront.",
+  "description": "Fatme's Bakery is a Lebanese bakery in Garden City, Michigan, near Middle Belt and Ford Road. Owner Fatme Fouani moved to the US from Lebanon in 1999 and baked for years before opening the brick-and-mortar shop in 2025.",
+  "founded": 2025,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Garden City",
+      "state": "MI",
+      "lat": 42.3256,
+      "lng": -83.331,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Fatme Fouani",
+      "role": "owner",
+      "countries": [
+        "LB"
+      ],
+      "basis": "WXYZ reports Fouani moved to the United States from Lebanon in 1999 and now runs the bakery's storefront.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wxyz.com/news/voices/lebanese-bakery-in-garden-city-thrives-after-16-year-journey-from-garage-to-brick-and-mortar-success",
+      "title": "Lebanese bakery in Garden City thrives after 16-year journey from garage to brick-and-mortar success",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "WXYZ Detroit"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

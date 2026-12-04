@@ -1,0 +1,63 @@
+{
+  "slug": "verdure-atlanta",
+  "name": "Verdure",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Vegetable-forward Atlanta restaurant opened in 2023, co-owned by an Ethiopian-raised partner.",
+  "description": "Verdure is a restaurant on Dutch Valley Road in Atlanta, Georgia, that opened in 2023. Co-owner and managing partner Aida Lemma was raised in Ethiopia, according to the Atlanta Journal-Constitution.",
+  "founded": 2023,
+  "programs": [],
+  "website": "https://verdurekitchen.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Atlanta",
+      "state": "GA",
+      "lat": 33.79213,
+      "lng": -84.36883,
+      "precision": "address",
+      "address": "560 Dutch Valley Road NE, Atlanta, GA"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Aïda Lemma",
+      "role": "co-owner",
+      "countries": [
+        "ET"
+      ],
+      "basis": "The AJC describes Lemma, the restaurant's co-owner and managing partner, as Ethiopian-raised.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ajc.com/food-and-dining/2026/11/beyond-buford-highway-november-2026/",
+      "title": "Beyond Buford Highway, November 2026",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Atlanta Journal-Constitution"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

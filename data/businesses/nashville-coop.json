@@ -1,0 +1,60 @@
+{
+  "slug": "nashville-coop",
+  "name": "Nashville Coop",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Family-founded Nashville hot chicken restaurant that grew from a food truck into Twin Cities shops.",
+  "description": "Nashville Coop is a hot chicken restaurant that began as a family food truck and now has a location on Penn Avenue in Richfield, Minnesota. It was co-founded by Arif Ahmed, who was born in Ethiopia, together with his parents and siblings.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Richfield",
+      "state": "MN",
+      "lat": 44.8833,
+      "lng": -93.283,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Arif Ahmed",
+      "role": "co-founder",
+      "countries": [
+        "ET"
+      ],
+      "basis": "MPR News reports Ahmed was born in Ethiopia and co-founded Nashville Coop with his family.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mprnews.org/story/2025/10/06/immigrant-owned-businesses-bring-global-flavors-to-richfield",
+      "title": "Immigrant-owned businesses bring global flavors to Richfield",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "MPR News"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

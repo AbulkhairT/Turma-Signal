@@ -1,0 +1,62 @@
+{
+  "slug": "vicky-bakery",
+  "name": "Vicky Bakery",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "Family-owned Cuban bakery from Hialeah that has grown to about 25 South and Central Florida shops.",
+  "description": "Vicky Bakery is a family-owned Cuban bakery that started in Hialeah, Florida, and now has about 25 locations from Homestead to Orlando. It was bought in the early 1970s by Antonio and Gelasia Oramas after they left Cuba, and their daughter Carmen and her husband still run the original Hialeah store.",
+  "programs": [],
+  "website": "https://vickybakery.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Hialeah",
+      "state": "FL",
+      "lat": 25.8576,
+      "lng": -80.2781,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Antonio and Gelasia Oramas",
+      "role": "owner",
+      "countries": [
+        "CU"
+      ],
+      "basis": "CBS Miami reports the couple came from Cuba and bought the bakery after arriving in the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.cbsnews.com/miami/news/taste-of-the-town-vicky-bakery-in-hialeah",
+      "title": "Taste of the Town: Vicky Bakery in Hialeah",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CBS News Miami"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

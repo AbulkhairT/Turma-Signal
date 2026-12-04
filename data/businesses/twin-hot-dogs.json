@@ -1,0 +1,73 @@
+{
+  "slug": "twin-hot-dogs",
+  "name": "Twin Hot Dogs",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Brighton Beach hot dog shop opened in 2025 by twin brothers from Kyiv.",
+  "description": "Twin Hot Dogs is a hot dog shop on Brighton 3rd Street in Brighton Beach, Brooklyn, New York, that opened in November 2025. It is run by twin brothers Vitalii and Andrei Zherikh, who grew up in Kyiv, Ukraine.",
+  "founded": 2025,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Brooklyn",
+      "state": "NY",
+      "lat": 40.57738,
+      "lng": -73.96424,
+      "precision": "address",
+      "address": "3067 Brighton 3rd St., Brooklyn, NY"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Vitalii Zherikh",
+      "role": "co-owner",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Brooklyn Paper reports the twin owners grew up in Kyiv, Ukraine.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Andrei Zherikh",
+      "role": "co-owner",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Brooklyn Paper reports the twin owners grew up in Kyiv, Ukraine.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brooklynpaper.com/brighton-beach-twin-hot-dogs",
+      "title": "Brighton Beach Twin Hot Dogs",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Brooklyn Paper"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

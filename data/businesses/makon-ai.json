@@ -1,0 +1,85 @@
+{
+  "slug": "makon-ai",
+  "name": "Makon AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "education"
+  ],
+  "summary": "AI-powered personalised preparation for the SAT, ACT and AP exams.",
+  "description": "Makon AI builds AI-powered, personalised test preparation for the SAT, ACT and AP exams. Its company profile lists its headquarters in San Mateo, California.",
+  "programs": [],
+  "website": "https://makon.ai/",
+  "publicContact": {
+    "email": "support@makon.ai",
+    "contactUrl": "https://www.makon.ai/terms/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters (company profile)",
+      "city": "San Mateo",
+      "state": "CA",
+      "lat": 37.56353,
+      "lng": -122.32513,
+      "precision": "address",
+      "address": "44 E 3rd Ave, San Mateo, CA 94401"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Asilbek (Alex) Ashurov",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Uzbekistan's embassy in China names Asilbek Ashurov, a graduate of Uzbekistan's Presidential School, as the founder of Makon AI.",
+      "sourceIds": [
+        "mfa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfa",
+      "url": "https://china.mfa.uz/news/6451?language=en",
+      "title": "Embassy of Uzbekistan news on Makon AI",
+      "publisher": "Embassy of Uzbekistan in China",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "li",
+      "url": "https://www.linkedin.com/company/makon-ai",
+      "title": "Makon AI on LinkedIn",
+      "publisher": "LinkedIn",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "terms",
+      "url": "https://www.makon.ai/terms/",
+      "title": "Makon AI terms",
+      "publisher": "makon.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

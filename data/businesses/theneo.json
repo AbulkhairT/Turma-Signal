@@ -1,0 +1,99 @@
+{
+  "slug": "theneo",
+  "name": "Theneo",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "AI-assisted API documentation and developer-portal platform.",
+  "description": "Theneo makes an AI-assisted platform for writing API documentation and running developer portals. The company began in Tbilisi, Georgia, and lists a Seattle address in its legal terms.",
+  "programs": [],
+  "website": "https://www.theneo.io/",
+  "publicContact": {
+    "email": "hello@theneo.io",
+    "contactUrl": "https://www.theneo.io/privacy-terms",
+    "careersUrl": "https://www.theneo.io/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Seattle",
+      "state": "WA",
+      "lat": 47.6038,
+      "lng": -122.3301,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [
+    "remote"
+  ],
+  "connections": [
+    {
+      "person": "Ana Robakidze",
+      "role": "founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "Theneo's own blog describes Ana Robakidze starting and funding the company from Tbilisi, Georgia. This is a company-origin link; the sources do not state her birthplace.",
+      "sourceIds": [
+        "blog1",
+        "blog2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "blog1",
+      "url": "https://www.theneo.io/blog/theneo-preseed-fundraising",
+      "title": "Theneo pre-seed fundraising",
+      "publisher": "theneo.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "blog2",
+      "url": "https://www.theneo.io/blog/startup-journey-prototype-funding-success",
+      "title": "Theneo startup journey",
+      "publisher": "theneo.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "terms",
+      "url": "https://www.theneo.io/privacy-terms",
+      "title": "Theneo privacy and terms",
+      "publisher": "theneo.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    },
+    {
+      "id": "careers",
+      "url": "https://www.theneo.io/careers",
+      "title": "Theneo careers",
+      "publisher": "theneo.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Remote openings were listed on the careers page on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

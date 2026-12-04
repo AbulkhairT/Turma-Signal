@@ -1,0 +1,99 @@
+{
+  "slug": "qtwin",
+  "name": "qTwin",
+  "formerNames": [
+    "QazTWIN"
+  ],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "manufacturing",
+    "software"
+  ],
+  "summary": "Industrial digital twins that combine 3D models with live sensor data to predict failures.",
+  "description": "qTwin (QazTWIN) builds an industrial digital-twin platform that combines 3D visualisation with live sensor and SCADA data to monitor equipment and predict failures. Its LinkedIn profile lists Palo Alto as headquarters, with R&D in Kazakhstan.",
+  "programs": [],
+  "website": "https://qtwin.io/",
+  "publicContact": {
+    "email": "info@qtwin.io",
+    "contactUrl": "https://qtwin.kazscanservice.com/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters (company profile)",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.44542,
+      "lng": -122.16565,
+      "precision": "address",
+      "address": "320 High St, Palo Alto, CA 94301"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Anuar Zhaksylyk",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business reports that Kazakh founders Anuar Zhaksylyk and Temirlan Bulanbai build digital twins of factories.",
+      "sourceIds": [
+        "db"
+      ]
+    },
+    {
+      "person": "Temirlan Bulanbai",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business reports that Kazakh founders Anuar Zhaksylyk and Temirlan Bulanbai build digital twins of factories.",
+      "sourceIds": [
+        "db"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "db",
+      "url": "https://digitalbusiness.kz/en/2026-08-24/kazakh-founders-build-digital-twins-of-factories-and-have-already-earned-over-1-million/",
+      "title": "Kazakh founders build digital twins of factories",
+      "publisher": "Digital Business",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ]
+    },
+    {
+      "id": "li",
+      "url": "https://www.linkedin.com/company/qtwin",
+      "title": "qTwin on LinkedIn",
+      "publisher": "LinkedIn",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    },
+    {
+      "id": "raem",
+      "url": "https://raem.kz/en/startup/qaztwin/",
+      "title": "QazTWIN startup profile",
+      "publisher": "RAEM",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

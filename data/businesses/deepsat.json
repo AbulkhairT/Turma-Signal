@@ -1,0 +1,109 @@
+{
+  "slug": "deepsat",
+  "name": "DeepSat",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "other"
+  ],
+  "summary": "Very-low-Earth-orbit satellite constellation for real-time Earth intelligence.",
+  "description": "DeepSat is developing a very-low-Earth-orbit satellite constellation and AI tools for real-time Earth intelligence, including for defence customers. It operates from Los Angeles.",
+  "programs": [],
+  "website": "https://www.deepsat.com/",
+  "publicContact": {
+    "email": "info@deepsat.com",
+    "contactUrl": "https://www.deepsat.com/contact"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Los Angeles",
+      "state": "CA",
+      "lat": 34.0537,
+      "lng": -118.2428,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Nerses Ohanyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Arka Telecom reports DeepSat was created in Armenia and co-founded by Armenian entrepreneurs. This is a company-origin link; sources do not state each founder's birthplace.",
+      "sourceIds": [
+        "arka",
+        "radar"
+      ]
+    },
+    {
+      "person": "David Baghdasaryan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Arka Telecom reports DeepSat was created in Armenia and co-founded by Armenian entrepreneurs. This is a company-origin link; sources do not state each founder's birthplace.",
+      "sourceIds": [
+        "arka",
+        "radar"
+      ]
+    },
+    {
+      "person": "Hayk Martirosyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Arka Telecom reports DeepSat was created in Armenia and co-founded by Armenian entrepreneurs. This is a company-origin link; sources do not state each founder's birthplace.",
+      "sourceIds": [
+        "arka",
+        "radar"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "contact",
+      "url": "https://www.deepsat.com/contact",
+      "title": "Contact DeepSat",
+      "publisher": "deepsat.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "arka",
+      "url": "https://arkatelecom.am/en/news/telecom/new_space_research_startup_deepsat_created_in_armenia_/",
+      "title": "New space research startup DeepSat created in Armenia",
+      "publisher": "Arka Telecom",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "radar",
+      "url": "https://radar.am/en/news/tech-2712770612/",
+      "title": "Radar Armenia on DeepSat",
+      "publisher": "Radar Armenia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

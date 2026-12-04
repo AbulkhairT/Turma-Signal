@@ -15,7 +15,9 @@
   "website": "https://numeo.ai",
   "publicContact": {
     "contactUrl": "https://numeo.ai/contact",
-    "careersUrl": "https://numeo.ai/careers"
+    "careersUrl": "https://numeo.ai/careers",
+    "email": "hello@numeo.ai",
+    "phone": "+1 206 569 4382"
   },
   "locations": [
     {
@@ -79,10 +81,22 @@
         "category"
       ],
       "publisher": "Numeo"
+    },
+    {
+      "id": "careers",
+      "url": "https://numeo.ai/careers",
+      "title": "Numeo careers",
+      "publisher": "numeo.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
     }
   ],
   "hiring": {
-    "status": "unknown"
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Customer success and sales roles were listed on the careers page on 4 Dec 2026."
   },
   "jobs": [],
   "lastVerified": "2026-12-04",

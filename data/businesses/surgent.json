@@ -1,0 +1,75 @@
+{
+  "slug": "surgent",
+  "name": "Surgent",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI-first platform for building and launching software products.",
+  "description": "Surgent is an AI-first platform that helps people build and launch software products. Uzbek press describes it as a San Francisco startup founded by Bahodir Rajabov.",
+  "programs": [],
+  "website": "https://surgent.dev/",
+  "publicContact": {
+    "email": "support@surgent.ai",
+    "contactUrl": "https://surgent.ai/privacy-policy/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Bahodir Rajabov",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Daryo reports that Bahodir Rajabov, an entrepreneur from Bukhara, Uzbekistan, founded Surgent and raised $500,000 for it.",
+      "sourceIds": [
+        "daryo"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "daryo",
+      "url": "https://www.daryo.uz/en/2026/02/12/founder-from-uzbekistan-raises-500000-for-surgent-why-the-real-bet-is-on-payments-not-just-ai/",
+      "title": "Founder from Uzbekistan raises $500,000 for Surgent",
+      "publisher": "Daryo",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "privacy",
+      "url": "https://surgent.ai/privacy-policy/",
+      "title": "Surgent privacy policy",
+      "publisher": "surgent.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

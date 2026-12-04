@@ -1,0 +1,110 @@
+{
+  "slug": "daryn-lab",
+  "name": "Daryn Lab",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software",
+    "education"
+  ],
+  "summary": "AI roleplay and coaching platform where sales teams practise calls and negotiations.",
+  "description": "Daryn Lab builds an AI roleplay and coaching platform for practising sales conversations and negotiations. The company lists a New York mailing address in its legal notices; it is not shown here as a walk-in office.",
+  "programs": [],
+  "website": "https://darynlab.ai/",
+  "publicContact": {
+    "email": "info@darynlab.ai",
+    "contactUrl": "https://darynlab.ai/en"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yerbol Baimencheyev",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business (Kazakhstan) reports on the founders as a startup team from Kazakhstan; the company names the three as co-founders.",
+      "sourceIds": [
+        "db",
+        "site"
+      ]
+    },
+    {
+      "person": "Yelnur Serikuly",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business (Kazakhstan) reports on the founders as a startup team from Kazakhstan; the company names the three as co-founders.",
+      "sourceIds": [
+        "db",
+        "site"
+      ]
+    },
+    {
+      "person": "Sanzhar Altybayev",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business (Kazakhstan) reports on the founders as a startup team from Kazakhstan; the company names the three as co-founders.",
+      "sourceIds": [
+        "db",
+        "site"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://darynlab.ai/en",
+      "title": "Daryn Lab",
+      "publisher": "darynlab.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "db",
+      "url": "https://digitalbusiness.kz/2026-03-06/startaperi-iz-kazahstana-poluchili-350-tisyach-ot-google/amp/",
+      "title": "Startups from Kazakhstan received $350,000 from Google",
+      "publisher": "Digital Business",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "terms",
+      "url": "https://darynlab.ai/ru/terms",
+      "title": "Daryn Lab terms",
+      "publisher": "darynlab.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

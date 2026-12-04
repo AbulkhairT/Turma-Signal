@@ -1,0 +1,93 @@
+{
+  "slug": "lawformer",
+  "name": "Lawformer",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "legal",
+    "ai"
+  ],
+  "summary": "AI agents for drafting, reviewing and negotiating contracts and other legal documents.",
+  "description": "Lawformer builds AI agents and workflow software for drafting, reviewing and negotiating contracts and other legal documents. Startup profiles list its headquarters in Bellevue, Washington.",
+  "programs": [],
+  "website": "https://lawformer.com/",
+  "publicContact": {
+    "contactUrl": "https://lawformer.com/terms-and-conditions"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Bellevue",
+      "state": "WA",
+      "lat": 47.6144,
+      "lng": -122.1923,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Nako Edisherashvili",
+      "role": "co-founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "Forbes reports that Nako Edisherashvili was born and raised in Gori, Georgia.",
+      "sourceIds": [
+        "forbes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "forbes",
+      "url": "https://tollbit.forbes.com/sites/dariashunina/2025/08/18/immigrant-female-founders-difference-is-your-superpower/",
+      "title": "Immigrant female founders: difference is your superpower",
+      "publisher": "Forbes",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "cb",
+      "url": "https://www.cbinsights.com/company/lawformer",
+      "title": "Lawformer on CB Insights",
+      "publisher": "CB Insights",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ]
+    },
+    {
+      "id": "site",
+      "url": "https://lawformer.com/",
+      "title": "Lawformer",
+      "publisher": "lawformer.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    },
+    {
+      "id": "ge",
+      "url": "https://thestartup.ge/ecosystem/startup/lawformer",
+      "title": "Lawformer - Georgian startup ecosystem",
+      "publisher": "The Startup Georgia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "netris",
+  "name": "Netris",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Network automation and multi-tenancy software for AI infrastructure and GPU clouds.",
+  "description": "Netris makes network automation and multi-tenancy software for AI infrastructure, GPU clouds and data centres. It was founded in Yerevan and is now headquartered in Santa Clara; its Series A was led by Andreessen Horowitz.",
+  "programs": [],
+  "website": "https://netris.io/",
+  "publicContact": {
+    "email": "info@netris.io",
+    "phone": "+1 650 457 0097",
+    "contactUrl": "https://netris.io/about/",
+    "careersUrl": "https://www.netris.ai/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Santa Clara",
+      "state": "CA",
+      "lat": 37.39794,
+      "lng": -121.98491,
+      "precision": "address",
+      "address": "4701 Patrick Henry Drive, Building 25, Santa Clara, CA 95054"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Alex Saroyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Netris says it was founded in Yerevan, Armenia, by former Orange Armenia network engineers before moving to Santa Clara. This is a company-origin link.",
+      "sourceIds": [
+        "about",
+        "lux"
+      ]
+    },
+    {
+      "person": "Tigran Martirosyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Netris says it was founded in Yerevan, Armenia, by former Orange Armenia network engineers before moving to Santa Clara. This is a company-origin link.",
+      "sourceIds": [
+        "about",
+        "lux"
+      ]
+    },
+    {
+      "person": "Arsen Arakelyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Netris says it was founded in Yerevan, Armenia, by former Orange Armenia network engineers before moving to Santa Clara. This is a company-origin link.",
+      "sourceIds": [
+        "about",
+        "lux"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://netris.io/about/",
+      "title": "About Netris",
+      "publisher": "netris.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "connection",
+        "location"
+      ]
+    },
+    {
+      "id": "pr",
+      "url": "https://netris.io/news/press-release/andreessen-horowitz-leads-netris-series-a-to-accelerate-adoption-of-gpu-network-automation-and-multi-tenancy-across-ai-cloud-operators-worldwide/",
+      "title": "Andreessen Horowitz leads Netris Series A",
+      "publisher": "netris.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    },
+    {
+      "id": "lux",
+      "url": "https://directory.startupluxembourg.com/companies/netris",
+      "title": "Netris company profile",
+      "publisher": "Startup Luxembourg",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "careers",
+      "url": "https://www.netris.ai/careers/",
+      "title": "Netris careers",
+      "publisher": "netris.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Several openings were listed on the careers page on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "stage": "series-a"
+}

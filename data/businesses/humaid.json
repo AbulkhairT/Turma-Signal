@@ -1,0 +1,77 @@
+{
+  "slug": "humaid",
+  "name": "Humaid",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Human-in-the-loop data collection and data infrastructure for robotics and physical AI.",
+  "description": "Humaid provides human-in-the-loop data collection and data infrastructure for teams building robotics and physical AI. The company lists offices in San Francisco and Tashkent; its current openings are in Tashkent.",
+  "programs": [],
+  "website": "https://humaid.co/",
+  "publicContact": {
+    "email": "info@humaid.co",
+    "contactUrl": "https://humaid.co/about-us",
+    "careersUrl": "https://humaid.co/career"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Bobirjon Mardonov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "An interview in Zamin traces Bobirjon Mardonov from a village in Samarkand, Uzbekistan, to San Francisco; the company names him co-founder and CEO.",
+      "sourceIds": [
+        "zamin",
+        "about"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://humaid.co/about-us",
+      "title": "About Humaid",
+      "publisher": "humaid.co",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "zamin",
+      "url": "https://zamin.uz/uz/jamiyat/228479-men-avlodimiz-balandroq-maqsad-qoyishini-istayman-bobirjon-mardonov-bilan-suhbat.html",
+      "title": "Interview with Bobirjon Mardonov",
+      "publisher": "Zamin",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles on the careers page are in Tashkent, Uzbekistan, not the US (checked 4 Dec 2026)."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

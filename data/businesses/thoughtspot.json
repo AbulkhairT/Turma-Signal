@@ -1,0 +1,72 @@
+{
+  "slug": "thoughtspot",
+  "name": "ThoughtSpot",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Business intelligence and analytics platform.",
+  "description": "ThoughtSpot works on business intelligence and analytics platform. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Ajeet Singh (India) and Amit Prakash (India) among its immigrant founders. It is headquartered in Mountain View, CA.",
+  "programs": [],
+  "website": "https://thoughtspot.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Mountain View",
+      "state": "CA",
+      "lat": 37.3894,
+      "lng": -122.0832,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ajeet Singh",
+      "role": "co-founder",
+      "countries": [
+        "IN"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Ajeet Singh as an immigrant founder from India.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Amit Prakash",
+      "role": "co-founder",
+      "countries": [
+        "IN"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Amit Prakash as an immigrant founder from India.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

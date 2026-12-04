@@ -1,0 +1,70 @@
+{
+  "slug": "afro-deli",
+  "name": "Afro Deli",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Fast-casual Minneapolis restaurant serving African, Mediterranean and American dishes.",
+  "description": "Afro Deli is a fast-casual restaurant in Minneapolis, Minnesota, with two locations, serving dishes drawn from East African, Mediterranean and American cooking. It was founded by Abdirahman Kahin, who came to the US from Somalia in 1996.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Minneapolis",
+      "state": "MN",
+      "lat": 44.9778,
+      "lng": -93.265,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Abdirahman Kahin",
+      "role": "founder",
+      "countries": [
+        "SO"
+      ],
+      "basis": "The American Immigration Council profile says Kahin came to the US from Somalia in 1996 and founded Afro Deli.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.americanimmigrationcouncil.org/feature/naturalized-citizen-from-somalia-employs-50-in-minneapolis-restaurants/",
+      "title": "Citizen from Somalia employs 50 in Minneapolis restaurants",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "American Immigration Council"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.startribune.com/afro-deli-founder-backs-west-bank-restaurant/468157573",
+      "title": "Afro Deli founder backs West Bank restaurant",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Star Tribune"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

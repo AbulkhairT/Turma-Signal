@@ -1,0 +1,73 @@
+{
+  "slug": "world-foods-halal-market",
+  "name": "World Foods Halal Market",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "retail",
+    "food-and-drink"
+  ],
+  "summary": "Halal grocery store in Richfield, Minnesota, opened in 2024 by two brothers.",
+  "description": "World Foods Halal Market is a halal grocery in Richfield, Minnesota, that opened in February 2024. It is owned by brothers Mirwais Mohmand and Masehullah Sahil, who came to the US from Afghanistan.",
+  "founded": 2024,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Richfield",
+      "state": "MN",
+      "lat": 44.8833,
+      "lng": -93.283,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mirwais Mohmand",
+      "role": "co-owner",
+      "countries": [
+        "AF"
+      ],
+      "basis": "MPR News reports the brothers who own the market immigrated from Afghanistan.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Masehullah Sahil",
+      "role": "co-owner",
+      "countries": [
+        "AF"
+      ],
+      "basis": "MPR News reports Sahil and his brother came from Afghanistan and run the market.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mprnews.org/story/2025/10/06/immigrant-owned-businesses-bring-global-flavors-to-richfield",
+      "title": "Immigrant-owned businesses bring global flavors to Richfield",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "MPR News"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

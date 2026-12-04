@@ -1,0 +1,87 @@
+{
+  "slug": "krea",
+  "name": "Krea",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "design",
+    "media"
+  ],
+  "summary": "Generative AI platform that lets creatives make and edit images and video across many models.",
+  "description": "Krea offers a single workspace where visual creatives generate and refine images and video, routing prompts to whichever generative models suit the job. It was started by Victor Perez and Diego Rodriguez, Spanish engineers who met as students in Barcelona and turned down King of Spain fellowships at Cornell to build it. The company is based in San Francisco and raised a Series B led by Bain Capital Ventures in 2025.",
+  "stage": "series-b",
+  "programs": [],
+  "website": "https://www.krea.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Victor Perez",
+      "role": "co-founder",
+      "countries": [
+        "ES"
+      ],
+      "basis": "Spanish press describes Krea as founded by two Spaniards, and TechCrunch says the founders met as engineering students in Barcelona and held King of Spain fellowships.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Diego Rodriguez",
+      "role": "co-founder",
+      "countries": [
+        "ES"
+      ],
+      "basis": "Spanish press describes Krea as founded by two Spaniards, and TechCrunch says the founders met as engineering students in Barcelona.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://techcrunch.com/2025/04/07/kreas-founders-snubbed-postgrad-grants-from-the-king-of-spain-to-build-their-ai-startup-now-its-valued-at-500m",
+      "title": "Krea's founders snubbed postgrad grants from the King of Spain to build their AI startup",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    },
+    {
+      "id": "s2",
+      "url": "https://marketing4ecommerce.net/krea-cuarta-ia-edicion-imagenes/",
+      "title": "Krea, la startup fundada por dos españoles, se posiciona como la cuarta IA de edición de imágenes más potente",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Marketing4eCommerce"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

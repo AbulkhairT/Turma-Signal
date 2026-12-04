@@ -1,0 +1,99 @@
+{
+  "slug": "tractian",
+  "name": "Tractian",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "manufacturing",
+    "software"
+  ],
+  "summary": "Industrial sensors and software that predict when factory machines need maintenance.",
+  "description": "Tractian sells vibration and temperature sensors plus analytics software that flags machine failures before they happen, aimed at industrial maintenance teams. It was founded in 2019 by Igor Marinelli and Gabriel Lameirinhas, who studied at the University of São Paulo, and went through Y Combinator's Winter 2021 batch. CEO Marinelli relocated to the US to run the business from Atlanta, Georgia.",
+  "founded": 2019,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://tractian.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Atlanta",
+      "state": "GA",
+      "lat": 33.749,
+      "lng": -84.388,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Igor Marinelli",
+      "role": "co-founder",
+      "countries": [
+        "BR"
+      ],
+      "basis": "Bloomberg Línea calls Tractian a Brazilian startup and says CEO Marinelli moved to the United States to lead it from Atlanta; TechCrunch says he and his co-founder studied at the University of São Paulo.",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "person": "Gabriel Lameirinhas",
+      "role": "co-founder",
+      "countries": [
+        "BR"
+      ],
+      "basis": "TechCrunch describes Tractian as a Brazilian startup whose co-founders studied at the University of São Paulo and whose fathers worked at plants near São Paulo.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/tractian",
+      "title": "Tractian",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s2",
+      "url": "https://techcrunch.com/2021/03/19/brazilian-startup-tractian-gets-the-y-combinator-seal-of-approval-for-its-equipment-monitoring-tech",
+      "title": "Brazilian startup Tractian gets the Y Combinator seal of approval for its equipment monitoring tech",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.bloomberglinea.com/tecnologia/innovacion/esta-tecnologica-de-brasil-recibe-el-50-de-ingresos-en-eeuu-y-mexico-dice-fundador/",
+      "title": "Esta tecnológica de Brasil recibe el 50% de ingresos en EE.UU. y México, dice fundador",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ],
+      "publisher": "Bloomberg Línea"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "yakitori-jinbei",
+  "name": "Yakitori Jinbei",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "Japanese yakitori restaurant in Smyrna, Georgia, owned and run by chef Jae Choi.",
+  "description": "Yakitori Jinbei is a Japanese grilled-skewer restaurant in Smyrna, Georgia, that has operated since around 2003. Owner and executive chef Jae Choi, born in Busan, South Korea, and raised in Chicago, took it over in 2017.",
+  "programs": [],
+  "website": "https://yakitorijinbei.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Smyrna",
+      "state": "GA",
+      "lat": 33.8934,
+      "lng": -84.47857,
+      "precision": "address",
+      "address": "2421 Cobb Pkwy SE, Smyrna, GA"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Jae Choi",
+      "role": "owner",
+      "countries": [
+        "KR"
+      ],
+      "basis": "The AJC reports Choi was born in Busan, South Korea, and owns and cooks at the restaurant.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ajc.com/food-and-dining/2026/11/beyond-buford-highway-november-2026/",
+      "title": "Beyond Buford Highway, November 2026",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Atlanta Journal-Constitution"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

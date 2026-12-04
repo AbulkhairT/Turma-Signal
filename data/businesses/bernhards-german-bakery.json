@@ -1,0 +1,64 @@
+{
+  "slug": "bernhards-german-bakery",
+  "name": "Bernhard's German Bakery & Deli",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "retail"
+  ],
+  "summary": "German bakery and deli in Marietta, Georgia, run by a baker from Lueneburg.",
+  "description": "Bernhard's German Bakery & Deli sells German breads, pastries and deli goods in Marietta, Georgia. Owner Bernhard Blecken, from Lueneburg, Germany, came to the US in 1999 to open a bakery in Duluth and moved the business to Marietta in 2007.",
+  "founded": 1999,
+  "programs": [],
+  "website": "https://bernhardsgermanbakery.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Marietta",
+      "state": "GA",
+      "lat": 33.91417,
+      "lng": -84.53712,
+      "precision": "address",
+      "address": "1592 Atlanta Road SE, Marietta, GA"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Bernhard Blecken",
+      "role": "owner",
+      "countries": [
+        "DE"
+      ],
+      "basis": "The AJC reports Blecken is from Lueneburg, Germany, and came to the US in 1999 to open his bakery.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ajc.com/food-and-dining/2026/11/beyond-buford-highway-november-2026/",
+      "title": "Beyond Buford Highway, November 2026",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Atlanta Journal-Constitution"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

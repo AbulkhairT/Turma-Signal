@@ -1,0 +1,64 @@
+{
+  "slug": "spaceflow",
+  "name": "Spaceflow",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "logistics"
+  ],
+  "summary": "Turns company ERP, email and spreadsheet data into a layer AI agents use to automate procurement.",
+  "description": "Spaceflow connects a company's ERP, email and spreadsheets into a shared knowledge layer that AI agents can act on, starting with procurement and supply chain automation with human sign-off. It was founded in early 2026 by a Turkish team including Emre Işık, Ali Eren Aytekin, Ali Orçun Şahinoğlu and Hakan Enes Aksu. It joined Y Combinator's Summer 2026 batch, raised $1M, and works from San Francisco.",
+  "founded": 2026,
+  "programs": [
+    "Y Combinator"
+  ],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Emre Işık",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Dealroom describes Spaceflow as Turkish-founded; co-founders came from Istanbul Technical University and Boğaziçi University.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://dealroom.co/news/136727-turkish-founded-spaceflow-raises-1m-joins-y-combinator-s-s26-batch/",
+      "title": "Turkish-founded Spaceflow raises $1M, joins Y Combinator S26 batch",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Dealroom"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

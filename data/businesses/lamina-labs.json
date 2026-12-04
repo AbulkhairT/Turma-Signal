@@ -1,0 +1,102 @@
+{
+  "slug": "lamina-labs",
+  "name": "Lamina Labs",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "education",
+    "media"
+  ],
+  "summary": "San Francisco startup building fast video-generation infrastructure that turns prompts and documents into explainer videos.",
+  "description": "Lamina Labs builds near-real-time structured video infrastructure for large language models; its first product, Simi, produces whiteboard-style explainer videos from prompts or documents. It was founded in 2025 by MIT students Sudip Rokaya and Kartikesh Mishra, both from Nepal, and went through Y Combinator's Spring 2026 batch. The company is based in San Francisco.",
+  "founded": 2025,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://laminalabs.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sudip Rokaya",
+      "role": "co-founder",
+      "countries": [
+        "NP"
+      ],
+      "basis": "Nepali press reports he is from Simikot in Humla, Nepal, and his YC profile says he represented Nepal at an international astronomy olympiad.",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "person": "Kartikesh Mishra",
+      "role": "co-founder",
+      "countries": [
+        "NP"
+      ],
+      "basis": "Coverage of the company's YC funding describes both founders as being from Nepal.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nepalitimes.com/nepali-duo-goes-from-kathmandu-valley-to-silicon-valley",
+      "title": "Nepali duo goes from Kathmandu Valley to Silicon Valley",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ],
+      "publisher": "Nepali Times"
+    },
+    {
+      "id": "s2",
+      "url": "https://entrepreneurloop.com/lamina-labs-ycombinator-funding-nepali-founders-3m/",
+      "title": "Lamina Labs YCombinator Funding: Nepali MIT Founders Secure $3M",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Entrepreneur Loop"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ycombinator.com/companies/lamina-labs",
+      "title": "Lamina Labs | Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "qahwah-house",
+  "name": "Qahwah House",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "food-and-drink",
+    "restaurant"
+  ],
+  "summary": "Dearborn-born Yemeni coffeehouse brand serving traditional Yemeni coffee across many US locations.",
+  "description": "Qahwah House is a Yemeni coffeehouse brand that began in Dearborn, Michigan, serving coffee and drinks rooted in Yemeni tradition. Founder Ibrahim Alhasbani was born in Yemen into a long line of coffee farmers, moved to Michigan in 2016 and opened Qahwah House in 2017; it has since grown to about 32 US locations.",
+  "founded": 2017,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Storefront",
+      "city": "Dearborn",
+      "state": "MI",
+      "lat": 42.33948,
+      "lng": -83.17674,
+      "precision": "address",
+      "address": "6655 Schaefer Rd, Dearborn, MI"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ibrahim Alhasbani",
+      "role": "founder",
+      "countries": [
+        "YE"
+      ],
+      "basis": "WXYZ reports Alhasbani was born in his family's centuries-old house in Yemen, from generations of coffee farmers.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wxyz.com/america-250/how-the-owner-of-dearborns-qahwah-house-is-uniting-community-with-yemeni-coffee",
+      "title": "How the owner of Dearborn's Qahwah House is uniting community with Yemeni coffee",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "WXYZ Detroit"
+    },
+    {
+      "id": "s2",
+      "url": "https://metrotimes.com/detroit/immigrant-owned-restaurants-in-metro-detroit-you-should-have-tried-by-now/Slideshow/29234178",
+      "title": "Immigrant-owned restaurants in metro Detroit you should have tried by now",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Detroit Metro Times"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

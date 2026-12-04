@@ -1,0 +1,85 @@
+{
+  "slug": "velum-labs",
+  "name": "Velum Labs",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Automated data-quality monitoring that stops bad data from reaching dashboards and models.",
+  "description": "Velum Labs builds software that watches a company's data stack and automatically enforces data quality rules. It was founded in 2025 by Chilean students Benjamín Muñoz (from Concepción) and Alen Rubilar (from Santiago), who began the project in San Francisco. The company is in Y Combinator's Winter 2026 batch and is based in San Francisco.",
+  "founded": 2025,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://velum-labs.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Benjamín Muñoz",
+      "role": "co-founder",
+      "countries": [
+        "CL"
+      ],
+      "basis": "Diario Financiero says Muñoz is Chilean and from Concepción.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Alen Rubilar",
+      "role": "co-founder",
+      "countries": [
+        "CL"
+      ],
+      "basis": "Diario Financiero says Rubilar is Chilean and from Santiago (Pudahuel).",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.df.cl/df-mas/punto-de-partida/velum-labs-la-startup-chilena-de-ia-que-entro-a-y-combinator",
+      "title": "Velum Labs, la startup chilena de IA que entró a Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Diario Financiero"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/velum-labs",
+      "title": "Velum Labs",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

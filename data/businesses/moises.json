@@ -1,0 +1,83 @@
+{
+  "slug": "moises",
+  "name": "Moises",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "media"
+  ],
+  "summary": "AI music app that separates songs into vocals and instruments for practice and remixing.",
+  "description": "Moises uses AI to split recordings into separate vocal and instrument tracks and offers related tools such as mastering, used by musicians, producers and learners. It was co-founded by Geraldo Ramos, a serial entrepreneur from Recife, Brazil, with two other Brazilian co-founders. The company is headquartered in Salt Lake City, Utah.",
+  "founded": 2019,
+  "programs": [],
+  "website": "https://moises.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "lat": 40.7608,
+      "lng": -111.891,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Geraldo Ramos",
+      "role": "co-founder",
+      "countries": [
+        "BR"
+      ],
+      "basis": "Utah Business and Bloomberg Línea say Ramos was born in Recife, Brazil, and describe him as a Brazilian entrepreneur based in Utah.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.utahbusiness.com/entrepreneurship/2021/11/04/moisesai-founder-shares-his-story/",
+      "title": "Moises.ai founder shares his story",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Utah Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.bloomberglinea.com/english/moises-the-chart-topping-music-app-by-a-brazilian-founder-raises-16-million-in-an-oversubscribed-round/",
+      "title": "Moises, the chart-topping music app by a Brazilian founder, raises $1.6 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Bloomberg Línea"
+    },
+    {
+      "id": "s3",
+      "url": "https://builtin.com/company/moises",
+      "title": "Moises company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Built In"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "pathpilot",
+  "name": "PathPilot",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "fintech"
+  ],
+  "summary": "Ready-made AI agents for banks and lenders covering support, credit risk and transaction monitoring.",
+  "description": "PathPilot sells prebuilt AI agents for financial services firms that automate customer contact, credit risk analysis and transaction monitoring. It was founded in June 2024 by Peruvian engineer Víctor Laguna, a former Meta engineer, with co-founders David Altman and Sebastián Silva, and joined Y Combinator's Summer 2024 batch. The company is based in San Francisco and raised a $1.3M pre-seed round in 2025.",
+  "founded": 2024,
+  "stage": "pre-seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://getpathpilot.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Víctor Laguna",
+      "role": "co-founder",
+      "countries": [
+        "PE"
+      ],
+      "basis": "Forbes Perú describes Laguna as a Peruvian software engineer who studied at PUCP and later worked at Facebook before founding PathPilot.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/pathpilot",
+      "title": "PathPilot",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s2",
+      "url": "https://forbes.pe/negocios/2025-09-05/peruano-que-trabajo-en-facebook-cerro-una-ronda-de-us13-millones-para-acelerar-su-startup-de-agentes-de-ia/",
+      "title": "Peruano que trabajó en Facebook cerró una ronda de US$1,3 millones para acelerar su startup de agentes de IA",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Forbes Perú"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

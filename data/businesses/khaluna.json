@@ -1,0 +1,60 @@
+{
+  "slug": "khaluna",
+  "name": "Khaluna",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": true,
+  "industries": [
+    "restaurant"
+  ],
+  "summary": "South Minneapolis restaurant from chef Ann Ahmed serving Lao-inspired cooking.",
+  "description": "Khaluna is a restaurant at 40th Street and Lyndale Avenue in south Minneapolis, one of several Twin Cities restaurants run by chef Ann Ahmed, alongside Lat 14 and Gai Noi. Ahmed was born in Laos and moved to Minnesota at age five; her first restaurant, Lemon Grass, opened in 2005.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Minneapolis",
+      "state": "MN",
+      "lat": 44.9778,
+      "lng": -93.265,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ann Ahmed",
+      "role": "owner",
+      "countries": [
+        "LA"
+      ],
+      "basis": "CBS Minnesota reports Ahmed was born in Laos and owns Khaluna, Lat 14 and Gai Noi.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.cbsnews.com/minnesota/news/ann-ahmed-restaurants-gai-noi-khaluna-lat-14",
+      "title": "Ann Ahmed's restaurants Gai Noi, Khaluna, Lat 14",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CBS News Minnesota"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

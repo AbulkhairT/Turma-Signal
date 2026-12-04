@@ -1,0 +1,74 @@
+{
+  "slug": "minicor",
+  "name": "Minicor",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Turns workflows in legacy desktop software into APIs that AI applications can call.",
+  "description": "Minicor lets businesses connect AI applications to older desktop software without APIs by converting desktop workflows into API endpoints, with AI-built workflows, logs and human approval controls. It was co-founded by Nigerian-born engineer Saheed Akinbile and Faizaan Chishtie, joined Y Combinator's Spring 2026 batch, and is based in San Francisco. It raised a $3.8M seed round in late 2026.",
+  "stage": "seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Saheed Akinbile",
+      "role": "co-founder",
+      "countries": [
+        "NG"
+      ],
+      "basis": "ThisDay reports he was born in Nigeria and grew up in Lagos before moving to Canada at 18.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.thisdaylive.com/2026/11/01/nigerian-born-engineers-ai-startup-raises-3-8m-after-seven-rejections/",
+      "title": "Nigerian-Born Engineer's AI Startup Raises $3.8m After Seven Rejections",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "ThisDay"
+    },
+    {
+      "id": "s2",
+      "url": "https://nairametrics.com/2026/11/01/nigerian-co-founded-ai-startup-minicor-raises-3-8-million-to-bridge-ai-and-legacy-business-software/",
+      "title": "Nigerian co-founded AI startup Minicor raises $3.8 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Nairametrics"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

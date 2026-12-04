@@ -1,0 +1,71 @@
+{
+  "slug": "carbon-health",
+  "name": "Carbon Health",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "health"
+  ],
+  "summary": "Technology-enabled primary and urgent care.",
+  "description": "Carbon Health works on technology-enabled primary and urgent care. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Eren Bali (Turkey) and Caesar Djavaherian (Iran) among its immigrant founders. It is headquartered in San Francisco, CA.",
+  "programs": [],
+  "website": "https://carbonhealth.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Eren Bali",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Eren Bali as an immigrant founder from Turkey.",
+      "sourceIds": [
+        "nfap"
+      ]
+    },
+    {
+      "person": "Caesar Djavaherian",
+      "role": "co-founder",
+      "countries": [
+        "IR"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Caesar Djavaherian as an immigrant founder from Iran.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

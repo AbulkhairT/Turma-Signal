@@ -1,0 +1,72 @@
+{
+  "slug": "clarity-ai",
+  "name": "Clarity AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "fintech"
+  ],
+  "summary": "AI platform that analyzes the sustainability and social impact of companies and investments.",
+  "description": "Clarity AI provides data and analytics that help investors and companies assess environmental, social and governance performance. It was founded in 2017 by Rebeca Minguela, who was born in Cuéllar, Spain. The company is headquartered in New York and counts BlackRock and SoftBank among its investors.",
+  "founded": 2017,
+  "programs": [],
+  "website": "https://clarity.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Rebeca Minguela",
+      "role": "founder",
+      "countries": [
+        "ES"
+      ],
+      "basis": "Wikipedia states that Minguela was born in 1981 in Cuéllar, Spain, and founded Clarity AI.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Rebeca_Minguela",
+      "title": "Rebeca Minguela",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "s2",
+      "url": "https://craft.co/clarity-ai",
+      "title": "Clarity AI company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Craft"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "calendly",
+  "name": "Calendly",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software",
+    "productivity"
+  ],
+  "summary": "Scheduling and appointment booking software.",
+  "description": "Calendly works on scheduling and appointment booking software. The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Tope Awotona (Nigeria) among its immigrant founders. It is headquartered in Atlanta, GA.",
+  "programs": [],
+  "website": "https://calendly.com/",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Atlanta",
+      "state": "GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Tope Awotona",
+      "role": "founder",
+      "countries": [
+        "NG"
+      ],
+      "basis": "The National Foundation for American Policy's 2026 study of US billion-dollar companies lists Tope Awotona as an immigrant founder from Nigeria.",
+      "sourceIds": [
+        "nfap"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nfap",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, June 2026), Table 9",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

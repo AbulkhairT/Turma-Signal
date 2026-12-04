@@ -132,7 +132,7 @@ export const LANGUAGES: {
   {
     id: "english",
     label: "English (outside the US)",
-    countries: ["GB", "IE", "CA", "AU", "NZ", "NG", "ZA", "KE", "GH", "JM"],
+    countries: ["GB", "IE", "CA", "AU", "NZ", "NG", "ZA", "KE", "GH", "JM", "SG"],
   },
 ];
 

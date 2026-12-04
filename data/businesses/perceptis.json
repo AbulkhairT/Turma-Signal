@@ -15,7 +15,9 @@
   "stage": "seed",
   "programs": [],
   "website": "https://perceptis.ai",
-  "publicContact": {},
+  "publicContact": {
+    "email": "support@perceptis.ai"
+  },
   "locations": [
     {
       "label": "Headquarters",

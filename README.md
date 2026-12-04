@@ -1,7 +1,8 @@
 # Turma Signal
 
-A US directory and interactive map of startups and small and medium-sized businesses founded or owned by people from
-post-Soviet countries: Kazakhstan, Uzbekistan, Ukraine, Russia and the other former Soviet republics.
+A US directory and interactive map of startups and businesses founded or owned by immigrants. It started with
+founders from the former Soviet republics and now accepts immigrant founders from any country, with filters by
+founders' country and by language.
 
 Visitors can explore listings on a map, filter them, read source-backed profiles, browse verified jobs, tell a company
 they'd like to work there even when no job is posted, and suggest additions or corrections.

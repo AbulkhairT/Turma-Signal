@@ -17,8 +17,12 @@ export default function AboutPage() {
         <p className="eyebrow">How it works</p>
         <h1 className="text-4xl font-bold">A directory you can check</h1>
         <p className="text-lg text-ink-soft">
-          {site.name} maps US businesses founded or owned by people from the former Soviet republics. It is a growing,
-          hand-reviewed collection, not a complete list, and every listing shows the public sources behind it.
+          {site.name} maps US businesses founded or owned by immigrants. It began with founders from the former Soviet
+          republics and now covers immigrant founders from any country. It is a growing, hand-reviewed collection, not a
+          complete list, and every listing shows the public sources behind it. We record where a founder or owner comes
+          from only when a source states it, and we never record visa types (such as E-2 or L-1) or anyone&apos;s
+          immigration status. The language filter groups founders&apos; countries by languages widely spoken there; it
+          says nothing about what any founder speaks.
         </p>
       </header>
 
@@ -45,10 +49,11 @@ export default function AboutPage() {
       <section className="space-y-3" aria-labelledby="inclusion">
         <h2 id="inclusion" className="text-2xl font-bold">Who is included</h2>
         <p className="text-ink-soft">
-          A business is listed when at least one founder or owner is publicly described as being from, or born in, one of
-          these countries, and the business operates in the United States:
+          A business is listed when at least one founder or owner is publicly described as being from, or born in, a
+          country other than the United States, and the business operates in the United States. The directory began with
+          the {COUNTRIES.filter((country) => country.region === "Post-Soviet").length} former Soviet republics and is
+          now open to immigrant founders from any country.
         </p>
-        <p className="text-sm">{COUNTRIES.map((country) => country.name).join(" · ")}</p>
         <ul className="list-disc space-y-1 pl-5 text-ink-soft">
           <li>The connection must be stated by a public source: the company itself, a news outlet, an interview or an official profile.</li>
           <li>We never infer anyone&apos;s origin from their name, appearance or the language they speak.</li>

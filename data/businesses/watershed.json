@@ -1,0 +1,86 @@
+{
+  "slug": "watershed",
+  "name": "Watershed",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "other"
+  ],
+  "summary": "Software that helps companies measure and cut their carbon emissions.",
+  "description": "Watershed makes a platform that helps companies measure, report and reduce their greenhouse-gas emissions. It is headquartered in San Francisco.",
+  "programs": [],
+  "website": "https://watershed.com/",
+  "publicContact": {
+    "contactUrl": "https://watershed.com/contact",
+    "careersUrl": "https://watershed.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Avi Itskovich",
+      "role": "co-founder",
+      "countries": [
+        "LT"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Avi Itskovich among immigrant founders of US billion-dollar companies, with Lithuania as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://watershed.com/contact",
+      "title": "Watershed: contact",
+      "publisher": "watershed.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://watershed.com/careers",
+      "title": "Watershed: careers",
+      "publisher": "watershed.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

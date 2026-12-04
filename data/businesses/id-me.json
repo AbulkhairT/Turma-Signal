@@ -1,0 +1,86 @@
+{
+  "slug": "id-me",
+  "name": "ID.me",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Digital identity verification and secure sign-in.",
+  "description": "ID.me verifies people's identity online and provides secure sign-in for government agencies and businesses. It is headquartered in McLean, Virginia.",
+  "programs": [],
+  "website": "https://www.id.me/",
+  "publicContact": {
+    "contactUrl": "https://www.id.me/contact",
+    "careersUrl": "https://www.id.me/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "McLean",
+      "state": "VA",
+      "lat": 38.9367,
+      "lng": -77.1858,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Tanel Suurhans",
+      "role": "founder",
+      "countries": [
+        "EE"
+      ],
+      "basis": "The National Foundation for American Policy lists founder Tanel Suurhans among immigrant founders of US billion-dollar companies, with Estonia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.id.me/careers/",
+      "title": "ID.me: careers",
+      "publisher": "id.me",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://job-boards.greenhouse.io/idme",
+      "title": "ID.me: idme",
+      "publisher": "job-boards.greenhouse.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles were listed on its jobs board on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "stage": "private"
+}

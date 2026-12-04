@@ -15,7 +15,9 @@
     "Y Combinator"
   ],
   "website": "https://www.biodock.ai",
-  "publicContact": {},
+  "publicContact": {
+    "careersUrl": "https://www.ycombinator.com/companies/biodock/jobs"
+  },
   "locations": [
     {
       "city": "Austin",

@@ -1,0 +1,100 @@
+{
+  "slug": "swarmer",
+  "name": "Swarmer",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai",
+    "other"
+  ],
+  "summary": "Software that coordinates groups of autonomous drones.",
+  "description": "Swarmer builds software for planning and coordinating autonomous drone operations, with engineering roots in Ukraine. Its SEC filings list a principal executive office in Austin, Texas.",
+  "programs": [],
+  "website": "https://www.swarmer.com/",
+  "publicContact": {
+    "phone": "+1 512-305-3513",
+    "contactUrl": "https://www.swarmer.com/contact",
+    "careersUrl": "https://jobs.ashbyhq.com/swarmer"
+  },
+  "locations": [
+    {
+      "label": "Office",
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.40065,
+      "lng": -97.74251,
+      "precision": "address",
+      "address": "4515 Seton Center Pkwy #330, Austin, TX 78759"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Serhii Kupriienko",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Spilni, a directory of Ukrainian-founded companies, lists Swarmer, which keeps engineering in Ukraine; Serhii Kupriienko is its Ukrainian co-founder and CEO.",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092574/000119312526356907/swmr-20260819.htm",
+      "title": "Swarmer: Archives/edgar/data/2092574/000119312526356907/swmr-20260819.htm",
+      "publisher": "US SEC",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926058811/filename1.htm",
+      "title": "Swarmer: Archives/edgar/data/2092574/000110465926058811/filename1.htm",
+      "publisher": "US SEC",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://spilni.com/",
+      "title": "Swarmer: spilni.com",
+      "publisher": "Spilni",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://jobs.ashbyhq.com/swarmer",
+      "title": "Swarmer: swarmer",
+      "publisher": "jobs.ashbyhq.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles were listed on its jobs board on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "stage": "public"
+}

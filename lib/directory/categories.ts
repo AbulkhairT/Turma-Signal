@@ -11,7 +11,7 @@ export const CATEGORY_INFO = {
     definition:
       "A venture-scale or innovation-led company building a product or technology business, such as software, AI, biotech or fintech. Being new or small does not make a business a startup.",
     badgeClass: "bg-startup-50 text-startup-700 ring-startup-200",
-    dotClass: "bg-startup-600"
+    dotClass: "bg-startup-600",
   },
   smb: {
     label: "Small & medium business",
@@ -19,7 +19,7 @@ export const CATEGORY_INFO = {
     definition:
       "An established or local business that is not a startup: agencies, trades, professional services, manufacturers, distributors and similar companies.",
     badgeClass: "bg-smb-50 text-smb-700 ring-smb-200",
-    dotClass: "bg-smb-600"
+    dotClass: "bg-smb-600",
   },
   large: {
     label: "Large company",
@@ -27,7 +27,7 @@ export const CATEGORY_INFO = {
     definition:
       "An established company operating at scale: publicly traded, acquired by a major company, or privately held with a large global workforce. Kept apart from startups so early-stage companies stay easy to find.",
     badgeClass: "bg-large-50 text-large-700 ring-large-200",
-    dotClass: "bg-large-600"
+    dotClass: "bg-large-600",
   },
   storefront: {
     label: "Store & local",
@@ -35,8 +35,8 @@ export const CATEGORY_INFO = {
     definition:
       "A customer-facing small or medium business you can visit: shops, restaurants, cafés, bakeries, salons and similar places. Always also a small or medium business, never a startup.",
     badgeClass: "bg-store-50 text-store-700 ring-store-200",
-    dotClass: "bg-store-600"
-  }
+    dotClass: "bg-store-600",
+  },
 } as const;
 
 export type CategoryKey = keyof typeof CATEGORY_INFO;
@@ -46,10 +46,13 @@ export const CATEGORY_COLORS: Record<CategoryKey, string> = {
   startup: "#3B6BFF",
   smb: "#0E9F6E",
   storefront: "#F08C00",
-  large: "#7C3AED"
+  large: "#7C3AED",
 };
 
-export function displayCategory(category: CategoryId, storefront: boolean): CategoryKey {
+export function displayCategory(
+  category: CategoryId,
+  storefront: boolean,
+): CategoryKey {
   if (category === "smb" && storefront) return "storefront";
   return category;
 }

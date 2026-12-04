@@ -1,0 +1,109 @@
+{
+  "slug": "infisical",
+  "name": "Infisical",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Open-source platform for managing secrets, certificates and privileged access.",
+  "description": "Infisical makes open-source security infrastructure that helps engineering teams manage secrets, certificates and privileged access. The Y Combinator-backed company publishes an office in San Francisco.",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://infisical.com/",
+  "publicContact": {
+    "contactUrl": "https://infisical.com/contact",
+    "careersUrl": "https://infisical.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Office",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.78605,
+      "lng": -122.39723,
+      "precision": "address",
+      "address": "235 2nd St, Suite 110, San Francisco, CA 94105"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Vlad Matsiiako",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Infisical's About page describes co-founder Vlad Matsiiako's Ukrainian background.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://infisical.com/about",
+      "title": "Infisical: about",
+      "publisher": "infisical.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://infisical.com/careers",
+      "title": "Infisical: careers",
+      "publisher": "infisical.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://infisical.com/careers/chief-of-staff",
+      "title": "Infisical: careers/chief-of-staff",
+      "publisher": "infisical.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://infisical.com/careers/enterprise-account-executive",
+      "title": "Infisical: careers/enterprise-account-executive",
+      "publisher": "infisical.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.ycombinator.com/companies/infisical",
+      "title": "Infisical: companies/infisical",
+      "publisher": "Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles were listed on its jobs board on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,4 +1,8 @@
-import { displayCategory, type CategoryId, type CategoryKey } from "./categories";
+import {
+  displayCategory,
+  type CategoryId,
+  type CategoryKey,
+} from "./categories";
 import type { CountryCode } from "./countries";
 import { projectPoint } from "./geo";
 import type { Business, HiringStatus, Stage, WorkArrangement } from "./schema";
@@ -39,9 +43,12 @@ export type DirectoryEntry = {
   logo: string | null;
 };
 
-export function toEntry(business: Business, logo: string | null = null): DirectoryEntry {
+export function toEntry(
+  business: Business,
+  logo: string | null = null,
+): DirectoryEntry {
   const countries = Array.from(
-    new Set(business.connections.flatMap((connection) => connection.countries))
+    new Set(business.connections.flatMap((connection) => connection.countries)),
   ).sort() as CountryCode[];
 
   const arrangements = new Set<WorkArrangement>(business.workArrangements);
@@ -66,7 +73,7 @@ export function toEntry(business: Business, logo: string | null = null): Directo
         lng: location.lng,
         precision: location.precision,
         x: projected?.[0] ?? null,
-        y: projected?.[1] ?? null
+        y: projected?.[1] ?? null,
       };
     }),
     hiringStatus: business.hiring.status,
@@ -78,7 +85,7 @@ export function toEntry(business: Business, logo: string | null = null): Directo
     programs: business.programs,
     website: business.website ?? null,
     founded: business.founded ?? null,
-    logo
+    logo,
   };
 }
 
@@ -95,8 +102,11 @@ export function toJobViews(businesses: Business[]): JobView[] {
         ...job,
         businessSlug: business.slug,
         businessName: business.name,
-        displayCategory: displayCategory(business.category, business.storefront)
-      }))
+        displayCategory: displayCategory(
+          business.category,
+          business.storefront,
+        ),
+      })),
     )
     .sort((a, b) => b.lastChecked.localeCompare(a.lastChecked));
 }

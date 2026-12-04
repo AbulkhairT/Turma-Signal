@@ -1,0 +1,99 @@
+{
+  "slug": "prox",
+  "name": "Prox",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI product specialists that answer technical support questions about complex physical products.",
+  "description": "Prox builds AI agents that act as product specialists and technical support for companies selling complex physical products. Its team works in person in San Francisco.",
+  "programs": [],
+  "website": "https://www.useprox.com/",
+  "publicContact": {
+    "contactUrl": "https://www.useprox.com/join",
+    "careersUrl": "https://www.useprox.com/join"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dmytro Yanovskyi",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA reports on Prox as a startup from Ukrainian founders Dmytro Yanovskyi and Hryhoriy Makodzeba.",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "person": "Hryhoriy Makodzeba",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA reports on Prox as a startup from Ukrainian founders Dmytro Yanovskyi and Hryhoriy Makodzeba.",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://spilni.com/",
+      "title": "Prox: spilni.com",
+      "publisher": "Spilni",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.useprox.com/join",
+      "title": "Prox: join",
+      "publisher": "useprox.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring",
+        "location",
+        "existence"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://ain.ua/en/2025/11/12/prox-yc-ukrainian-founders/",
+      "title": "Prox: en/2025/11/12/prox-yc-ukrainian-founders",
+      "publisher": "AIN.UA",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles were listed on its jobs board on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

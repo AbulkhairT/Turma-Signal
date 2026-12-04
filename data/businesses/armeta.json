@@ -16,7 +16,8 @@
   ],
   "website": "https://armeta.ai",
   "publicContact": {
-    "careersUrl": "https://armeta.ai/company/careers/"
+    "careersUrl": "https://armeta.ai/company/careers/",
+    "email": "hello@armeta.ai"
   },
   "locations": [
     {

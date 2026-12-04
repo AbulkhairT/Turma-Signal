@@ -11,19 +11,28 @@ export const MAP_WIDTH = 975;
 export const MAP_HEIGHT = 610;
 const projection = geoAlbersUsa().scale(1300).translate([487.5, 305]);
 
-export function projectPoint(lng: number, lat: number): [number, number] | null {
+export function projectPoint(
+  lng: number,
+  lat: number,
+): [number, number] | null {
   const point = projection([lng, lat]);
-  return point ? [Math.round(point[0] * 10) / 10, Math.round(point[1] * 10) / 10] : null;
+  return point
+    ? [Math.round(point[0] * 10) / 10, Math.round(point[1] * 10) / 10]
+    : null;
 }
 
-type StatesTopology = Topology<{ states: GeometryCollection; nation: GeometryCollection }>;
+type StatesTopology = Topology<{
+  states: GeometryCollection;
+  nation: GeometryCollection;
+}>;
 
 /** SVG path data for the base map, computed on the server so the client ships no geometry code. */
 export function getBaseMapPaths() {
   const topology = statesAlbers as unknown as StatesTopology;
   const path = geoPath().digits(1);
   const nation = path(feature(topology, topology.objects.nation)) ?? "";
-  const borders = path(mesh(topology, topology.objects.states, (a, b) => a !== b)) ?? "";
+  const borders =
+    path(mesh(topology, topology.objects.states, (a, b) => a !== b)) ?? "";
   return { nation, borders, width: MAP_WIDTH, height: MAP_HEIGHT };
 }
 

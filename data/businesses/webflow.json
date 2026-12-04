@@ -1,0 +1,98 @@
+{
+  "slug": "webflow",
+  "name": "Webflow",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "software",
+    "design"
+  ],
+  "summary": "Visual website builder and hosting platform.",
+  "description": "Webflow lets designers and teams build, host and manage professional websites visually, without writing code. It is headquartered in San Francisco.",
+  "programs": [],
+  "website": "https://webflow.com/",
+  "publicContact": {
+    "contactUrl": "https://webflow.com/contact",
+    "careersUrl": "https://webflow.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Vlad Magdalin",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists Vlad and Sergie Magdalin among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Sergie Magdalin",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists Vlad and Sergie Magdalin among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://webflow.com/contact",
+      "title": "Webflow: contact",
+      "publisher": "webflow.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://webflow.com/careers",
+      "title": "Webflow: careers",
+      "publisher": "webflow.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "stage": "private"
+}

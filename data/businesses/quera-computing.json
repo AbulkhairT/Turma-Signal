@@ -1,0 +1,86 @@
+{
+  "slug": "quera-computing",
+  "name": "QuEra Computing",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "other",
+    "software"
+  ],
+  "summary": "Builds neutral-atom quantum computers and software.",
+  "description": "QuEra Computing develops quantum computers based on neutral atoms, along with software to program them. It is headquartered in Boston.",
+  "programs": [],
+  "website": "https://www.quera.com/",
+  "publicContact": {
+    "contactUrl": "https://www.quera.com/contact",
+    "careersUrl": "https://www.quera.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3588,
+      "lng": -71.0578,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mikhail Lukin",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Mikhail Lukin among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.quera.com/contact",
+      "title": "QuEra Computing: contact",
+      "publisher": "quera.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.quera.com/careers",
+      "title": "QuEra Computing: careers",
+      "publisher": "quera.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

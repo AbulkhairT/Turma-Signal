@@ -1,6 +1,7 @@
 import type { CategoryFilter } from "./categories";
 import { countryName } from "./countries";
 import { industryLabel } from "./industries";
+import { languageById } from "./languages";
 import { stateName } from "./us-states";
 import type { DirectoryEntry } from "./view";
 
@@ -11,6 +12,8 @@ export type Filters = {
   /** "" | "state:NY" | "city:New York|NY" */
   place: string;
   country: string;
+  /** A language id from languages.ts: founders from countries where it is widely spoken. */
+  lang: string;
   hiring: "" | "hiring" | "unknown" | "not_hiring";
   work: "" | "on_site" | "hybrid" | "remote";
   stage: string;
@@ -25,11 +28,12 @@ export const EMPTY_FILTERS: Filters = {
   industry: "",
   place: "",
   country: "",
+  lang: "",
   hiring: "",
   work: "",
   stage: "",
   program: "",
-  sort: "name"
+  sort: "name",
 };
 
 const KEYS = Object.keys(EMPTY_FILTERS) as (keyof Filters)[];
@@ -39,14 +43,19 @@ export function filtersFromSearch(search: string): Filters {
   const next = { ...EMPTY_FILTERS };
   for (const key of KEYS) {
     const value = params.get(key);
-    if (value !== null) (next as Record<string, string>)[key] = value.slice(0, 120);
+    if (value !== null)
+      (next as Record<string, string>)[key] = value.slice(0, 120);
   }
-  if (!["all", "startup", "smb", "storefront", "large"].includes(next.category)) next.category = "all";
+  if (!["all", "startup", "smb", "storefront", "large"].includes(next.category))
+    next.category = "all";
   if (!["name", "verified", "founded"].includes(next.sort)) next.sort = "name";
   return next;
 }
 
-export function filtersToSearch(filters: Filters, extra: Record<string, string | null> = {}): string {
+export function filtersToSearch(
+  filters: Filters,
+  extra: Record<string, string | null> = {},
+): string {
   const params = new URLSearchParams();
   for (const key of KEYS) {
     const value = filters[key];
@@ -60,47 +69,86 @@ export function filtersToSearch(filters: Filters, extra: Record<string, string |
 }
 
 export function activeFilterCount(filters: Filters): number {
-  return KEYS.filter((key) => key !== "sort" && filters[key] && filters[key] !== EMPTY_FILTERS[key]).length;
+  return KEYS.filter(
+    (key) =>
+      key !== "sort" && filters[key] && filters[key] !== EMPTY_FILTERS[key],
+  ).length;
 }
 
-export function sortEntries(entries: DirectoryEntry[], sort: Filters["sort"]): DirectoryEntry[] {
+export function sortEntries(
+  entries: DirectoryEntry[],
+  sort: Filters["sort"],
+): DirectoryEntry[] {
   const copy = [...entries];
-  if (sort === "verified") return copy.sort((a, b) => b.lastVerified.localeCompare(a.lastVerified) || a.name.localeCompare(b.name));
-  if (sort === "founded") return copy.sort((a, b) => (b.founded ?? 0) - (a.founded ?? 0) || a.name.localeCompare(b.name));
+  if (sort === "verified")
+    return copy.sort(
+      (a, b) =>
+        b.lastVerified.localeCompare(a.lastVerified) ||
+        a.name.localeCompare(b.name),
+    );
+  if (sort === "founded")
+    return copy.sort(
+      (a, b) =>
+        (b.founded ?? 0) - (a.founded ?? 0) || a.name.localeCompare(b.name),
+    );
   return copy.sort((a, b) => a.name.localeCompare(b.name));
 }
 
 function normalize(text: string): string {
-  return text
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "");
+  return text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 }
 
-export function matchesFilters(entry: DirectoryEntry, filters: Filters): boolean {
-  if (filters.category === "startup" && entry.category !== "startup") return false;
+export function matchesFilters(
+  entry: DirectoryEntry,
+  filters: Filters,
+): boolean {
+  if (filters.category === "startup" && entry.category !== "startup")
+    return false;
   if (filters.category === "smb" && entry.category !== "smb") return false;
   if (filters.category === "storefront" && !entry.storefront) return false;
   if (filters.category === "large" && entry.category !== "large") return false;
   if (filters.stage && entry.stage !== filters.stage) return false;
-  if (filters.program && !entry.programs.includes(filters.program)) return false;
+  if (filters.program && !entry.programs.includes(filters.program))
+    return false;
 
-  if (filters.industry && !entry.industries.includes(filters.industry)) return false;
-  if (filters.country && !entry.countries.includes(filters.country as never)) return false;
+  if (filters.industry && !entry.industries.includes(filters.industry))
+    return false;
+  if (filters.country && !entry.countries.includes(filters.country as never))
+    return false;
+  if (filters.lang) {
+    const language = languageById(filters.lang);
+    if (
+      language &&
+      !entry.countries.some((code) => language.countries.includes(code))
+    )
+      return false;
+  }
 
   if (filters.place.startsWith("state:")) {
     const state = filters.place.slice(6);
     if (!entry.points.some((point) => point.state === state)) return false;
   } else if (filters.place.startsWith("city:")) {
     const [city, state] = filters.place.slice(5).split("|");
-    if (!entry.points.some((point) => point.city === city && point.state === state)) return false;
+    if (
+      !entry.points.some(
+        (point) => point.city === city && point.state === state,
+      )
+    )
+      return false;
   }
 
-  if (filters.hiring === "hiring" && !(entry.hiringStatus === "hiring" || entry.jobCount > 0)) return false;
-  if (filters.hiring === "unknown" && entry.hiringStatus !== "unknown") return false;
-  if (filters.hiring === "not_hiring" && entry.hiringStatus !== "not_hiring") return false;
+  if (
+    filters.hiring === "hiring" &&
+    !(entry.hiringStatus === "hiring" || entry.jobCount > 0)
+  )
+    return false;
+  if (filters.hiring === "unknown" && entry.hiringStatus !== "unknown")
+    return false;
+  if (filters.hiring === "not_hiring" && entry.hiringStatus !== "not_hiring")
+    return false;
 
-  if (filters.work && !entry.workArrangements.includes(filters.work)) return false;
+  if (filters.work && !entry.workArrangements.includes(filters.work))
+    return false;
 
   if (filters.q.trim()) {
     const haystack = normalize(
@@ -110,8 +158,12 @@ export function matchesFilters(entry: DirectoryEntry, filters: Filters): boolean
         entry.summary,
         ...entry.industries.map(industryLabel),
         ...entry.countries.map(countryName),
-        ...entry.points.flatMap((point) => [point.city, point.state, stateName(point.state)])
-      ].join(" ")
+        ...entry.points.flatMap((point) => [
+          point.city,
+          point.state,
+          stateName(point.state),
+        ]),
+      ].join(" "),
     );
     const terms = normalize(filters.q).split(/\s+/).filter(Boolean);
     if (!terms.every((term) => haystack.includes(term))) return false;
@@ -137,16 +189,25 @@ export function buildPlaceOptions(entries: DirectoryEntry[]) {
       if (!seenCities.has(key)) {
         seenCities.add(key);
         const current = cities.get(key);
-        cities.set(key, { label: `${point.city}, ${point.state}`, count: (current?.count ?? 0) + 1 });
+        cities.set(key, {
+          label: `${point.city}, ${point.state}`,
+          count: (current?.count ?? 0) + 1,
+        });
       }
     }
   }
   return {
     states: Array.from(states.entries())
-      .map(([code, count]) => ({ value: `state:${code}`, label: `${stateName(code)} (${count})` }))
+      .map(([code, count]) => ({
+        value: `state:${code}`,
+        label: `${stateName(code)} (${count})`,
+      }))
       .sort((a, b) => a.label.localeCompare(b.label)),
     cities: Array.from(cities.entries())
-      .map(([key, { label, count }]) => ({ value: `city:${key}`, label: `${label} (${count})` }))
-      .sort((a, b) => a.label.localeCompare(b.label))
+      .map(([key, { label, count }]) => ({
+        value: `city:${key}`,
+        label: `${label} (${count})`,
+      }))
+      .sort((a, b) => a.label.localeCompare(b.label)),
   };
 }

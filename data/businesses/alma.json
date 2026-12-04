@@ -107,10 +107,21 @@
         "existence"
       ],
       "publisher": "TechCrunch"
+    },
+    {
+      "id": "careers",
+      "url": "https://jobs.ashbyhq.com/tryalma",
+      "title": "Alma careers",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
     }
   ],
   "hiring": {
-    "status": "unknown"
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles were listed on its jobs board on 4 Dec 2026."
   },
   "jobs": [],
   "lastVerified": "2026-12-04",

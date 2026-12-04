@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Explorer } from "@/components/explorer";
 import { CATEGORY_INFO } from "@/lib/directory/categories";
-import { COUNTRIES } from "@/lib/directory/countries";
 import { getPublishedBusinesses, logoFor } from "@/lib/directory/data";
 import { getBaseMapPaths } from "@/lib/directory/geo";
 import { toEntry } from "@/lib/directory/view";
@@ -18,7 +17,7 @@ export default function HomePage() {
   return (
     <>
       <h1 className="sr-only">
-        {site.name}: a map of US startups and businesses founded or owned by people from post-Soviet countries
+        {site.name}: a map of immigrant-founded startups and businesses across the United States
       </h1>
       <Explorer entries={entries} base={base} mapProvider={getMapProvider()} />
 
@@ -27,12 +26,13 @@ export default function HomePage() {
           <div className="space-y-3">
             <p className="eyebrow">About the map</p>
             <h2 className="text-3xl font-bold sm:text-4xl">
-              Businesses built by founders from Almaty to Kyiv, across the United States.
+              Companies built by immigrants, across the United States.
             </h2>
             <p className="max-w-2xl text-ink-soft">
               {site.name} is a growing, hand-reviewed directory of startups, small and medium businesses, local shops and
-              large companies whose founders or owners come from {COUNTRIES.length} former Soviet republics. Every listing
-              cites the public sources for its founder or owner connection.
+              large companies whose founders or owners came to the US from abroad. It started with founders from the
+              former Soviet republics and now welcomes immigrant founders from every country. Every listing cites the
+              public sources for its founder or owner connection.
             </p>
           </div>
           <dl className="grid grid-cols-3 gap-3">

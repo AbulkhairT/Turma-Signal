@@ -1,0 +1,87 @@
+{
+  "slug": "reflection-ai",
+  "name": "Reflection AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai"
+  ],
+  "summary": "AI research company building advanced AI models and products.",
+  "description": "Reflection AI is an AI research and product company developing advanced AI systems. It is headquartered in New York and also hires in San Francisco and London.",
+  "programs": [],
+  "website": "https://reflection.ai/",
+  "publicContact": {
+    "email": "contact@reflection.ai",
+    "contactUrl": "https://reflection.ai/legal/terms-of-service",
+    "careersUrl": "https://reflection.ai/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Misha Laskin",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Misha Laskin among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://reflection.ai/careers",
+      "title": "Reflection AI: careers",
+      "publisher": "reflection.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://reflection.ai/legal/terms-of-service",
+      "title": "Reflection AI: legal/terms-of-service",
+      "publisher": "reflection.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "hiring",
+    "checkedOn": "2026-12-04",
+    "note": "Open roles were listed on its jobs board on 4 Dec 2026."
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

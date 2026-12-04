@@ -17,7 +17,8 @@
   ],
   "website": "https://www.cerebraai.ai",
   "publicContact": {
-    "contactUrl": "https://www.cerebraai.ai/contact.html"
+    "contactUrl": "https://www.cerebraai.ai/contact",
+    "email": "info@cerebraai.ai"
   },
   "locations": [
     {

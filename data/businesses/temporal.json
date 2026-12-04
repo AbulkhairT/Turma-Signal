@@ -1,0 +1,85 @@
+{
+  "slug": "temporal",
+  "name": "Temporal",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Open-source platform for durable, reliable application workflows.",
+  "description": "Temporal makes an open-source durable execution platform that keeps long-running application workflows reliable through failures. It is headquartered in Bellevue, Washington.",
+  "programs": [],
+  "website": "https://temporal.io/",
+  "publicContact": {
+    "contactUrl": "https://temporal.io/pages/contact-us",
+    "careersUrl": "https://temporal.io/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Bellevue",
+      "state": "WA",
+      "lat": 47.6144,
+      "lng": -122.1923,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Maxim Fateev",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Maxim Fateev among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://temporal.io/global-privacy-policy",
+      "title": "Temporal: global-privacy-policy",
+      "publisher": "temporal.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://temporal.io/careers",
+      "title": "Temporal: careers",
+      "publisher": "temporal.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -4,25 +4,81 @@
   "formerNames": [],
   "category": "startup",
   "storefront": false,
-  "industries": ["ai", "design", "media"],
+  "industries": [
+    "ai",
+    "design",
+    "media"
+  ],
   "summary": "AI-powered photo and video editing apps and a creative platform for creators and small businesses.",
   "description": "Picsart makes photo and video editing apps and an AI-powered design platform used by creators and businesses. It was founded in Yerevan, Armenia, in 2011 and later moved its US headquarters from San Francisco to Miami, while keeping a large base in Yerevan.",
   "founded": 2011,
   "website": "https://picsart.com",
-  "publicContact": {},
+  "publicContact": {
+    "careersUrl": "https://picsart.com/careers/"
+  },
   "locations": [
-    { "label": "US headquarters", "city": "Miami", "state": "FL", "lat": 25.7617, "lng": -80.1918, "precision": "city" }
+    {
+      "label": "US headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "precision": "city"
+    }
   ],
   "workArrangements": [],
   "connections": [
-    { "person": "Hovhannes Avoyan", "role": "founder", "countries": ["AM"], "basis": "His Wikipedia biography records his birth in Yerevan, Armenia; Refresh Miami describes Armenia as his native country.", "sourceIds": ["wikipedia-avoyan", "refresh-miami"] }
+    {
+      "person": "Hovhannes Avoyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "His Wikipedia biography records his birth in Yerevan, Armenia; Refresh Miami describes Armenia as his native country.",
+      "sourceIds": [
+        "wikipedia-avoyan",
+        "refresh-miami"
+      ]
+    }
   ],
   "sources": [
-    { "id": "wikipedia", "url": "https://en.wikipedia.org/wiki/Picsart", "title": "Picsart", "publisher": "Wikipedia", "accessed": "2026-12-04", "supports": ["existence", "location", "category"] },
-    { "id": "wikipedia-avoyan", "url": "https://en.wikipedia.org/wiki/Hovhannes_Avoyan", "title": "Hovhannes Avoyan", "publisher": "Wikipedia", "accessed": "2026-12-04", "supports": ["connection"] },
-    { "id": "refresh-miami", "url": "https://refreshmiami.com/news/hovhannes-avoyan-was-doing-ai-before-it-was-cool-and-now-miami-is-home-base-for-his-next-act/", "title": "Hovhannes Avoyan was doing AI before it was cool, and now Miami is home base for his next act", "publisher": "Refresh Miami", "accessed": "2026-12-04", "supports": ["connection", "location"] }
+    {
+      "id": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Picsart",
+      "title": "Picsart",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location",
+        "category"
+      ]
+    },
+    {
+      "id": "wikipedia-avoyan",
+      "url": "https://en.wikipedia.org/wiki/Hovhannes_Avoyan",
+      "title": "Hovhannes Avoyan",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "refresh-miami",
+      "url": "https://refreshmiami.com/news/hovhannes-avoyan-was-doing-ai-before-it-was-cool-and-now-miami-is-home-base-for-his-next-act/",
+      "title": "Hovhannes Avoyan was doing AI before it was cool, and now Miami is home base for his next act",
+      "publisher": "Refresh Miami",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ]
+    }
   ],
-  "hiring": { "status": "unknown" },
+  "hiring": {
+    "status": "unknown"
+  },
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",

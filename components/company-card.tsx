@@ -75,7 +75,7 @@ export function CompanyCard({ entry, selected, onLocate, onHover, layout = "rail
       id={`card-${layout}-${entry.slug}`}
       onMouseEnter={() => onHover(entry.slug)}
       onMouseLeave={() => onHover(null)}
-      className={`flex flex-col rounded-2xl border bg-surface/90 p-4 shadow-card backdrop-blur-xl transition ${
+      className={`flex flex-col rounded-2xl border bg-surface p-4 shadow-card transition ${
         layout === "rail" ? "w-[19rem] shrink-0 snap-start" : "w-full"
       } ${selected ? "border-accent ring-2 ring-accent/30" : "border-line/70 hover:border-line-strong"}`}
     >

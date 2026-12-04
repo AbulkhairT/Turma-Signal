@@ -18,6 +18,7 @@ import { Brand } from "@/components/site-header";
 import { ThemeToggle } from "@/components/theme-toggle";
 import type { CategoryFilter } from "@/lib/directory/categories";
 import { countryFlag, countryName } from "@/lib/directory/countries";
+import { LANGUAGES } from "@/lib/directory/languages";
 import {
   buildPlaceOptions,
   EMPTY_FILTERS,
@@ -190,16 +191,27 @@ export function Explorer({ entries, base, mapProvider }: Props) {
         value: code,
         label: `${countryFlag(code)} ${countryName(code)}`,
       }))
-      .sort((a, b) => a.label.slice(3).localeCompare(b.label.slice(3)));
+      .sort((a, b) =>
+        a.label
+          .slice(a.label.indexOf(" ") + 1)
+          .localeCompare(b.label.slice(b.label.indexOf(" ") + 1)),
+      );
     const usedStages = new Set(
       entries.map((entry) => entry.stage).filter(Boolean),
     );
     const stages = STAGES.filter((stage) => usedStages.has(stage)).map(
       (stage) => ({ value: stage, label: STAGE_LABELS[stage] }),
     );
+    const present = new Set<string>(
+      entries.flatMap((entry) => entry.countries),
+    );
+    const languages = LANGUAGES.filter((language) =>
+      language.countries.some((code) => present.has(code)),
+    ).map((language) => ({ value: language.id, label: language.label }));
     return {
       industries,
       countries,
+      languages,
       stages,
       places: buildPlaceOptions(entries),
     };
@@ -218,13 +230,11 @@ export function Explorer({ entries, base, mapProvider }: Props) {
     setSelection(next);
     if (next?.type === "business") {
       for (const layout of ["rail", "list"]) {
-        document
-          .getElementById(`card-${layout}-${next.slug}`)
-          ?.scrollIntoView({
-            block: "nearest",
-            inline: "center",
-            behavior: "smooth",
-          });
+        document.getElementById(`card-${layout}-${next.slug}`)?.scrollIntoView({
+          block: "nearest",
+          inline: "center",
+          behavior: "smooth",
+        });
       }
     }
   }, []);
@@ -338,6 +348,7 @@ export function Explorer({ entries, base, mapProvider }: Props) {
             onReset={reset}
             industries={options.industries}
             countries={options.countries}
+            languages={options.languages}
             stages={options.stages}
             places={options.places}
             categoryCounts={categoryCounts}

@@ -1,0 +1,86 @@
+{
+  "slug": "forter",
+  "name": "Forter",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ecommerce",
+    "software"
+  ],
+  "summary": "Fraud prevention and identity protection for online retailers.",
+  "description": "Forter helps online retailers approve legitimate customers and block fraud and abuse during checkout. It is headquartered in New York.",
+  "programs": [],
+  "website": "https://www.forter.com/",
+  "publicContact": {
+    "contactUrl": "https://www.forter.com/contact/",
+    "careersUrl": "https://www.forter.com/careers/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Michael Reitblat",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Michael Reitblat among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.forter.com/contact/",
+      "title": "Forter: contact",
+      "publisher": "forter.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.forter.com/careers/",
+      "title": "Forter: careers",
+      "publisher": "forter.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

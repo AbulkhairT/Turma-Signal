@@ -1,0 +1,107 @@
+{
+  "slug": "scylla-ai",
+  "name": "Scylla AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Computer-vision platform that watches security video for threats.",
+  "description": "Scylla AI builds computer-vision software for video security and physical security monitoring. The company was formed in the US with a team in Armenia and lists its business address in Austin, Texas.",
+  "programs": [],
+  "website": "https://www.scylla.ai/",
+  "publicContact": {
+    "contactUrl": "https://www.scylla.ai/",
+    "careersUrl": "https://www.scylla.ai/careers/"
+  },
+  "locations": [
+    {
+      "label": "Office",
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.40426,
+      "lng": -97.72109,
+      "precision": "address",
+      "address": "11801 Domain Blvd, 3rd Floor, Austin, TX 78758"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Albert Stepanyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Arka News and Granatus Ventures describe founder Albert Stepanyan as originally from Armenia, where Scylla keeps a team.",
+      "sourceIds": [
+        "s4",
+        "s5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.scylla.ai/learn/company-profile/",
+      "title": "Scylla AI: learn/company-profile",
+      "publisher": "scylla.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scylla.ai/legal/privacy/",
+      "title": "Scylla AI: legal/privacy",
+      "publisher": "scylla.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.scylla.ai/careers/",
+      "title": "Scylla AI: careers",
+      "publisher": "scylla.ai",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://granatusventures.com/scylla/",
+      "title": "Scylla AI: scylla",
+      "publisher": "Granatus Ventures",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.arka.am/en/news/technology/scylla_ai/",
+      "title": "Scylla AI: en/news/technology/scylla_ai",
+      "publisher": "Arka",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

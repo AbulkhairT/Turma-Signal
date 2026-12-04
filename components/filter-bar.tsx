@@ -1,7 +1,11 @@
 "use client";
 
 import { CATEGORY_INFO, type CategoryFilter } from "@/lib/directory/categories";
-import { activeFilterCount, type Filters, type PlaceOption } from "@/lib/directory/filters";
+import {
+  activeFilterCount,
+  type Filters,
+  type PlaceOption,
+} from "@/lib/directory/filters";
 
 type Option = { value: string; label: string };
 
@@ -11,33 +15,60 @@ type Props = {
   onReset: () => void;
   industries: Option[];
   countries: Option[];
+  languages: Option[];
   stages: Option[];
   places: { states: PlaceOption[]; cities: PlaceOption[] };
   categoryCounts: Record<CategoryFilter, number>;
   ycCount: number;
 };
 
-const CATEGORY_CHIPS: { value: Exclude<CategoryFilter, "all">; label: string }[] = [
+const CATEGORY_CHIPS: {
+  value: Exclude<CategoryFilter, "all">;
+  label: string;
+}[] = [
   { value: "startup", label: "Startups" },
   { value: "smb", label: "Small & medium" },
   { value: "storefront", label: "Stores & local" },
-  { value: "large", label: "Large companies" }
+  { value: "large", label: "Large companies" },
 ];
 
-export function FilterChips({ filters, onChange, onReset, industries, countries, stages, places, categoryCounts, ycCount }: Props) {
-  const set = <K extends keyof Filters>(key: K, value: Filters[K]) => onChange({ ...filters, [key]: value });
+export function FilterChips({
+  filters,
+  onChange,
+  onReset,
+  industries,
+  countries,
+  languages,
+  stages,
+  places,
+  categoryCounts,
+  ycCount,
+}: Props) {
+  const set = <K extends keyof Filters>(key: K, value: Filters[K]) =>
+    onChange({ ...filters, [key]: value });
   const active = activeFilterCount(filters);
   const ycOn = filters.program === "Y Combinator";
 
   return (
-    <div className="no-scrollbar -mx-3 flex items-center gap-2 overflow-x-auto px-3 py-1" role="toolbar" aria-label="Filters">
+    <div
+      className="no-scrollbar -mx-3 flex items-center gap-2 overflow-x-auto px-3 py-1"
+      role="toolbar"
+      aria-label="Filters"
+    >
       <button
         type="button"
         aria-pressed={filters.category === "all"}
         onClick={() => set("category", "all")}
         className={`chip ${filters.category === "all" ? "chip-active" : ""}`}
       >
-        All <span className={filters.category === "all" ? "text-accent-warm" : "text-ink-muted"}>{categoryCounts.all}</span>
+        All{" "}
+        <span
+          className={
+            filters.category === "all" ? "text-accent-warm" : "text-ink-muted"
+          }
+        >
+          {categoryCounts.all}
+        </span>
       </button>
 
       {CATEGORY_CHIPS.map((chip) => {
@@ -51,25 +82,53 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
             onClick={() => set("category", on ? "all" : chip.value)}
             className={`chip ${on ? "chip-active" : ""}`}
           >
-            <span aria-hidden="true" className={`h-2 w-2 rounded-full ${CATEGORY_INFO[chip.value].dotClass}`} />
+            <span
+              aria-hidden="true"
+              className={`h-2 w-2 rounded-full ${CATEGORY_INFO[chip.value].dotClass}`}
+            />
             {chip.label}
-            <span className={`tabular-nums ${on ? "text-on-ink/70" : "text-ink-muted"}`}>{categoryCounts[chip.value]}</span>
+            <span
+              className={`tabular-nums ${on ? "text-on-ink/70" : "text-ink-muted"}`}
+            >
+              {categoryCounts[chip.value]}
+            </span>
           </button>
         );
       })}
 
-      <SelectChip label="Sector" value={filters.industry} onChange={(value) => set("industry", value)} options={industries} />
-      <SelectChip label="Origin" value={filters.country} onChange={(value) => set("country", value)} options={countries} />
+      <SelectChip
+        label="Sector"
+        value={filters.industry}
+        onChange={(value) => set("industry", value)}
+        options={industries}
+      />
+      <SelectChip
+        label="Origin"
+        value={filters.country}
+        onChange={(value) => set("country", value)}
+        options={countries}
+      />
+      <SelectChip
+        label="Language"
+        value={filters.lang}
+        onChange={(value) => set("lang", value)}
+        options={languages}
+      />
       <SelectChip
         label="Location"
         value={filters.place}
         onChange={(value) => set("place", value)}
         groups={[
           { label: "States", options: places.states },
-          { label: "Cities", options: places.cities }
+          { label: "Cities", options: places.cities },
         ]}
       />
-      <SelectChip label="Stage" value={filters.stage} onChange={(value) => set("stage", value)} options={stages} />
+      <SelectChip
+        label="Stage"
+        value={filters.stage}
+        onChange={(value) => set("stage", value)}
+        options={stages}
+      />
       <SelectChip
         label="Hiring"
         value={filters.hiring}
@@ -77,7 +136,7 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
         options={[
           { value: "hiring", label: "Verified openings" },
           { value: "unknown", label: "Status unknown" },
-          { value: "not_hiring", label: "No openings found" }
+          { value: "not_hiring", label: "No openings found" },
         ]}
       />
       <SelectChip
@@ -87,7 +146,7 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
         options={[
           { value: "on_site", label: "On-site" },
           { value: "hybrid", label: "Hybrid" },
-          { value: "remote", label: "Remote" }
+          { value: "remote", label: "Remote" },
         ]}
       />
 
@@ -98,19 +157,30 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
           onClick={() => set("program", ycOn ? "" : "Y Combinator")}
           className={`chip ${ycOn ? "chip-active" : ""}`}
         >
-          YC <span className={ycOn ? "text-on-ink/70" : "text-ink-muted"}>{ycCount}</span>
+          YC{" "}
+          <span className={ycOn ? "text-on-ink/70" : "text-ink-muted"}>
+            {ycCount}
+          </span>
         </button>
       )}
 
       <label className="chip relative cursor-pointer">
         <span className="text-ink-muted">Sort</span>
-        <span>{filters.sort === "verified" ? "Recently verified" : filters.sort === "founded" ? "Newest" : "Name A–Z"}</span>
+        <span>
+          {filters.sort === "verified"
+            ? "Recently verified"
+            : filters.sort === "founded"
+              ? "Newest"
+              : "Name A–Z"}
+        </span>
         <Chevron />
         <select
           aria-label="Sort businesses"
           className="absolute inset-0 cursor-pointer opacity-0"
           value={filters.sort}
-          onChange={(event) => set("sort", event.target.value as Filters["sort"])}
+          onChange={(event) =>
+            set("sort", event.target.value as Filters["sort"])
+          }
         >
           <option value="name">Name A–Z</option>
           <option value="verified">Recently verified</option>
@@ -119,7 +189,11 @@ export function FilterChips({ filters, onChange, onReset, industries, countries,
       </label>
 
       {active > 0 && (
-        <button type="button" onClick={onReset} className="chip border-dashed !shadow-none">
+        <button
+          type="button"
+          onClick={onReset}
+          className="chip border-dashed !shadow-none"
+        >
           Clear {active}
         </button>
       )}
@@ -132,7 +206,7 @@ function SelectChip({
   value,
   onChange,
   options,
-  groups
+  groups,
 }: {
   label: string;
   value: string;
@@ -145,8 +219,12 @@ function SelectChip({
   const on = Boolean(value);
 
   return (
-    <label className={`chip relative cursor-pointer ${on ? "chip-active" : ""}`}>
-      <span className="max-w-[11rem] truncate">{current ? current.label.replace(/ \(\d+\)$/, "") : label}</span>
+    <label
+      className={`chip relative cursor-pointer ${on ? "chip-active" : ""}`}
+    >
+      <span className="max-w-[11rem] truncate">
+        {current ? current.label.replace(/ \(\d+\)$/, "") : label}
+      </span>
       <Chevron />
       <select
         aria-label={label}
@@ -169,7 +247,7 @@ function SelectChip({
                 </option>
               ))}
             </optgroup>
-          ) : null
+          ) : null,
         )}
       </select>
     </label>
@@ -178,8 +256,21 @@ function SelectChip({
 
 function Chevron() {
   return (
-    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className="opacity-70">
-      <path d="M3 4.5L6 7.5L9 4.5" strokeLinecap="round" strokeLinejoin="round" />
+    <svg
+      width="12"
+      height="12"
+      viewBox="0 0 12 12"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      aria-hidden="true"
+      className="opacity-70"
+    >
+      <path
+        d="M3 4.5L6 7.5L9 4.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }

@@ -1,0 +1,117 @@
+{
+  "slug": "restream",
+  "name": "Restream",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "media",
+    "software"
+  ],
+  "summary": "Software for streaming live video to many platforms at once.",
+  "description": "Restream lets creators and businesses stream live video to many platforms at once and manage the chat in one place. It was founded in Ukraine and lists its US headquarters in Austin, Texas.",
+  "programs": [],
+  "website": "https://restream.io/",
+  "publicContact": {
+    "contactUrl": "https://restream.io/contact",
+    "careersUrl": "https://restream.io/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.2649,
+      "lng": -97.7474,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Oleksandr Storozhuk",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "UBACK's directory of Ukrainian-founded companies lists Restream, which was founded in Ukraine; this is a company-origin link.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Andrew Surzhynskyi",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "UBACK's directory of Ukrainian-founded companies lists Restream, which was founded in Ukraine; this is a company-origin link.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Yury Sokolov",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "UBACK's directory of Ukrainian-founded companies lists Restream, which was founded in Ukraine; this is a company-origin link.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://uback.com/countries/ukraine/",
+      "title": "Restream: countries/ukraine",
+      "publisher": "UBACK",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.crunchbase.com/organization/restream",
+      "title": "Restream: organization/restream",
+      "publisher": "Crunchbase",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://restream.io/contact",
+      "title": "Restream: contact",
+      "publisher": "restream.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://restream.io/careers",
+      "title": "Restream: careers",
+      "publisher": "restream.io",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

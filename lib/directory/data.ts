@@ -16,7 +16,10 @@ export function loadAllBusinesses(): Business[] {
   if (cache) return cache;
 
   const files = fs.existsSync(DATA_DIR)
-    ? fs.readdirSync(DATA_DIR).filter((file) => file.endsWith(".json")).sort()
+    ? fs
+        .readdirSync(DATA_DIR)
+        .filter((file) => file.endsWith(".json"))
+        .sort()
     : [];
 
   const problems: string[] = [];
@@ -36,14 +39,18 @@ export function loadAllBusinesses(): Business[] {
     const parsed = businessSchema.safeParse(raw);
     if (!parsed.success) {
       for (const issue of parsed.error.issues) {
-        problems.push(`${file}: ${issue.path.join(".") || "(root)"} - ${issue.message}`);
+        problems.push(
+          `${file}: ${issue.path.join(".") || "(root)"} - ${issue.message}`,
+        );
       }
       continue;
     }
 
     const business = parsed.data;
     if (`${business.slug}.json` !== file) {
-      problems.push(`${file}: slug "${business.slug}" must match the file name`);
+      problems.push(
+        `${file}: slug "${business.slug}" must match the file name`,
+      );
     }
     if (seen.has(business.slug)) {
       problems.push(`${file}: duplicate slug "${business.slug}"`);
@@ -53,7 +60,9 @@ export function loadAllBusinesses(): Business[] {
   }
 
   if (problems.length > 0) {
-    throw new DirectoryDataError(`Directory data failed validation:\n- ${problems.join("\n- ")}`);
+    throw new DirectoryDataError(
+      `Directory data failed validation:\n- ${problems.join("\n- ")}`,
+    );
   }
 
   cache = businesses.sort((a, b) => a.name.localeCompare(b.name));
@@ -61,7 +70,9 @@ export function loadAllBusinesses(): Business[] {
 }
 
 export function getPublishedBusinesses(): Business[] {
-  return loadAllBusinesses().filter((business) => business.status === "published");
+  return loadAllBusinesses().filter(
+    (business) => business.status === "published",
+  );
 }
 
 export function getPublishedBusiness(slug: string): Business | undefined {
@@ -70,5 +81,9 @@ export function getPublishedBusiness(slug: string): Business | undefined {
 
 /** Path of the downloaded logo for a business (see scripts/fetch-logos.mjs), or null. */
 export function logoFor(slug: string): string | null {
-  return fs.existsSync(path.join(process.cwd(), "public", "logos", `${slug}.png`)) ? `/logos/${slug}.png` : null;
+  return fs.existsSync(
+    path.join(process.cwd(), "public", "logos", `${slug}.png`),
+  )
+    ? `/logos/${slug}.png`
+    : null;
 }

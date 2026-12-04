@@ -1,0 +1,86 @@
+{
+  "slug": "a24",
+  "name": "A24",
+  "formerNames": [],
+  "category": "large",
+  "storefront": false,
+  "industries": [
+    "media"
+  ],
+  "summary": "Independent film and television studio and distributor.",
+  "description": "A24 produces and distributes independent films and television series. It is headquartered in New York.",
+  "programs": [],
+  "website": "https://a24films.com/",
+  "publicContact": {
+    "contactUrl": "https://a24films.com/contact",
+    "careersUrl": "https://a24films.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Daniel Katz",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Daniel Katz among immigrant founders of US billion-dollar companies, with Azerbaijan as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://a24films.com/contact",
+      "title": "A24: contact",
+      "publisher": "a24films.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://a24films.com/careers",
+      "title": "A24: careers",
+      "publisher": "a24films.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "stage": "private"
+}

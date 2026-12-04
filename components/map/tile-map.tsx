@@ -19,9 +19,11 @@ import { ZoomControls } from "./zoom-controls";
  */
 
 const SOURCE_ID = "businesses";
-const HOME = { center: [-97, 37.5] as [number, number] };
-const homeZoom = (width: number) =>
-  width < 640 ? 1.9 : width < 1100 ? 2.6 : 3.1;
+/** Home view: the contiguous United States, fitted to the screen. */
+const US_BOUNDS: [[number, number], [number, number]] = [
+  [-124.8, 24.4],
+  [-66.9, 49.4],
+];
 const CLUSTER_MAX_ZOOM = 16;
 const TILE = 40;
 const RATIO = 2;
@@ -236,7 +238,7 @@ function applyBasemapTheme(map: maplibregl.Map, palette: Palette) {
         type: "fill-extrusion",
         source: "openmaptiles",
         "source-layer": "building",
-        minzoom: 14.5,
+        minzoom: 15,
         paint: {
           "fill-extrusion-height": ["coalesce", ["get", "render_height"], 8],
           "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
@@ -524,7 +526,10 @@ export function TileMap({
   const theme = useTheme();
   const themeRef = useRef(theme);
   themeRef.current = theme;
-  const providerKey = provider.kind === "mapbox" ? `mapbox:${provider.token}` : `maplibre:${provider.styleUrl}`;
+  const providerKey =
+    provider.kind === "mapbox"
+      ? `mapbox:${provider.token}`
+      : `maplibre:${provider.styleUrl}`;
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
 
@@ -534,6 +539,21 @@ export function TileMap({
   const dataRef = useRef(data);
   dataRef.current = data;
   const logosRef = useRef(new Map<string, HTMLImageElement>());
+  const previousSelectionRef = useRef(selection);
+  const insetsRef = useRef(insets);
+  insetsRef.current = insets;
+  const homePadding = () => {
+    const { top, bottom } = insetsRef.current;
+    return { top: top + 24, bottom: bottom + 24, left: 32, right: 32 };
+  };
+  // The map's own padding already keeps the floating bars clear, so only a small margin is added here.
+  const goHome = (map: maplibregl.Map) =>
+    map.fitBounds(US_BOUNDS, {
+      padding: { top: 24, bottom: 24, left: 32, right: 32 },
+      pitch: 0,
+      bearing: 0,
+      duration: 1200,
+    } as maplibregl.FitBoundsOptions);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -808,8 +828,8 @@ export function TileMap({
             },
           },
           projection: "globe",
-          center: HOME.center,
-          zoom: homeZoom(container.clientWidth),
+          bounds: US_BOUNDS,
+          fitBoundsOptions: { padding: homePadding() },
           maxZoom: 18,
           minZoom: 1,
           attributionControl: false,
@@ -823,11 +843,13 @@ export function TileMap({
         map = new maplibregl.Map({
           container,
           style: provider.styleUrl,
-          center: HOME.center,
-          zoom: homeZoom(container.clientWidth),
+          bounds: US_BOUNDS,
+          fitBoundsOptions: { padding: homePadding() },
           maxZoom: 18,
           minZoom: 1,
-          maxPitch: 65,
+          maxPitch: 60,
+          pixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+          fadeDuration: 150,
           attributionControl: false,
         });
         map.addControl(
@@ -902,6 +924,13 @@ export function TileMap({
       ["in", `|${slug}|`, ["get", "slugs"]],
     ]);
 
+    const previous = previousSelectionRef.current;
+    previousSelectionRef.current = selection;
+    if (!selection && previous && map.getZoom() > 6) {
+      goHome(map);
+      return;
+    }
+
     if (selection?.type === "business" && selection.focus) {
       const point = entries.find((item) => item.slug === selection.slug)
         ?.points[0];
@@ -914,6 +943,8 @@ export function TileMap({
         });
       }
     }
+    // goHome only reads refs.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selection, highlightedSlug, entries]);
 
   return (
@@ -931,16 +962,7 @@ export function TileMap({
         top={insets.top + 8}
         onZoomIn={() => mapRef.current?.zoomIn()}
         onZoomOut={() => mapRef.current?.zoomOut()}
-        onReset={() => {
-          const map = mapRef.current;
-          if (!map) return;
-          map.flyTo({
-            center: HOME.center,
-            zoom: homeZoom(map.getContainer().clientWidth),
-            pitch: 0,
-            bearing: 0,
-          });
-        }}
+        onReset={() => mapRef.current && goHome(mapRef.current)}
       />
     </div>
   );

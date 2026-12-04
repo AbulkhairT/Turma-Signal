@@ -10,8 +10,8 @@ Include a business only when **all** of these are true:
 
 1. **It exists and operates in the US.** A source shows the business and a US location (HQ, office or premises).
 2. **The connection is stated publicly.** At least one founder or owner is described by a public source as being from,
-   or born in, one of the 15 former Soviet republics: Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakhstan,
-   Kyrgyzstan, Latvia, Lithuania, Moldova, Russia, Tajikistan, Turkmenistan, Ukraine, Uzbekistan.
+   or born in, a country other than the United States (any ISO country code in `lib/directory/countries.ts`).
+   Never record visa types (E-2, L-1, O-1 and so on) or anyone's immigration status.
 3. **Nothing is inferred.** Never use a surname, photo, language, cuisine or community involvement as evidence of
    anyone's origin. Surnames can be a search starting point, but only a source's explicit statement counts. If the source doesn't say it, it doesn't go in.
 4. **People are named only as the source names them,** and only in their role as founder or owner. Never add personal

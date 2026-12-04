@@ -1,0 +1,141 @@
+import type { CountryCode } from "./countries";
+
+/**
+ * Language filter: shows companies whose founders or owners come from countries where a language is widely spoken.
+ * It groups countries only. It says nothing about which languages any founder actually speaks.
+ */
+export const LANGUAGES: {
+  id: string;
+  label: string;
+  countries: CountryCode[];
+}[] = [
+  {
+    id: "russian",
+    label: "Russian",
+    countries: [
+      "RU",
+      "BY",
+      "UA",
+      "KZ",
+      "KG",
+      "UZ",
+      "TJ",
+      "TM",
+      "AZ",
+      "AM",
+      "GE",
+      "MD",
+      "LV",
+      "EE",
+      "LT",
+    ],
+  },
+  { id: "ukrainian", label: "Ukrainian", countries: ["UA"] },
+  { id: "kazakh", label: "Kazakh", countries: ["KZ"] },
+  { id: "uzbek", label: "Uzbek", countries: ["UZ"] },
+  { id: "armenian", label: "Armenian", countries: ["AM"] },
+  { id: "georgian", label: "Georgian", countries: ["GE"] },
+  { id: "azerbaijani", label: "Azerbaijani", countries: ["AZ"] },
+  { id: "kyrgyz", label: "Kyrgyz", countries: ["KG"] },
+  {
+    id: "spanish",
+    label: "Spanish",
+    countries: [
+      "ES",
+      "MX",
+      "AR",
+      "CO",
+      "CL",
+      "PE",
+      "VE",
+      "EC",
+      "GT",
+      "CU",
+      "BO",
+      "DO",
+      "HN",
+      "PY",
+      "SV",
+      "NI",
+      "CR",
+      "PA",
+      "UY",
+    ],
+  },
+  {
+    id: "portuguese",
+    label: "Portuguese",
+    countries: ["BR", "PT", "AO", "MZ", "CV"],
+  },
+  {
+    id: "french",
+    label: "French",
+    countries: [
+      "FR",
+      "BE",
+      "CH",
+      "LU",
+      "MC",
+      "SN",
+      "CI",
+      "CM",
+      "HT",
+      "MA",
+      "TN",
+      "DZ",
+    ],
+  },
+  { id: "german", label: "German", countries: ["DE", "AT", "CH", "LI"] },
+  { id: "italian", label: "Italian", countries: ["IT", "SM"] },
+  { id: "polish", label: "Polish", countries: ["PL"] },
+  { id: "romanian", label: "Romanian", countries: ["RO", "MD"] },
+  { id: "turkish", label: "Turkish", countries: ["TR", "CY"] },
+  {
+    id: "arabic",
+    label: "Arabic",
+    countries: [
+      "EG",
+      "SA",
+      "AE",
+      "JO",
+      "LB",
+      "SY",
+      "IQ",
+      "KW",
+      "QA",
+      "BH",
+      "OM",
+      "YE",
+      "PS",
+      "LY",
+      "SD",
+      "MA",
+      "DZ",
+      "TN",
+    ],
+  },
+  { id: "hebrew", label: "Hebrew", countries: ["IL"] },
+  { id: "persian", label: "Persian", countries: ["IR", "AF", "TJ"] },
+  { id: "hindi", label: "Hindi and other Indian languages", countries: ["IN"] },
+  {
+    id: "chinese",
+    label: "Chinese",
+    countries: ["CN", "TW", "HK", "MO", "SG"],
+  },
+  { id: "korean", label: "Korean", countries: ["KR"] },
+  { id: "japanese", label: "Japanese", countries: ["JP"] },
+  { id: "vietnamese", label: "Vietnamese", countries: ["VN"] },
+  { id: "filipino", label: "Filipino", countries: ["PH"] },
+  { id: "dutch", label: "Dutch", countries: ["NL", "BE", "SR"] },
+  { id: "greek", label: "Greek", countries: ["GR", "CY"] },
+  { id: "swedish", label: "Swedish", countries: ["SE", "FI"] },
+  {
+    id: "english",
+    label: "English (outside the US)",
+    countries: ["GB", "IE", "CA", "AU", "NZ", "NG", "ZA", "KE", "GH", "JM"],
+  },
+];
+
+export function languageById(id: string) {
+  return LANGUAGES.find((language) => language.id === id);
+}

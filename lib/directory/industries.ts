@@ -20,14 +20,19 @@ export const INDUSTRIES = [
   { id: "retail", label: "Retail" },
   { id: "beauty", label: "Beauty & personal care" },
   { id: "hospitality", label: "Hospitality & travel" },
-  { id: "other", label: "Other" }
+  { id: "other", label: "Other" },
 ] as const;
 
 export type IndustryId = (typeof INDUSTRIES)[number]["id"];
 
-export const INDUSTRY_IDS = INDUSTRIES.map((industry) => industry.id) as [IndustryId, ...IndustryId[]];
+export const INDUSTRY_IDS = INDUSTRIES.map((industry) => industry.id) as [
+  IndustryId,
+  ...IndustryId[],
+];
 
-const byId = new Map<string, string>(INDUSTRIES.map((industry) => [industry.id, industry.label]));
+const byId = new Map<string, string>(
+  INDUSTRIES.map((industry) => [industry.id, industry.label]),
+);
 
 export function industryLabel(id: string): string {
   return byId.get(id) ?? id;

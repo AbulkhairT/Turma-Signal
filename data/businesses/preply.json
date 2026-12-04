@@ -14,7 +14,9 @@
   "stage": "series-c-plus",
   "programs": [],
   "website": "https://preply.com",
-  "publicContact": {},
+  "publicContact": {
+    "careersUrl": "https://preply.com/en/careers"
+  },
   "locations": [
     {
       "city": "Brookline",

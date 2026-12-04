@@ -1,0 +1,87 @@
+{
+  "slug": "outschool",
+  "name": "Outschool",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education"
+  ],
+  "summary": "Online marketplace for live small-group classes for kids and teens.",
+  "description": "Outschool runs an online marketplace of live, small-group classes taught by independent teachers for children and teens. It is headquartered in San Francisco.",
+  "programs": [],
+  "website": "https://outschool.com/",
+  "publicContact": {
+    "contactUrl": "https://outschool.com/about",
+    "careersUrl": "https://outschool.com/about/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7879,
+      "lng": -122.4075,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mikhail Seregine",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "The National Foundation for American Policy lists co-founder Mikhail Seregine among immigrant founders of US billion-dollar companies, with Russia as country of origin.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nfap.com/wp-content/uploads/2026/06/IMMIGRANTS-AND-US-BILLION-DOLLAR-COMPANIES.NFAP-Policy-Brief.2026-3.pdf",
+      "title": "Immigrants and US billion-dollar companies (policy brief, 2026)",
+      "publisher": "National Foundation for American Policy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://outschool.com/about",
+      "title": "Outschool: about",
+      "publisher": "outschool.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://outschool.com/about/careers",
+      "title": "Outschool: about/careers",
+      "publisher": "outschool.com",
+      "accessed": "2026-12-04",
+      "supports": [
+        "hiring",
+        "existence",
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

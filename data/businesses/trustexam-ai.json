@@ -77,7 +77,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "The Astana Times"
     },
@@ -98,5 +99,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Launched in Kazakhstan around 2020 and later expanded to Silicon Valley through Stanford's StartX.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
 }

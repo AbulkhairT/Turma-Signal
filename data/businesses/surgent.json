@@ -62,6 +62,16 @@
       "supports": [
         "existence"
       ]
+    },
+    {
+      "id": "tie-3",
+      "url": "https://www.uzdaily.uz/en/20-year-old-uzbek-entrepreneur-raises-500000-for-surgent-startup/",
+      "title": "20-Year-Old Uzbek Entrepreneur Raises $500,000 for Surgent Startup",
+      "publisher": "UzDaily",
+      "accessed": "2026-12-04",
+      "supports": [
+        "ties"
+      ]
     }
   ],
   "hiring": {
@@ -71,5 +81,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder left a corporate job and moved to San Francisco to focus on his startup, which launched there.",
+      "sourceIds": [
+        "tie-3"
+      ]
+    }
+  ]
 }

@@ -48,7 +48,8 @@
       "publisher": "Mt. Lebanon Magazine",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     },
     {
@@ -79,5 +80,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The owner came to Pittsburgh from Tashkent in 2013 and bought the shop in 2017 that he turned into Chaykhana in 2023.",
+      "sourceIds": [
+        "lebomag"
+      ]
+    }
+  ],
+  "usSince": 2013
 }

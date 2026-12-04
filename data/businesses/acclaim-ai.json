@@ -72,7 +72,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
-        "location"
+        "location",
+        "ties"
       ]
     },
     {
@@ -93,5 +94,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Started by a Cyprus-based engineering team, the company announced its formal US market entry with a Miami global HQ in March 2026.",
+      "sourceIds": [
+        "rm"
+      ]
+    }
+  ],
+  "usSince": 2026
 }

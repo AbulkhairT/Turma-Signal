@@ -80,6 +80,16 @@
       "supports": [
         "location"
       ]
+    },
+    {
+      "id": "tie-5",
+      "url": "https://www.forbes.com/sites/dariashunina/2025/08/18/immigrant-female-founders-difference-is-your-superpower/",
+      "title": "Immigrant Female Founders: Difference Is Your Superpower",
+      "publisher": "Forbes",
+      "accessed": "2026-12-04",
+      "supports": [
+        "ties"
+      ]
     }
   ],
   "hiring": {
@@ -89,5 +99,21 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "The earliest version of Lawformer was built in Georgia before the team relocated to the US.",
+      "sourceIds": [
+        "tie-5"
+      ]
+    },
+    {
+      "type": "founder-relocated",
+      "note": "The co-founders relocated to the US to be closer to customers and the startup ecosystem.",
+      "sourceIds": [
+        "tie-5"
+      ]
+    }
+  ]
 }

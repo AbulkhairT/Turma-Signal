@@ -60,7 +60,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "location"
+        "location",
+        "ties"
       ],
       "publisher": "Colombia One"
     }
@@ -71,5 +72,22 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Says Ontop was started in the founder's Bogota apartment in 2020 and is now run from Miami.",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "type": "founder-relocated",
+      "note": "Says the founder moved to Miami in January 2022 and manages the company from there.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "usSince": 2022
 }

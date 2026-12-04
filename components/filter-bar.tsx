@@ -1,6 +1,7 @@
 "use client";
 
 import { CATEGORY_INFO, type CategoryFilter } from "@/lib/directory/categories";
+import { FOREIGN_TIE_LABELS, FOREIGN_TIE_TYPES } from "@/lib/directory/schema";
 import {
   activeFilterCount,
   type Filters,
@@ -29,7 +30,6 @@ const CATEGORY_CHIPS: {
   { value: "startup", label: "Startups" },
   { value: "smb", label: "Small & medium" },
   { value: "storefront", label: "Stores & local" },
-  { value: "large", label: "Large companies" },
 ];
 
 export function FilterChips({
@@ -121,6 +121,15 @@ export function FilterChips({
         groups={[
           { label: "States", options: places.states },
           { label: "Cities", options: places.cities },
+        ]}
+      />
+      <SelectChip
+        label="Ties abroad"
+        value={filters.ties}
+        onChange={(value) => set("ties", value)}
+        options={[
+          { value: "any", label: "Any tie abroad" },
+          ...FOREIGN_TIE_TYPES.map((type) => ({ value: type, label: FOREIGN_TIE_LABELS[type] })),
         ]}
       />
       <SelectChip

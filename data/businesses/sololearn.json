@@ -69,7 +69,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "TechCrunch"
     }
@@ -80,5 +81,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Describes Sololearn as coming from Yerevan, Armenia; it now lists a San Francisco headquarters.",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ]
 }

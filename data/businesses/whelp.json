@@ -71,7 +71,8 @@
       "publisher": "Enterprise Azerbaijan",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     },
     {
@@ -92,5 +93,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Government startup listing from 2019 places Whelp in Baku; its own site now lists a New York office.",
+      "sourceIds": [
+        "gov"
+      ]
+    }
+  ]
 }

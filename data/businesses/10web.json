@@ -1,0 +1,86 @@
+{
+  "slug": "10web",
+  "name": "10Web",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI website builder and managed WordPress hosting.",
+  "description": "10Web offers an AI-assisted website builder and managed WordPress hosting. Its co-founder and CEO lives in Armenia, where much of the team works; the company lists its US headquarters in Newark, Delaware.",
+  "programs": [],
+  "website": "https://10web.io/",
+  "publicContact": {
+    "email": "support@10web.io",
+    "contactUrl": "https://10web.io/contact-us/",
+    "careersUrl": "https://10web.io/careers/"
+  },
+  "locations": [
+    {
+      "label": "US headquarters (company-listed city)",
+      "city": "Newark",
+      "state": "DE",
+      "lat": 39.6837,
+      "lng": -75.7497,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Tigran Nazaryan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Co-founder and CEO Tigran Nazaryan says in an interview that he was born and lives in Armenia.",
+      "sourceIds": [
+        "wpf"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://10web.io/about-us/",
+      "title": "About 10Web",
+      "publisher": "10Web",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "location"
+      ]
+    },
+    {
+      "id": "wpf",
+      "url": "https://wpfounders.com/wordpress-hosting/tigran-nazaryan-10web-hosting/",
+      "title": "Tigran Nazaryan interview",
+      "publisher": "WP Founders",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "ties"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "The CEO lives and works in Armenia, where much of the team is based, while the company lists a Delaware headquarters.",
+      "sourceIds": [
+        "wpf",
+        "about"
+      ]
+    }
+  ],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

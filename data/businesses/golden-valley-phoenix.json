@@ -48,7 +48,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ]
     }
   ],
@@ -58,5 +59,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The three owners settled in Phoenix from Uzbekistan in the mid-2000s and opened the restaurant in 2011.",
+      "sourceIds": [
+        "phoenixnewtimes"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,107 @@
+{
+  "slug": "docus",
+  "name": "Docus",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "health"
+  ],
+  "summary": "AI health platform that explains lab results and supports clinicians and labs.",
+  "description": "Docus builds an AI health platform that interprets diagnostic lab results and offers decision support to patients, clinicians and laboratories. Armenian media describe it as a US company created by Armenian specialists; it lists a Wilmington, Delaware contact address.",
+  "programs": [],
+  "website": "https://docus.ai/",
+  "publicContact": {
+    "email": "info@docus.ai",
+    "contactUrl": "https://docus.ai/contact"
+  },
+  "locations": [
+    {
+      "label": "US contact city (exhibitor listing)",
+      "city": "Wilmington",
+      "state": "DE",
+      "lat": 39.7459,
+      "lng": -75.5466,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Robert Sargsyan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Armenpress describes Docus as a US-based startup created by Armenian experts, and the company's About page names its founding team.",
+      "sourceIds": [
+        "armenpress",
+        "about"
+      ]
+    },
+    {
+      "person": "Gevorg Nazaryan",
+      "role": "co-founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Armenpress describes Docus as a US-based startup created by Armenian experts, and the company's About page names its founding team.",
+      "sourceIds": [
+        "armenpress",
+        "about"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "about",
+      "url": "https://docus.ai/about-us",
+      "title": "About Docus",
+      "publisher": "Docus",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "connection"
+      ]
+    },
+    {
+      "id": "armenpress",
+      "url": "https://armenpress.am/en/article/1103532",
+      "title": "Armenian experts' US startup Docus",
+      "publisher": "Armenpress",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "ties"
+      ]
+    },
+    {
+      "id": "adlm",
+      "url": "https://adlm26.myexpoonline.com/co/docus-ai",
+      "title": "Docus exhibitor listing",
+      "publisher": "ADLM 2026",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "Armenian news describes a US startup built by a team of Armenian specialists, with only a contact address in the US.",
+      "sourceIds": [
+        "armenpress"
+      ]
+    }
+  ],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -53,7 +53,8 @@
       "accessed": "2026-12-04",
       "supports": [
         "connection",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "Forbes Kazakhstan"
     },
@@ -65,7 +66,8 @@
       "supports": [
         "location",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "Business Wire"
     },
@@ -97,5 +99,22 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "The 2024 release says the startup moved its headquarters from Kazakhstan to Palo Alto.",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "type": "founder-relocated",
+      "note": "Reports the founder moved to the US in 2024 to develop the company there.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "usSince": 2024
 }

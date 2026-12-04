@@ -62,7 +62,8 @@
         "connection",
         "location",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "TechCrunch"
     },
@@ -83,5 +84,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founders left Spain for graduate study at Cornell and dropped out almost immediately to start Krea.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

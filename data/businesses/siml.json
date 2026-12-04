@@ -59,7 +59,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "The Tech"
     },
@@ -92,5 +93,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "Both 21-year-old founders came to the US as students and are now building the company from San Francisco.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

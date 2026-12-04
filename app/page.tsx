@@ -1,3 +1,4 @@
+import { HelpCard } from "@/components/help-card";
 import Link from "next/link";
 import { Explorer } from "@/components/explorer";
 import { CATEGORY_INFO } from "@/lib/directory/categories";
@@ -26,13 +27,13 @@ export default function HomePage() {
           <div className="space-y-3">
             <p className="eyebrow">About the map</p>
             <h2 className="text-3xl font-bold sm:text-4xl">
-              Companies built by immigrants, across the United States.
+              Businesses newcomers opened in the US, and companies from abroad that expanded here.
             </h2>
             <p className="max-w-2xl text-ink-soft">
-              {site.name} is a growing, hand-reviewed directory of startups, small and medium businesses, local shops and
-              large companies whose founders or owners came to the US from abroad. It started with founders from the
-              former Soviet republics and now welcomes immigrant founders from every country. Every listing cites the
-              public sources for its founder or owner connection.
+              {site.name} is a growing, hand-reviewed directory of startups, small and medium businesses and local shops
+              whose founders or owners came to the US from abroad, plus foreign companies that opened a US arm. It started
+              with founders from the former Soviet republics and now covers every country. Every listing cites the public
+              sources for its founder or owner connection.
             </p>
           </div>
           <dl className="grid grid-cols-3 gap-3">
@@ -52,6 +53,10 @@ export default function HomePage() {
               <p className="mt-2 text-sm text-ink-soft">{CATEGORY_INFO[key].definition}</p>
             </div>
           ))}
+        </section>
+
+        <section className="mt-6">
+          <HelpCard />
         </section>
 
         <section className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl bg-aurora p-6 text-white shadow-glow sm:flex-row sm:items-center">

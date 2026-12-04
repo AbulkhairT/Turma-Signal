@@ -47,7 +47,8 @@
       "publisher": "The Times of Central Asia",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     },
     {
@@ -70,5 +71,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "The founder began the project while in school and later moved its development to the US.",
+      "sourceIds": [
+        "timesca"
+      ]
+    }
+  ]
 }

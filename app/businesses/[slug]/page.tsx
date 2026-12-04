@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CategoryBadge, Tag } from "@/components/badges";
+import { HelpCard } from "@/components/help-card";
 import { InterestForm } from "@/components/forms/interest-form";
 import { CheckedOn } from "@/components/freshness";
 import { CATEGORY_INFO, displayCategory } from "@/lib/directory/categories";
@@ -10,7 +11,7 @@ import { Monogram } from "@/components/company-card";
 import { getPublishedBusiness, getPublishedBusinesses, logoFor } from "@/lib/directory/data";
 import { formatDate, hostname } from "@/lib/directory/format";
 import { industryLabel } from "@/lib/directory/industries";
-import { STAGE_LABELS, WORK_ARRANGEMENT_LABELS } from "@/lib/directory/schema";
+import { STAGE_LABELS, WORK_ARRANGEMENT_LABELS, FOREIGN_TIE_LABELS } from "@/lib/directory/schema";
 import { stateName } from "@/lib/directory/us-states";
 import { getTurnstileSiteKey, isSubmissionStorageConfigured } from "@/lib/submissions/config";
 
@@ -35,7 +36,8 @@ const SUPPORT_LABELS = {
   connection: "Founder/owner connection",
   location: "Location",
   category: "Category",
-  hiring: "Hiring"
+  hiring: "Hiring",
+  ties: "Ties abroad"
 } as const;
 
 export default async function BusinessPage({ params }: PageProps) {
@@ -90,6 +92,39 @@ export default async function BusinessPage({ params }: PageProps) {
               <strong className="font-medium text-ink">{CATEGORY_INFO[category].label}:</strong> {CATEGORY_INFO[category].definition}
             </p>
           </section>
+
+          {business.foreignTies.length > 0 && (
+            <section aria-labelledby="ties-heading" className="space-y-4">
+              <div>
+                <h2 id="ties-heading" className="text-2xl font-bold">Ties abroad</h2>
+                <p className="mt-1 text-sm text-ink-muted">
+                  Company-level facts from the cited sources. We never record anyone&apos;s visa or citizenship.
+                </p>
+              </div>
+              <ul className="space-y-3">
+                {business.foreignTies.map((tie) => (
+                  <li key={tie.type} className="card p-4">
+                    <p className="font-medium">{FOREIGN_TIE_LABELS[tie.type]}</p>
+                    <p className="mt-1 text-sm text-ink-soft">{tie.note}</p>
+                    <p className="mt-2 text-xs text-ink-muted">
+                      Source:{" "}
+                      {tie.sourceIds.map((id, index) => {
+                        const source = sourcesById.get(id);
+                        return source ? (
+                          <span key={id}>
+                            {index > 0 && ", "}
+                            <a href={source.url} target="_blank" rel="noopener noreferrer">
+                              {source.publisher ?? hostname(source.url)}
+                            </a>
+                          </span>
+                        ) : null;
+                      })}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <section aria-labelledby="connection-heading" className="space-y-4">
             <div>
@@ -242,6 +277,8 @@ export default async function BusinessPage({ params }: PageProps) {
               </div>
             )}
           </div>
+
+          <HelpCard compact />
 
           <div className="card space-y-3 p-5 text-sm">
             <p className="eyebrow">Contact the company</p>

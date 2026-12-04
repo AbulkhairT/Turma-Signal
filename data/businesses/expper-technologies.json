@@ -99,6 +99,16 @@
       "supports": [
         "location"
       ]
+    },
+    {
+      "id": "tie-6",
+      "url": "https://evnreport.com/?p=34378",
+      "title": "The Making of Robin: A Robotic Friend for Pediatric Patients",
+      "publisher": "EVN Report",
+      "accessed": "2026-12-04",
+      "supports": [
+        "ties"
+      ]
     }
   ],
   "hiring": {
@@ -107,5 +117,21 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Founded in Armenia in 2019, then set up a US base in Glendale when entering the US market.",
+      "sourceIds": [
+        "tie-6"
+      ]
+    },
+    {
+      "type": "run-from-abroad",
+      "note": "US staff work from Glendale while research and development is done by staff in Armenia.",
+      "sourceIds": [
+        "tie-6"
+      ]
+    }
+  ]
 }

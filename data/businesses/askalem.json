@@ -50,7 +50,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "Digital Business"
     },
@@ -72,5 +73,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder left her job and arrived in San Francisco in March 2024 to build a startup in Silicon Valley, which became Alem.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "usSince": 2024
 }

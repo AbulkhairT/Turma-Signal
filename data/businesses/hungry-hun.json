@@ -60,7 +60,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ]
     },
     {
@@ -80,5 +81,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The head chef arrived in the US from Kazakhstan in 2019 and opened the restaurant in 2023.",
+      "sourceIds": [
+        "flatheadbeacon"
+      ]
+    }
+  ],
+  "usSince": 2019
 }

@@ -70,7 +70,8 @@
       "publisher": "UBACK",
       "accessed": "2026-12-04",
       "supports": [
-        "connection"
+        "connection",
+        "ties"
       ]
     },
     {
@@ -113,5 +114,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Listed as founded in Vinnytsia, Ukraine, in 2015 and now incorporated and headquartered in Austin, Texas.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

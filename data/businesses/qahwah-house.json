@@ -47,7 +47,8 @@
       "supports": [
         "connection",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "WXYZ Detroit"
     },
@@ -69,5 +70,15 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder came to the US in 2011, first tried the concept in New York, and opened in Dearborn in 2017.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "usSince": 2011
 }

@@ -8,8 +8,9 @@ export function SiteFooter() {
         <div className="max-w-md space-y-2 text-ink-soft">
           <p className="text-base font-bold text-ink">{site.name}</p>
           <p>
-            An independent, growing directory. Every listing cites public sources for its founder or owner connection,
-            and inclusion does not imply endorsement by or affiliation with any listed company.
+            A growing directory run by the team behind {site.partner.name}. Every listing cites public sources for its
+            founder or owner connection; listing is free and does not imply endorsement by or affiliation with any
+            listed company.
           </p>
         </div>
         <div className="space-y-2">

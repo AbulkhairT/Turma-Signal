@@ -58,7 +58,8 @@
         "connection",
         "location",
         "existence",
-        "category"
+        "category",
+        "ties"
       ],
       "publisher": "Brooklyn Paper"
     }
@@ -69,5 +70,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "Says the owners left Kyiv after 2022 and opened the shop in Brooklyn in 2025.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

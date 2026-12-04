@@ -49,7 +49,8 @@
       "supports": [
         "connection",
         "location",
-        "existence"
+        "existence",
+        "ties"
       ],
       "publisher": "Refresh Miami"
     },
@@ -71,5 +72,14 @@
   "jobs": [],
   "lastVerified": "2026-12-04",
   "reviewedBy": "AI-assisted research - pending maintainer confirmation",
-  "status": "published"
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Describes Kiwibot as a Colombian startup that began setting up a new Miami headquarters in 2021.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
 }

@@ -5,14 +5,14 @@ import {
 } from "./categories";
 import type { CountryCode } from "./countries";
 import { projectPoint } from "./geo";
-import type { Business, HiringStatus, Stage, WorkArrangement } from "./schema";
+import type { Business, ForeignTieType, HiringStatus, Stage, WorkArrangement } from "./schema";
 
 export type EntryPoint = {
   city: string;
   state: string;
   lat: number;
   lng: number;
-  precision: "address" | "neighborhood" | "city";
+  precision: "address" | "neighborhood" | "city" | "state";
   /** Position on the 975 x 610 fallback map, or null when outside the projection. */
   x: number | null;
   y: number | null;
@@ -41,6 +41,8 @@ export type DirectoryEntry = {
   founded: number | null;
   /** Same-origin path to the company's site icon (public/logos), or null to show a monogram. */
   logo: string | null;
+  ties: ForeignTieType[];
+  usSince: number | null;
 };
 
 export function toEntry(
@@ -86,6 +88,8 @@ export function toEntry(
     website: business.website ?? null,
     founded: business.founded ?? null,
     logo,
+    ties: Array.from(new Set(business.foreignTies.map((tie) => tie.type))),
+    usSince: business.usSince ?? null,
   };
 }
 

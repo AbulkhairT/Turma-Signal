@@ -1,0 +1,96 @@
+{
+  "slug": "async-podcastle",
+  "name": "Async",
+  "formerNames": [
+    "Podcastle"
+  ],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "media",
+    "software"
+  ],
+  "summary": "AI tools for creating audio and video, plus voice APIs for developers; formerly Podcastle.",
+  "description": "Async, called Podcastle until 2026, makes AI tools for recording and editing audio and video and offers voice APIs to developers. It was created in Armenia and lists its US headquarters in Middletown, Delaware.",
+  "programs": [],
+  "website": "https://async.com/",
+  "publicContact": {
+    "email": "support@async.com",
+    "contactUrl": "https://async.com/privacy"
+  },
+  "locations": [
+    {
+      "label": "US headquarters (company-listed city)",
+      "city": "Middletown",
+      "state": "DE",
+      "lat": 39.4496,
+      "lng": -75.7163,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Artavazd Yeritsyan",
+      "role": "founder",
+      "countries": [
+        "AM"
+      ],
+      "basis": "Hetq profiles founder Artavazd Yeritsyan as an Armenian engineer who created Podcastle in Armenia.",
+      "sourceIds": [
+        "hetq"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rebrand",
+      "url": "https://async.com/blog/podcastle-is-now-async/",
+      "title": "Podcastle is now Async",
+      "publisher": "Async",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ]
+    },
+    {
+      "id": "hetq",
+      "url": "https://hetq.am/en/article/120651",
+      "title": "Profile of Podcastle and its founder",
+      "publisher": "Hetq",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "ties"
+      ]
+    },
+    {
+      "id": "privacy",
+      "url": "https://async.com/privacy",
+      "title": "Async privacy notice",
+      "publisher": "Async",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location"
+      ]
+    }
+  ],
+  "hiring": {
+    "status": "unknown",
+    "checkedOn": "2026-12-04"
+  },
+  "jobs": [],
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Podcastle was created in Armenia before setting up its US company.",
+      "sourceIds": [
+        "hetq"
+      ]
+    }
+  ],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

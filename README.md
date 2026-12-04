@@ -52,6 +52,7 @@ nothing.
 | Variable | Needed for | Notes |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Metadata | Your production URL. |
+| `NEXT_PUBLIC_MAPBOX_TOKEN` | Mapbox 3D basemap (optional) | A public `pk.` token switches the map to Mapbox GL with the "Standard" style: textured 3D buildings, landmarks and day/night lighting that follows the site theme. Free up to Mapbox's monthly limit, then paid. Restrict the token to your domain. |
 | `NEXT_PUBLIC_MAP_STYLE_URL` | Map tiles (optional) | Empty = OpenFreeMap (free, no key). Any MapLibre style URL switches provider; `none` = built-in SVG map only. |
 | `SUPABASE_URL` (or `NEXT_PUBLIC_SUPABASE_URL`) | Forms | Supabase project URL. |
 | `SUPABASE_SERVICE_ROLE_KEY` | Forms | Server-only. Never expose with a `NEXT_PUBLIC_` prefix. |

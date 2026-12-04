@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { site } from "@/lib/site";
 
 const NAV = [
@@ -26,7 +27,8 @@ export function SiteHeader() {
           <Link href="/jobs" className="rounded-full px-3 py-1.5 font-medium text-ink-soft no-underline hover:bg-paper sm:hidden">
             Jobs
           </Link>
-          <Link href="/suggest" className="btn ml-1 whitespace-nowrap border border-ink bg-white text-ink hover:bg-ink hover:text-white">
+          <ThemeToggle />
+          <Link href="/suggest" className="btn ml-1 whitespace-nowrap border border-ink bg-surface text-ink hover:bg-ink hover:text-on-ink">
             <span>
               Add<span className="hidden sm:inline"> a business</span>
             </span>
@@ -43,18 +45,27 @@ export function Brand() {
       <Logo />
       <span className="whitespace-nowrap text-[15px] font-bold tracking-tight">
         {site.name}
-        <span className="text-accent">.</span>
+        <span className="bg-aurora bg-clip-text text-transparent">.</span>
       </span>
     </Link>
   );
 }
 
-function Logo() {
+/** A map pin sending out signal rings, on the brand gradient. */
+export function Logo({ size = 32 }: { size?: number }) {
   return (
-    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
-      <rect width="30" height="30" rx="8" fill="#1F5BFF" />
-      <path d="M8 10.5h14M15 10.5V22" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" />
-      <circle cx="22.5" cy="21.5" r="3.2" fill="#F5A524" stroke="#1F5BFF" strokeWidth="1.4" />
+    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
+      <defs>
+        <linearGradient id="turma-logo" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#6366F1" />
+          <stop offset="0.6" stopColor="#8B5CF6" />
+          <stop offset="1" stopColor="#EC4899" />
+        </linearGradient>
+      </defs>
+      <rect width="32" height="32" rx="10" fill="url(#turma-logo)" />
+      <path d="M16 24.5s-5.5-5.2-5.5-9.2a5.5 5.5 0 0 1 11 0c0 4-5.5 9.2-5.5 9.2Z" fill="#fff" />
+      <circle cx="16" cy="15.2" r="2" fill="#7C5CF5" />
+      <path d="M22.8 8.6a8.6 8.6 0 0 1 2 4.2M24.9 6.4a11.6 11.6 0 0 1 2.7 5.7" stroke="#fff" strokeOpacity="0.85" strokeWidth="1.6" strokeLinecap="round" fill="none" />
     </svg>
   );
 }

@@ -79,7 +79,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
   }
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-[#E6EBF1]" style={{ paddingTop: insets.top, paddingBottom: insets.bottom, paddingLeft: insets.left }}>
+    <div className="relative h-full w-full overflow-hidden map-space" style={{ paddingTop: insets.top, paddingBottom: insets.bottom, paddingLeft: insets.left }}>
       <svg
         ref={svgRef}
         viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`}
@@ -114,7 +114,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
           const single = marker.slugs.length === 1;
           const isSelected = marker.slugs.some((slug) => selectedSlugs.has(slug));
           const isHighlighted = highlightedSlug !== null && marker.slugs.includes(highlightedSlug);
-          const color = single ? CATEGORY_COLORS[marker.entries[0]!.displayCategory] : "#0B1324";
+          const color = single ? CATEGORY_COLORS[marker.entries[0]!.displayCategory] : "#1E2240";
           const radius = (single ? 17 : 12 + Math.min(marker.slugs.length, 20) * 0.5) * unit;
           const label = single
             ? `${marker.entries[0]!.name}, ${marker.label}`
@@ -144,7 +144,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
                 cy={marker.y}
                 r={radius + 5 * unit}
                 fill="none"
-                stroke="#1F5BFF"
+                stroke="#6366F1"
                 strokeWidth={2 * unit}
                 style={{ opacity: isSelected || isHighlighted ? 1 : undefined }}
               />
@@ -182,7 +182,7 @@ export function SvgMap({ entries, selection, highlightedSlug, onSelect, base, in
       />
 
       {hiddenCount > 0 && (
-        <p className="absolute left-3 rounded-md bg-white/90 px-2 py-1 text-xs text-ink-muted" style={{ top: insets.top + 8 }}>
+        <p className="absolute left-3 rounded-md bg-surface/90 px-2 py-1 text-xs text-ink-muted" style={{ top: insets.top + 8 }}>
           {hiddenCount} listing{hiddenCount === 1 ? " is" : "s are"} outside this map view.
         </p>
       )}

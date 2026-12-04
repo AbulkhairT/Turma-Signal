@@ -31,7 +31,7 @@ export function Monogram({
     return (
       <span
         aria-hidden="true"
-        className="grid shrink-0 place-items-center overflow-hidden rounded-xl border border-slate-200 bg-white"
+        className="grid shrink-0 place-items-center overflow-hidden rounded-xl border border-line bg-white"
         style={{ width: size, height: size }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element -- small same-origin icon */}
@@ -75,9 +75,9 @@ export function CompanyCard({ entry, selected, onLocate, onHover, layout = "rail
       id={`card-${layout}-${entry.slug}`}
       onMouseEnter={() => onHover(entry.slug)}
       onMouseLeave={() => onHover(null)}
-      className={`flex flex-col rounded-2xl border bg-white p-4 shadow-card transition ${
+      className={`flex flex-col rounded-2xl border bg-surface/90 p-4 shadow-card backdrop-blur-xl transition ${
         layout === "rail" ? "w-[19rem] shrink-0 snap-start" : "w-full"
-      } ${selected ? "border-accent ring-2 ring-accent/30" : "border-white hover:border-line-strong"}`}
+      } ${selected ? "border-accent ring-2 ring-accent/30" : "border-line/70 hover:border-line-strong"}`}
     >
       <button
         type="button"

@@ -1,6 +1,10 @@
 import type { Config } from "tailwindcss";
 
+/** Colors come from CSS variables (app/globals.css) so light and dark themes share one set of class names. */
+const v = (name: string) => `rgb(var(--${name}) / <alpha-value>)`;
+
 const config: Config = {
+  darkMode: "class",
   content: [
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -13,18 +17,24 @@ const config: Config = {
         display: ["'Inter Variable'", "ui-sans-serif", "system-ui", "sans-serif"]
       },
       colors: {
-        paper: { DEFAULT: "#F2F4F7", deep: "#E8ECF1" },
-        ink: { DEFAULT: "#0B1324", soft: "#3B4556", muted: "#6B7588" },
-        line: { DEFAULT: "#E3E8EF", strong: "#CBD3DE" },
-        accent: { DEFAULT: "#1F5BFF", warm: "#F5A524" },
-        startup: { 50: "#EEF3FF", 200: "#C7D7FE", 600: "#1F5BFF", 700: "#1847C9" },
-        smb: { 50: "#E8F7F0", 200: "#B4E4CD", 600: "#0E9F6E", 700: "#0B7D57" },
-        store: { 50: "#FFF5E6", 200: "#FCD9A0", 600: "#F08C00", 700: "#A65F00" },
-        large: { 50: "#F3EEFF", 200: "#D9CBFE", 600: "#7C3AED", 700: "#6227CC" }
+        paper: { DEFAULT: v("paper"), deep: v("paper-deep") },
+        surface: v("surface"),
+        "on-ink": v("on-ink"),
+        ink: { DEFAULT: v("ink"), soft: v("ink-soft"), muted: v("ink-muted") },
+        line: { DEFAULT: v("line"), strong: v("line-strong") },
+        accent: { DEFAULT: v("accent"), deep: v("accent-deep"), warm: v("accent-warm") },
+        startup: { 50: v("startup-50"), 200: v("startup-200"), 600: "#3B6BFF", 700: v("startup-700") },
+        smb: { 50: v("smb-50"), 200: v("smb-200"), 600: "#0E9F6E", 700: v("smb-700") },
+        store: { 50: v("store-50"), 200: v("store-200"), 600: "#F08C00", 700: v("store-700") },
+        large: { 50: v("large-50"), 200: v("large-200"), 600: "#7C3AED", 700: v("large-700") }
       },
       boxShadow: {
-        card: "0 1px 2px rgba(11,19,36,0.06), 0 6px 20px -10px rgba(11,19,36,0.18)",
-        pop: "0 12px 40px -12px rgba(11,19,36,0.35)"
+        card: "0 1px 2px rgb(var(--shadow) / 0.06), 0 8px 24px -12px rgb(var(--shadow) / 0.22)",
+        pop: "0 16px 48px -16px rgb(var(--shadow) / 0.4)",
+        glow: "0 0 0 1px rgb(var(--accent) / 0.25), 0 10px 30px -10px rgb(var(--accent) / 0.45)"
+      },
+      backgroundImage: {
+        aurora: "linear-gradient(135deg, rgb(var(--accent)) 0%, #8B5CF6 55%, #EC4899 100%)"
       }
     }
   },

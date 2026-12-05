@@ -1,0 +1,89 @@
+{
+  "slug": "humanola",
+  "name": "Humanola",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Robotics software startup providing teleoperation and data collection pipelines for training embodied AI.",
+  "description": "Humanola builds software for robot teleoperation, including VR-based remote control, and captures, labels and processes the resulting data for teams training real-world robots; it does not make hardware. It was started in June 2025 by CEO Sanjar Atamuradov, a Samarkand native who earlier did research at Georgia Tech. The company lists an office in Mountain View, California, and has raised a $2.5 million seed round.",
+  "founded": 2025,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://humanola.com",
+  "publicContact": {
+    "email": "sales@humanola.com",
+    "contactUrl": "https://humanola.com/contact-us",
+    "careersUrl": "https://humanola.com/careers"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Mountain View",
+      "state": "CA",
+      "lat": 37.3861,
+      "lng": -122.0839,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Sanjar Atamuradov",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "IT Park Uzbekistan's profile says the Humanola CEO is originally from Samarkand, Uzbekistan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://outsource.gov.uz/en/media/from-samarkand-to-silicon-valley-how-sanjar-atamuradov-is-building-the-future-of-humanoid-robots",
+      "title": "From Samarkand to Silicon Valley: how Sanjar Atamuradov is building the future of humanoid robots",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "IT Park Uzbekistan"
+    },
+    {
+      "id": "s2",
+      "url": "https://humanola.com",
+      "title": "Humanola",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Humanola"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder came from Samarkand to work as a researcher at Georgia Tech in Atlanta before launching the company in the US.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

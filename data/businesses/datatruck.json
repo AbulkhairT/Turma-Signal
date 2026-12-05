@@ -1,0 +1,107 @@
+{
+  "slug": "datatruck",
+  "name": "Datatruck",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "software",
+    "ai"
+  ],
+  "summary": "AI-driven transportation management software for US trucking and freight companies.",
+  "description": "Datatruck sells a SaaS platform that helps US trucking carriers manage dispatch, operations and related workflows, increasingly using AI. It launched in September 2022; co-founder Asror Arabjanov is from Kurgantepa, Uzbekistan, and the product is developed by a team in Uzbekistan. The company lists its office in Downers Grove, Illinois, and raised a $12 million Series A led by Avenue Growth.",
+  "founded": 2022,
+  "stage": "series-a",
+  "programs": [],
+  "website": "https://datatruck.io",
+  "publicContact": {
+    "email": "info@datatruck.io"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Downers Grove",
+      "state": "IL",
+      "lat": 41.8089,
+      "lng": -88.0112,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Asror Arabjanov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Digital Business describes him as from Kurgantepa, Uzbekistan, and as a co-founder of Datatruck.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-09-10/uzbek-founders-raise-500-000-for-an-ai-powered-service-for-us-freight-carriers/amp/",
+      "title": "Uzbek Founders Raise $500,000 for an AI-Powered Service for US Freight Carriers",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://datatruck.io",
+      "title": "Datatruck",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Datatruck"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.it-park.uz/en/itpark/news/datatruck-a-new-operating-system-for-logistics-how-a-startup-with-uzbek-roots-is-transforming-the-u-s-market",
+      "title": "Datatruck — a new operating system for logistics: how a startup with Uzbek roots is transforming the U.S. market",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "IT Park Uzbekistan"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.spot.uz/ru/2026/01/29/data-truck-12-million/",
+      "title": "Datatruck raises $12 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Spot"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "Operations are led from the US office while all product development is done in Uzbekistan.",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -43,6 +43,17 @@ Tagged only where a cited source supports it:
 
 **established in 1954** (1): Veselka
 
+## Added 4 December 2026 (evening): Silkroad Innovation Hub research
+
+Started from Silkroad Innovation Hub's programs (Road to Battlefield, the TechCrunch Disrupt Silkroad Pavilion, the
+Alchemist Silkroad Silicon Valley Residency) and similar gateway programs, then followed leads to Turkish, Ukrainian,
+Caucasus and Central Asian founders. About 150 names were checked; 19 met the rules above (founder origin sourced,
+a real US city, early or mid-stage). Most Silkroad participants were left out because they have no US office yet,
+only a Delaware registration or mailbox, or no public sources.
+
+Added: Speko, Humanola, Datatruck, Silkroad Innovation Hub, IOMETE, Chatfuel, Polygraf AI, Tailbox, Cognizo,
+Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robotics, Rette, Chicago Eurasian Hub.
+
 ## Listed now
 
 - 10Web (Newark, DE; AM; ties: run-from-abroad)
@@ -58,6 +69,7 @@ Tagged only where a cited source supports it:
 - Armeta (San Francisco, CA; KZ; ties: run-from-abroad)
 - askAlem (San Francisco, CA; KZ; ties: founder-relocated)
 - Async (Middletown, DE; AM; ties: founded-abroad)
+- Awesomic (San Francisco, CA; UA; ties: founded-abroad)
 - Biodock (Austin, TX; KZ; ties: —)
 - BlueQubit (San Francisco, CA; AM; ties: —)
 - Bolder Apps (Miami, FL; UZ; ties: —)
@@ -65,21 +77,28 @@ Tagged only where a cited source supports it:
 - Caravan (Citrus Heights, CA; UZ; ties: —)
 - CerebraAI (Palo Alto, CA; KZ; ties: founded-abroad, founder-relocated)
 - Chama Mama (New York, NY; GE; ties: —)
+- Chatfuel (San Francisco, CA; RU; ties: founder-relocated)
 - Chaykhana (Pittsburgh, PA; UZ; ties: founder-relocated)
+- Chicago Eurasian Hub (Chicago, IL; KG; ties: —)
 - Clarity AI (New York, NY; ES; ties: —)
 - CodeSignal (San Francisco, CA; AM; ties: —)
+- Cognizo (New York, NY; TR; ties: —)
 - Command Center (San Francisco, CA; KZ; ties: —)
 - CoRun.ai (Mountain View, CA; UZ; ties: —)
 - Darstop (Fort Washington, PA; UZ; ties: —)
 - Daryn Lab (New York, NY; KZ; ties: —)
 - DataCall AI (Chicago, IL; KG; ties: —)
+- Datatruck (Downers Grove, IL; UZ; ties: run-from-abroad)
 - DeepInfra (Palo Alto, CA; KZ; ties: —)
 - DeepSat (Los Angeles, CA; AM; ties: founded-abroad)
 - Defex Robotics (San Francisco, CA; UZ; ties: —)
+- Deus Robotics (Palo Alto, CA; UA; ties: founded-abroad)
 - Docus (Wilmington, DE; AM; ties: run-from-abroad)
+- each::labs (San Francisco, CA; TR; ties: —)
 - Ekho Labs (New York, NY; KZ; ties: —)
 - El Tejaban Mexican Grill (Richfield, MN; MX; ties: —)
 - Elite Bakery Cafe (Carmichael, CA; AM; ties: —)
+- Eloquent AI (San Francisco, CA; TR; ties: —)
 - Expper Technologies (Glendale, CA; AM; ties: founded-abroad, run-from-abroad)
 - Farel (San Francisco, CA; KZ; ties: —)
 - Farida (New York, NY; KZ; ties: founder-relocated)
@@ -92,9 +111,11 @@ Tagged only where a cited source supports it:
 - HarborSite (Boston, MA; AM; ties: —)
 - Hillclimb (San Francisco, CA; KZ; ties: —)
 - Humaid (San Francisco, CA; UZ; ties: —)
+- Humanola (Mountain View, CA; UZ; ties: founder-relocated)
 - Hungry Hun (Kalispell, MT; KZ; ties: founder-relocated)
 - Infisical (San Francisco, CA; UA; ties: —)
 - Intelinair (Indianapolis, IN; AM; ties: —)
+- IOMETE (San Francisco, CA; AZ; ties: —)
 - Kavsar (Pittsburgh, PA; UZ; ties: founder-relocated)
 - Khaluna (Minneapolis, MN; LA; ties: —)
 - Kiwibot (Miami, FL; CO; ties: founded-abroad)
@@ -134,27 +155,35 @@ Tagged only where a cited source supports it:
 - Petcube (San Francisco, CA; UA; ties: founded-abroad)
 - Piyola (Mt. Lebanon, PA; UZ; ties: —)
 - PointAI (North Conway, NH; UZ; ties: —)
+- Polygraf AI (Austin, TX; AZ; ties: —)
 - Porttus AI (Redmond, WA; KZ; ties: —)
+- Principle (San Francisco, CA; UA; ties: —)
 - Prox (San Francisco, CA; UA; ties: —)
 - Qahwah House (Dearborn, MI; YE; ties: founder-relocated)
 - qTwin (Palo Alto, CA; KZ; ties: founded-abroad, run-from-abroad)
 - Quiltt (Dallas, TX; AM; ties: —)
+- Refine (San Francisco, CA; TR; ties: —)
 - Remas (Hamtramck, MI; YE; ties: —)
 - RemoFirst (San Francisco, CA; KZ, UA; ties: run-from-abroad)
 - Replika (San Francisco, CA; RU; ties: —)
 - Restream (Austin, TX; UA; ties: founded-abroad)
+- Rette (Menlo Park, CA; KZ; ties: founded-abroad)
 - Robutler (San Francisco, CA; UA; ties: —)
 - Samarkand (Aurora, CO; UZ; ties: —)
 - Scylla AI (Austin, TX; AM; ties: —)
 - Shokolad (Chicago, IL; UA; ties: —)
 - Silk Way (Philadelphia, PA; KZ; ties: founder-relocated)
+- Silkroad Innovation Hub (Menlo Park, CA; UZ; ties: founder-relocated)
 - Siml (San Francisco, CA; KG; ties: founder-relocated)
 - SoloLearn (San Francisco, CA; AM; ties: founded-abroad)
 - Spaceflow (San Francisco, CA; TR; ties: —)
+- Speko (San Francisco, CA; UZ; ties: founder-relocated)
 - Starship Technologies (San Francisco, CA; EE; ties: founded-abroad)
 - SuperAnnotate (San Francisco, CA; AM; ties: founded-abroad)
 - Surfaice (Palo Alto, CA; KZ; ties: —)
 - Surgent (San Francisco, CA; UZ; ties: founder-relocated)
+- Tailbox (Cambridge, MA; AZ; ties: —)
+- Talp (San Francisco, CA; TR; ties: founder-relocated)
 - Taste of Samarkand (Rego Park (Queens), NY; UZ; ties: —)
 - The Bakero (Sarasota, FL; UA; ties: founder-relocated)
 - Theneo (Seattle, WA; GE; ties: founded-abroad)
@@ -163,6 +192,7 @@ Tagged only where a cited source supports it:
 - TrustExam.ai (Palo Alto, CA; KZ; ties: founded-abroad)
 - Twin Hot Dogs (Brooklyn, NY; UA; ties: founder-relocated)
 - Twolabs (San Francisco, CA; UZ; ties: —)
+- Ubicloud (San Francisco, CA; TR; ties: run-from-abroad)
 - Velum Labs (San Francisco, CA; CL; ties: —)
 - Verdure (Atlanta, GA; ET; ties: —)
 - Waveye (Palo Alto, CA; AM; ties: —)

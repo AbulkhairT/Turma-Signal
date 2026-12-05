@@ -1,0 +1,117 @@
+{
+  "slug": "ubicloud",
+  "name": "Ubicloud",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Open-source cloud platform that runs compute, storage and managed Postgres on bare-metal providers.",
+  "description": "Ubicloud builds an open-source alternative to the big public clouds, offering compute, block storage, networking, managed Postgres, Kubernetes and AI inference on top of bare-metal hosts such as Hetzner. It was founded in 2023 by Citus Data co-founders Umur Cubukcu and Ozgun Erdogan together with Daniel Farina, and went through Y Combinator (W24). The company lists San Francisco as its US base, with further offices in Amsterdam and Istanbul.",
+  "founded": 2023,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.ubicloud.com",
+  "publicContact": {
+    "contactUrl": "https://www.ubicloud.com/contact-us"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Umur Çubukçu",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Daily Sabah reports he and co-founder Özgün Erdoğan have been friends since junior high at Robert College in Istanbul, and he was running a company in Turkey before Citus Data.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Özgün Ali Erdoğan",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Daily Sabah describes him as a schoolmate from Robert College in Istanbul who later moved back to Turkey to build Citus Data there.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.dailysabah.com/science/2018/12/13/worry-not-turkish-company-here-to-store-your-data",
+      "title": "Worry not, Turkish company here to store your data",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Daily Sabah"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/ubicloud",
+      "title": "Ubicloud | Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://ubicloud.com/about-ubicloud",
+      "title": "Building the open source cloud",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Ubicloud"
+    },
+    {
+      "id": "s4",
+      "url": "https://webrazzi.com/2024/03/06/ubicloud-y-combinator-ve-500-emerging-europeun-katildigi-turda-16-milyon-dolar-yatirim-aldi/",
+      "title": "Ubicloud, Y Combinator ve 500 Emerging Europe'un katıldığı turda 16 milyon dolar yatırım aldı",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "ties"
+      ],
+      "publisher": "Webrazzi"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "Webrazzi reported the team was spread across San Francisco, Amsterdam and Istanbul when it raised $16M.",
+      "sourceIds": [
+        "s4"
+      ]
+    }
+  ]
+}

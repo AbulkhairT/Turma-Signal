@@ -1,0 +1,111 @@
+{
+  "slug": "speko",
+  "name": "Speko",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Voice AI platform for building, testing and monitoring AI phone agents, with routing across speech model providers.",
+  "description": "Speko offers a platform for teams to build, run and monitor AI phone agents for scripted calls such as hiring screens, clinic intake and appointment booking, and routes requests across voice model providers based on its own benchmarks. It was founded in 2026 by Beknazar Abdikamalov, who comes from Nukus, Uzbekistan, and previously co-founded voice AI company Hupo. The company is based in San Francisco and is part of Y Combinator's Summer 2026 batch.",
+  "founded": 2026,
+  "stage": "seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://speko.com",
+  "publicContact": {
+    "contactUrl": "https://speko.com/support"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Beknazar Abdikamalov",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Digital Business reports he is originally from Nukus, Uzbekistan, and UzDaily calls him an Uzbek founder who is the first solo founder from Uzbekistan in Y Combinator.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2026-06-20/uzbekistanets-proshel-v-y-combinator/amp/",
+      "title": "Узбекистанец прошел в Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "ties"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.uzdaily.uz/en/uzbek-founder-launches-speko-on-product-hunt/",
+      "title": "Uzbek founder launches Speko on Product Hunt",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "UzDaily"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ycombinator.com/companies/speko",
+      "title": "Speko | Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s4",
+      "url": "https://speko.com",
+      "title": "Speko",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Speko"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "An investor quoted in the article says the founder moved to Silicon Valley to build the company.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "principle",
+  "name": "Principle",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI platform that simulates competitors, regulators and markets so companies can wargame strategy.",
+  "description": "Principle builds digital twins of a company, its rivals, regulators and market forces, then runs simulations across many strategic scenarios to support corporate planning. It was founded in 2024 by Artur Kiulian and Yuriy Filipchuk, both originally from Ukraine, and is based in San Francisco. It raised a $2 million pre-seed round led by SMRK VC and SMOK Ventures.",
+  "founded": 2024,
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://futureprinciple.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Artur Kiulian",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Tech.eu says the CEO is originally from Vinnytsia, Ukraine, and Scroll.media says both founders are originally from Ukraine.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Yuriy Filipchuk",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Scroll.media states both co-founders are originally from Ukraine.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://scroll.media/en/?p=34974",
+      "title": "Ukrainian-founded Principle Raises $2M for AI Forecasting Platform for Businesses",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Scroll.media"
+    },
+    {
+      "id": "s2",
+      "url": "https://tech.eu/2026/08/28/principle-wants-companies-to-stop-predicting-the-future-and-start-simulating-it/",
+      "title": "Principle wants companies to stop predicting the future — and start simulating it",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Tech.eu"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

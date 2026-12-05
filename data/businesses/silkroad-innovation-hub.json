@@ -1,0 +1,82 @@
+{
+  "slug": "silkroad-innovation-hub",
+  "name": "Silkroad Innovation Hub",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": [
+    "professional-services"
+  ],
+  "summary": "Silicon Valley hub that runs acceleration, investment and event programs connecting Central Eurasian startups with the US market.",
+  "description": "Silkroad Innovation Hub helps startups and companies from Central Asia, the Caucasus, Mongolia and Turkiye enter the US market through acceleration programs, an angel club, a venture summit and events, including the Road to Battlefield competition with TechCrunch. It was launched around 2023 by Uzbekistan native Asror Arabjonov together with a partner from Kazakhstan. It lists an office in Menlo Park, California.",
+  "programs": [],
+  "website": "https://silkroadinnovationhub.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Menlo Park",
+      "state": "CA",
+      "lat": 37.453,
+      "lng": -122.1817,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Asror Arabjonov",
+      "role": "co-founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Kun.uz describes him as a native of Uzbekistan and a Stanford graduate who launched the hub with a partner from Kazakhstan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kun.uz/en/news/2024/02/22/we-want-to-connect-central-asia-with-silicon-valley-asror-arabjonov-launches-silkroad-innovation-hub-in-the-us",
+      "title": "We want to connect Central Asia with Silicon Valley — Asror Arabjonov launches Silkroad Innovation Hub in the US",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Kun.uz"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.silkroadinnovationhub.com",
+      "title": "Silkroad Innovation Hub",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Silkroad Innovation Hub"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The Uzbekistan-born co-founder studied at Stanford and set up the hub in an office near the university.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

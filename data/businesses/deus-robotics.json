@@ -1,0 +1,107 @@
+{
+  "slug": "deus-robotics",
+  "name": "Deus Robotics",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "manufacturing",
+    "logistics",
+    "ai"
+  ],
+  "summary": "Ukrainian-founded maker of warehouse robots and orchestration software for logistics automation.",
+  "description": "Deus Robotics develops warehouse robots and the AI software that coordinates them, and has deployed systems for Ukrainian carrier Nova Poshta. It was founded by Pavlo (Paul) Pikulin, whose home country is Ukraine, and is incorporated in the US with offices in Ukraine and the UK. The company lists a Palo Alto, California office alongside London and Nice, and has raised seed funding.",
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.deusrobotics.com",
+  "publicContact": {
+    "email": "sales@deusrobotics.com",
+    "careersUrl": "https://deusrobotics.com/contact/join-our-team"
+  },
+  "locations": [
+    {
+      "label": "US office",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lng": -122.143,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Pavlo Pikulin",
+      "role": "founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Inbound Logistics profiles him as coming from Ukraine and building Deus Robotics as a US-incorporated company with teams in Ukraine and the UK.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.inboundlogistics.com/articles/impossible-is-nothing-pavlo-pikulin-disrupts-logistics/",
+      "title": "'Impossible is Nothing': Pavlo Pikulin Disrupts Logistics",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Inbound Logistics"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.deusrobotics.com/about",
+      "title": "What is Deus Robotics?",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Deus Robotics"
+    },
+    {
+      "id": "s3",
+      "url": "https://mind.ua/en/publications/20254970-robots-for-nova-poshta-and-more-how-ukrainian-deus-robots-is-promoted-in-the-eu-and-the-us",
+      "title": "Robots for Nova Poshta and more: How Ukrainian Deus Robots is promoted in the EU and the US",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Mind.ua"
+    },
+    {
+      "id": "s4",
+      "url": "https://tech.eu/2025/01/08/deus-robotics-raises-3m-seed-for-warehouse-automation-solutions/",
+      "title": "Deus Robotics raises $3M Seed for warehouse automation solutions",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Tech.eu"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Mind.ua describes Deus Robots as a Ukrainian startup that planned a US sales office to win American customers.",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ]
+}

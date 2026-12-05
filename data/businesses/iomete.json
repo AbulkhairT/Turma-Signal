@@ -1,0 +1,76 @@
+{
+  "slug": "iomete",
+  "name": "IOMETE",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Self-hosted data lakehouse platform that companies run inside their own cloud or on-premises infrastructure.",
+  "description": "IOMETE builds a data lakehouse platform that customers deploy in their own environment, on-premises or in private or public cloud, to run BI, machine learning and AI workloads over all their data. It was founded in 2020 by CEO Vusal Dadalov, described as the first Azerbaijani founder to graduate from Y Combinator, together with COO Piet Jan de Bruin. The company went through Y Combinator's Winter 2022 batch and lists San Francisco as its location.",
+  "founded": 2020,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://iomete.com",
+  "publicContact": {
+    "contactUrl": "https://iomete.com/contact-us"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Vusal Dadalov",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "Tech.az reports that IOMETE founder Vusal Dadalov is the first Azerbaijani to graduate from Y Combinator, after earlier work at Azercell, OLX, Careem and Uber.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/iomete",
+      "title": "IOMETE",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s2",
+      "url": "https://tech.az/en/posts/caucasus-ventures-has-invested-in-a-y-combinator-graduate-startup-4259",
+      "title": "Caucasus Ventures has invested in a Y Combinator graduate startup",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Tech.az"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

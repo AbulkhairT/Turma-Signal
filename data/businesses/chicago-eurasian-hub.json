@@ -1,0 +1,74 @@
+{
+  "slug": "chicago-eurasian-hub",
+  "name": "Chicago Eurasian Hub",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": [
+    "professional-services"
+  ],
+  "summary": "Chicago hub opened in 2026 by a Kyrgyz investor to help Central Asian startups and founders enter the US market.",
+  "description": "Chicago Eurasian Hub is a space and support platform for startups and entrepreneurs from Central Asia who are entering the US market. It was opened in Chicago on March 29, 2026 by Almaz Edilbaev from Kyrgyzstan, who also co-manages the chANGELS investment syndicate and a venture studio. Team members include Dilnoza Alymova and Nursultan Torobaev.",
+  "founded": 2026,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Almaz Edilbaev",
+      "role": "founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "Both Digital Business and Economist.kg describe the hub's founder as a man from Kyrgyzstan who opened it in Chicago.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2026-04-17/kirgizstanets-otkril-v-chikago-hab-dlya-startapov-iz-tsentralnoy-azii/",
+      "title": "Кыргызстанец открыл в Чикаго хаб для стартапов из Центральной Азии",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://economist.kg/biznes/2026/04/10/kyrgyzstanets-otkryl-v-chikago-chicago-eurasian-hub-dlia-podderzhki-startapov-iz-tsentralnoi-azii/",
+      "title": "Кыргызстанец открыл в Чикаго Chicago Eurasian Hub для поддержки стартапов из Центральной Азии",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Economist.kg"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

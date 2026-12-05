@@ -72,6 +72,11 @@ Three of the new companies (Blinka, Coco Wallet, Cedalio) are backed only by a Y
 
 Added: Super Dispatch, Nakta, ITRex Group, BeGo, Blinka, Coco Wallet, Cedalio, Avocademy.
 
+We re-checked 30 companies turned down earlier for having no US location. Seven now qualify: LoadConnect, LUWO,
+Algebras AI, Zeely and Clearly (Delaware), plus Identomat (Champaign, IL) and Roamless (San Francisco). For
+LoadConnect, Algebras AI and Zeely, the Delaware location is taken from an address on the company's own website.
+Algebras AI's site gives no company name, so its case is the weakest.
+
 Founder-listed companies (sent in through /list) carry a "Founder-listed" badge. The founder's own statement is
 their source, and Compass checks the website before publishing.
 
@@ -85,6 +90,7 @@ their source, and Compass checks the website before publishing.
 - Afro Deli (Minneapolis, MN; SO; ties: —)
 - AiSDR (San Francisco, CA; UA; ties: run-from-abroad)
 - Aldente AI (Los Angeles, CA; KZ; ties: —)
+- Algebras AI (Delaware, DE; KZ; ties: founder-relocated)
 - Alma (San Francisco, CA; KG, KZ; ties: —)
 - Arbuz (Mountain View, CA; UZ; ties: —)
 - Architect Labs (Palo Alto, CA; NP; ties: —)
@@ -107,6 +113,7 @@ their source, and Compass checks the website before publishing.
 - Chaykhana (Pittsburgh, PA; UZ; ties: founder-relocated)
 - Chicago Eurasian Hub (Chicago, IL; KG; ties: —)
 - Clarity AI (New York, NY; ES; ties: —)
+- Clearly (Delaware, DE; UA; ties: founded-abroad)
 - Coco Wallet (New York, NY; VE; ties: —)
 - CodeSignal (San Francisco, CA; AM; ties: —)
 - Cognizo (New York, NY; TR; ties: —)
@@ -144,6 +151,7 @@ their source, and Compass checks the website before publishing.
 - Humaid (San Francisco, CA; UZ; ties: —)
 - Humanola (Mountain View, CA; UZ; ties: founder-relocated)
 - Hungry Hun (Kalispell, MT; KZ; ties: founder-relocated)
+- Identomat (Champaign, IL; GE; ties: run-from-abroad)
 - Infisical (San Francisco, CA; UA; ties: —)
 - Intelinair (Indianapolis, IN; AM; ties: —)
 - IOMETE (San Francisco, CA; AZ; ties: —)
@@ -160,9 +168,11 @@ their source, and Compass checks the website before publishing.
 - Lamina Labs (San Francisco, CA; NP; ties: —)
 - Lawformer (Bellevue, WA; GE; ties: founded-abroad, founder-relocated)
 - Leaping AI (San Francisco, CA; KZ; ties: founded-abroad)
+- LoadConnect (Delaware, DE; KG; ties: run-from-abroad)
 - Loadex AI (Chicago, IL; KG; ties: —)
 - Logical (San Francisco, CA; LK; ties: —)
 - Ludi's Restaurant (Seattle, WA; PH; ties: —)
+- LUWO (Delaware, DE; KG; ties: run-from-abroad)
 - Makon AI (San Mateo, CA; UZ; ties: —)
 - Marani (Rego Park (Queens), NY; GE; ties: —)
 - Mentium (Austin, TX; KG; ties: —)
@@ -204,6 +214,7 @@ their source, and Compass checks the website before publishing.
 - Replika (San Francisco, CA; RU; ties: —)
 - Restream (Austin, TX; UA; ties: founded-abroad)
 - Rette (Menlo Park, CA; KZ; ties: founded-abroad)
+- Roamless (San Francisco, CA; TR; ties: run-from-abroad)
 - Robutler (San Francisco, CA; UA; ties: —)
 - Samarkand (Aurora, CO; UZ; ties: —)
 - Scentbird (New York, NY; RU; ties: founder-relocated)
@@ -244,3 +255,4 @@ their source, and Compass checks the website before publishing.
 - Wonder (San Francisco, CA; KZ; ties: —)
 - World Foods Halal Market (Richfield, MN; AF; ties: —)
 - Yakitori Jinbei (Smyrna, GA; KR; ties: —)
+- Zeely (Delaware, DE; UA; ties: founded-abroad)

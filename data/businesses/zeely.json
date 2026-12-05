@@ -1,0 +1,119 @@
+{
+  "slug": "zeely",
+  "name": "Zeely",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI app that helps small businesses create marketing content and run social media and ads.",
+  "description": "Zeely makes an AI-powered app that helps small businesses produce marketing content and grow through social media and advertising. It was founded by Ukrainians Dmytro and Yaroslav Samoiliuk and Alina Bondarenko, and the company says it started in Ukraine. Its US entity is Zeely, Inc., listed with a Delaware address, and it has raised seed money from Ukrainian VCs and later $1M after winning a Deel competition.",
+  "founded": 2022,
+  "programs": [],
+  "website": "https://zeely.ai",
+  "publicContact": {
+    "email": "support@zeely.app",
+    "careersUrl": "https://jobs.ashbyhq.com/zeely/"
+  },
+  "locations": [
+    {
+      "label": "US company registered in Delaware",
+      "city": "Delaware",
+      "state": "DE",
+      "lat": 38.9896,
+      "lng": -75.505,
+      "precision": "state"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dmytro Samoiliuk",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA says Zeely was founded by Ukrainians and names this person among the three founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Yaroslav Samoiliuk",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA says Zeely was founded by Ukrainians and names this person among the three founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Alina Bondarenko",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA says Zeely was founded by Ukrainians and names this person among the three founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.ain.ua/2023/05/02/startup-of-the-day-zeely",
+      "title": "Startup of the day: Zeely",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "AIN.UA"
+    },
+    {
+      "id": "s2",
+      "url": "https://zeely.ai/leadership",
+      "title": "Zeely leadership",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "connection",
+        "ties"
+      ],
+      "publisher": "Zeely"
+    },
+    {
+      "id": "s3",
+      "url": "https://uadn.net/?p=39646",
+      "title": "Ukrainian-American Zeely attracts $1 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "UADN"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "The company says it was founded in Ukraine and now operates through Zeely, Inc. in Delaware.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

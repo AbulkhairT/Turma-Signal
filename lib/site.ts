@@ -6,7 +6,7 @@ export const site = {
   /** The tax and bookkeeping practice run by the same team (shown as a clearly labeled help section). */
   partner: {
     name: "Compass Accounting and Tax",
-    url: process.env.NEXT_PUBLIC_PARTNER_URL ?? "https://turmafintech.com",
+    url: process.env.NEXT_PUBLIC_PARTNER_URL ?? "https://test-turma.vercel.app/",
     services: [
       "Monthly bookkeeping and financial statements banks and investors ask for",
       "Owner and parent-company transfers, loans and draws kept separate from operating income",

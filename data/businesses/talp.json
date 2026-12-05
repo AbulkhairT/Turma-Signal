@@ -1,0 +1,107 @@
+{
+  "slug": "talp",
+  "name": "Talp",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Builds AI personas that simulate customer reactions to ads, products and prices before launch.",
+  "description": "Talp creates simulated digital personas that companies use to test advertising, products, pricing and media with a virtual panel instead of traditional surveys. It was started by Boğaziçi University alumni Baran Ataş (CEO) and Samet Alan (CTO), who previously built ventures in Istanbul, and was set up as a US company based in San Francisco. In 2026 it raised a pre-seed round reported at a $20M valuation.",
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://talp.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Baran Ataş",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Lucidity Insights calls Talp's founders Turkish entrepreneurs; Forbes Türkiye says both studied at Boğaziçi University in Istanbul.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Samet Alan",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Described with Ataş as one of Talp's Turkish founding entrepreneurs, both Boğaziçi University alumni.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://lucidityinsights.com/news/talp-raises-us20m-pre-seed",
+      "title": "Turkish AI Startup Talp Raises US$20M Pre-Seed Funding to Replace Surveys with AI Personas",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Lucidity Insights"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.forbes.com.tr/yapay-zeka/talp-in-kuresel-vizyonu-gelecegin-simulasyonunu-yaratmak",
+      "title": "Talp'in küresel vizyonu: Geleceğin simülasyonunu yaratmak",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "ties"
+      ],
+      "publisher": "Forbes Türkiye"
+    },
+    {
+      "id": "s3",
+      "url": "https://techfundingnews.com/meet-talp-ai-startup-with-turkish-roots-raising-20m-pre-seed-valuation-to-simulate-customers-with-ai-personas/",
+      "title": "Meet Talp: AI startup with Turkish roots raising at $20M pre-seed valuation",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Tech Funding News"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "After earlier ventures in Istanbul, the founders set up Talp in the US and chose San Francisco to be near capital, customers and talent.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

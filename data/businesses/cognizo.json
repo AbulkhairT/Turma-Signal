@@ -1,0 +1,88 @@
+{
+  "slug": "cognizo",
+  "name": "Cognizo",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "New York startup that measures and improves how AI answer engines mention and recommend brands.",
+  "description": "Cognizo runs an answer engine optimization platform that monitors how often assistants such as ChatGPT, Gemini, Claude and Perplexity cite a brand, how they describe it, and how it compares with competitors, then suggests content and technical fixes. It was started in 2024 by Turkish entrepreneurs Deniz Özcan (CEO) and Mehmet Alp Aysan and is based in New York City. It raised a $1.8 million pre-seed round from investors including Galata Business Angels.",
+  "founded": 2024,
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://cognizo.ai",
+  "publicContact": {
+    "contactUrl": "https://www.cognizo.ai/book-a-demo",
+    "careersUrl": "https://cognizo.breezy.hr/"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Deniz Özcan",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "The article describes the co-founder and CEO as a Turkish entrepreneur.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Mehmet Alp Aysan",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "The article describes both co-founders as Turkish entrepreneurs.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tbmag.co.uk/cognizo-aeo-answer-engine-optimization-turkish-startup-funding-1-8-million-2026/",
+      "title": "After SEO, Comes AEO: The Turkish-Founded New York Startup Teaching Brands to Survive the AI Search Revolution",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "TB Mag"
+    },
+    {
+      "id": "s2",
+      "url": "https://cognizo.ai",
+      "title": "Cognizo",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Cognizo"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

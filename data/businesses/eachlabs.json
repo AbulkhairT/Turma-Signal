@@ -1,0 +1,86 @@
+{
+  "slug": "eachlabs",
+  "name": "each::labs",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "media"
+  ],
+  "summary": "San Francisco generative media platform that runs and builds AI image and video models.",
+  "description": "each::labs operates a platform for running AI image and video generation at scale and also develops its own models, plus a studio workspace for film and marketing teams. It was founded in June 2024 by engineers from Türkiye, Eftal Yurtseven (CEO) and Canberk Sinangil, and is headquartered in San Francisco. It raised a $7 million seed round co-led by Revo Capital and the EBRD.",
+  "founded": 2024,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://www.eachlabs.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Eftal Yurtseven",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "TNW reports the company was founded by engineers from Türkiye and names him as co-founder and CEO.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Canberk Sinangil",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "TNW names him as a co-founder of the company it says was founded by engineers from Türkiye.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://thenextweb.com/news/each-labs-seed-funding-ebrd-revo",
+      "title": "Generative media startup each::labs raises $7M seed co-led by the EBRD",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "The Next Web"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.forbes.com.tr/haberler/san-fransisco-merkezli-turk-girisimi-eachlabs-7-milyon-dolar-tohum-yatirimi-aldi",
+      "title": "San Fransisko merkezli Türk girişimi eachlabs 7 milyon dolar tohum yatırımı aldı",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Forbes Türkiye"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

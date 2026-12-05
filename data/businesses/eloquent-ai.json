@@ -1,0 +1,86 @@
+{
+  "slug": "eloquent-ai",
+  "name": "Eloquent AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "fintech"
+  ],
+  "summary": "AI 'operators' that automate customer service and back-office workflows for banks and fintechs.",
+  "description": "Eloquent AI builds AI agents for regulated financial institutions that handle customer conversations and operational work such as onboarding checks, disputes and compliance screening inside existing banking systems. It was founded in 2025 by Tugce Bulut, previously founder of Streetbees, and UCL machine-learning professor Aldo Lipani, and is a Y Combinator company. It is based in San Francisco with an office in London, and announced a seed round totalling $8.4M led by Foundation Capital.",
+  "founded": 2025,
+  "stage": "seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.eloquentai.co",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Tugce Bulut",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "In a TechRound interview she says she was born in Turkey.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://techround.co.uk/interviews/interview-tugce-bulut",
+      "title": "Interview: Tugce Bulut",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "TechRound"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/eloquent-ai",
+      "title": "Eloquent AI | Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://webrazzi.com/2026/04/07/eloquent-ai-tohum-yatirim-turunu-toplam-84-milyon-dolarla-tamamladi/",
+      "title": "Tuğçe Bulut'un kurucu ortağı olduğu Eloquent AI, tohum yatırım turunu 8,4 milyon dolarla tamamladı",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Webrazzi"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

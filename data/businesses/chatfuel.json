@@ -1,0 +1,96 @@
+{
+  "slug": "chatfuel",
+  "name": "Chatfuel",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "No-code platform for building AI chatbots for Messenger, Instagram and WhatsApp.",
+  "description": "Chatfuel offers a no-code platform that lets businesses build and run automated chatbots on messaging channels such as Facebook Messenger, Instagram and WhatsApp. It was started in 2015 by Dmitry Dumik and Artem Ptashnik and went through Y Combinator's Winter 2016 batch. Dumik, who studied in Taganrog, Russia, moved to Silicon Valley to build the company, which is listed in San Francisco; the founders handed the CEO role to Fedor Pak in 2023.",
+  "founded": 2015,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://chatfuel.com",
+  "publicContact": {
+    "email": "team@chatfuel.com"
+  },
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dmitry Dumik",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "Lifehacker.ru's profile describes Dumik as a hacker from Russia who studied at Taganrog State Radio-Engineering University and later moved to Silicon Valley to run Chatfuel.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/chatfuel",
+      "title": "Chatfuel",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s2",
+      "url": "https://lifehacker.ru/rabochie-mesta-dmitrij-dumik/",
+      "title": "Рабочие места: Дмитрий Думик, CEO чат-бот-платформы Chatfuel",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "ties"
+      ],
+      "publisher": "Lifehacker.ru"
+    },
+    {
+      "id": "s3",
+      "url": "https://chatfuel.com/blog/new-chapter",
+      "title": "Chatfuel's new chapter",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Chatfuel"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "Dumik says he moved to Silicon Valley and works from the San Francisco office while also coordinating with a Moscow office.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

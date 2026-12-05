@@ -10,7 +10,9 @@ export function HelpCard({ compact = false }: { compact?: boolean }) {
     <div className={`rounded-2xl bg-aurora text-white shadow-glow ${compact ? "space-y-3 p-5 text-sm" : "space-y-4 p-6 sm:p-8"}`}>
       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/80">New to running a business in the US?</p>
       <p className={compact ? "text-base font-bold" : "text-2xl font-bold"}>
-        Books and taxes for E-2, L-1 and foreign-owned companies
+        <a href={withUtm(partner.url)} target="_blank" rel="noopener" className="text-white no-underline hover:underline">
+          Books and taxes for E-2, L-1 and foreign-owned companies
+        </a>
       </p>
       <ul className={`space-y-1.5 text-white/90 ${compact ? "" : "text-sm sm:columns-2 sm:gap-8"}`}>
         {(compact ? partner.services.slice(0, 3) : partner.services).map((item) => (
@@ -21,7 +23,7 @@ export function HelpCard({ compact = false }: { compact?: boolean }) {
         ))}
       </ul>
       <a
-        href={partner.url}
+        href={withUtm(partner.url, "contact")}
         target="_blank"
         rel="noopener"
         className="btn bg-white text-[#2E2A8C] no-underline hover:bg-white/90"
@@ -33,4 +35,17 @@ export function HelpCard({ compact = false }: { compact?: boolean }) {
       </p>
     </div>
   );
+}
+
+/** Adds campaign tags so the practice can see visits that came from the directory. */
+function withUtm(url: string, anchor?: string): string {
+  try {
+    const target = new URL(url);
+    target.searchParams.set("utm_source", "turma-signal");
+    target.searchParams.set("utm_medium", "referral");
+    if (anchor) target.hash = anchor;
+    return target.toString();
+  } catch {
+    return url;
+  }
 }

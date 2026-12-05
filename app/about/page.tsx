@@ -26,6 +26,15 @@ export default function AboutPage() {
         </p>
       </header>
 
+      <section className="space-y-3" aria-labelledby="who-runs">
+        <h2 id="who-runs" className="text-2xl font-bold">Who runs it</h2>
+        <p className="text-ink-soft">
+          {site.name} is powered by {site.partner.name}, a bookkeeping and tax practice for founders who are new to the
+          US. Listing is free and never depends on being a client. {site.partner.name} only contacts people who choose,
+          on the suggestion form, to hear from it; that box is optional and separate from submitting a business.
+        </p>
+      </section>
+
       <section className="space-y-4" aria-labelledby="categories">
         <h2 id="categories" className="text-2xl font-bold">Categories</h2>
         <p className="text-ink-soft">

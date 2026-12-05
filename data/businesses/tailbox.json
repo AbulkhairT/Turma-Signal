@@ -1,0 +1,83 @@
+{
+  "slug": "tailbox",
+  "name": "Tailbox",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "hospitality"
+  ],
+  "summary": "Cambridge, Massachusetts startup building an AI travel guide that plans trips around a traveler's interests.",
+  "description": "Tailbox is developing a generative-AI digital tour guide that personalizes itineraries around interests such as history, food, architecture and folklore and points travelers to lesser-known sites, working with local agencies to build area data. It was started at MIT around 2022 by Bayazid Malikov, described as an Azerbaijani founder, and Eduardo Schuch while they were master's students. The company is based in Cambridge, Massachusetts, and raised a $1.5M seed round led by Link Ventures in 2023.",
+  "founded": 2022,
+  "stage": "seed",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3736,
+      "lng": -71.1097,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Bayazid Malikov",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "Tech.az reports Tailbox's $1.5M seed round as the startup of an Azerbaijani founder, naming Bayazid Malikov.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tech.az/en/posts/the-startup-of-the-azerbaijani-founder-received-an-investment-of-1-5-million-dollars-3264",
+      "title": "The startup of the Azerbaijani founder received an investment of 1.5 million dollars",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Tech.az"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cbinsights.com/company/tailbox",
+      "title": "Tailbox company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "CB Insights"
+    },
+    {
+      "id": "s3",
+      "url": "https://skift.com/2023/09/15/tailbox-raises-1-5-million-for-ai-based-tour-guide-startup-funding-roundup",
+      "title": "Tailbox Raises $1.5 Million for AI-Based Tour Guide: Startup Funding Roundup",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Skift"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

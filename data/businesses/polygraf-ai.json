@@ -1,0 +1,84 @@
+{
+  "slug": "polygraf-ai",
+  "name": "Polygraf AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "Austin-based maker of small, on-premises AI models for enterprise security, compliance and content provenance.",
+  "description": "Polygraf AI builds small language models that run inside a customer's own infrastructure to monitor communications, verify where content came from and enforce data-privacy policies across files, calls, chat and AI agents. It was co-founded by Yagub Rahimov, who was born in Azerbaijan, and Vignesh Karumbaya. The company is headquartered in Austin, Texas, and closed a $9.5M seed round in October 2025; it later signed an MOU with Azerbaijan's digital development agency to set up an AI center in Baku.",
+  "stage": "seed",
+  "programs": [],
+  "website": "https://polygraf.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yagub Rahimov",
+      "role": "co-founder",
+      "countries": [
+        "AZ"
+      ],
+      "basis": "The MOU announcement identifies Polygraf AI's founder and CEO Yagub Rahimov as born in Azerbaijan, and Azerbaijan's IDDA chairman calls the company founded by an Azerbaijani entrepreneur.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bastillepost.com/global/article/6028510-polygraf-ai-signs-mou-with-azerbaijan-to-establish-regional-ai-center-of-excellence",
+      "title": "Polygraf AI Signs MOU with Azerbaijan to Establish Regional AI Center of Excellence",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location"
+      ],
+      "publisher": "Bastille Post (Business Wire release)"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.businesswire.com/news/home/20251028463816/en/Polygraf-AI-Closes-$9.5M-Funding-to-Scale-Its-Secure-AI-Solutions-for-Enterprise-Defense-and-Intelligence",
+      "title": "Polygraf AI Closes $9.5M Funding to Scale Its Secure AI Solutions for Enterprise Defense and Intelligence",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Business Wire"
+    },
+    {
+      "id": "s3",
+      "url": "https://techcrunch.com/startup-battlefield/company/polygraf-ai",
+      "title": "Polygraf AI - Startup Battlefield",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "TechCrunch"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

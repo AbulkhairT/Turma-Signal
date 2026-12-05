@@ -43,9 +43,12 @@ export function Brand() {
   return (
     <Link href="/" className="flex shrink-0 items-center gap-2 no-underline" aria-label={`${site.name} home`}>
       <Logo />
-      <span className="whitespace-nowrap text-[15px] font-bold tracking-tight">
-        {site.name}
-        <span className="bg-aurora bg-clip-text text-transparent">.</span>
+      <span className="flex flex-col leading-tight">
+        <span className="whitespace-nowrap text-[15px] font-bold tracking-tight">
+          {site.name}
+          <span className="bg-aurora bg-clip-text text-transparent">.</span>
+        </span>
+        <span className="whitespace-nowrap text-[11px] font-medium text-ink-muted">Powered by {site.partner.name}</span>
       </span>
     </Link>
   );

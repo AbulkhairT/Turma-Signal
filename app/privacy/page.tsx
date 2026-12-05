@@ -43,6 +43,20 @@ export default function PrivacyPage() {
         </p>
       </Section>
 
+      <Section title="Who runs this site and marketing contact">
+        <p>
+          {site.name} is powered by {site.partner.name}, a bookkeeping and tax practice. Being listed is free and never
+          depends on becoming a client.
+        </p>
+        <p>
+          {site.partner.name} contacts a person about its services only if that person ticked the separate, optional box
+          on the suggestion form agreeing to it. We store that choice, the wording version and the time. You can withdraw
+          it at any time by replying &ldquo;stop&rdquo; to any message or by writing to us; we then stop contacting you.
+          Notes sent through &ldquo;Express interest&rdquo; are only forwarded to the company you chose and are never used
+          for marketing.
+        </p>
+      </Section>
+
       <Section title="Spam protection">
         <p>
           To limit abuse, we keep a one-way hash of your IP address with each submission so we can rate-limit repeat

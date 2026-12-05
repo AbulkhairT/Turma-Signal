@@ -1,0 +1,98 @@
+{
+  "slug": "refine",
+  "name": "Refine",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Open-source React framework for quickly building internal tools and enterprise web apps.",
+  "description": "Refine maintains an open-source, headless React framework that handles CRUD, routing, state, authentication and access control for internal tools and enterprise applications, positioned as an alternative to Retool. It was founded in 2021 by Civan Özseyhan, Ömer Aplak and Eren Erkalkan, whom Webrazzi describes as Turkish founders. The Y Combinator Summer 2023 company is based in San Francisco and raised a $2.8 million seed round in 2024.",
+  "founded": 2021,
+  "stage": "seed",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://refine.dev",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Civan Özseyhan",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Webrazzi reports Refine as a US-based company with Turkish founders and names him as a co-founder.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Ömer Aplak",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Webrazzi names him among the Turkish founders of Refine.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Eren Erkalkan",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "Webrazzi names him among the Turkish founders of Refine.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://webrazzi.com/2024/05/07/turk-kuruculara-sahip-acik-kaynak-retool-alternatifi-refine-2-8-milyon-dolar-yatirim-aldi",
+      "title": "Türk kuruculara sahip açık kaynak Retool alternatifi Refine, 2.8 milyon dolar yatırım aldı",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Webrazzi"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/refine",
+      "title": "Refine",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "valinor-discovery",
+  "name": "Valinor Discovery",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "biotech",
+    "ai"
+  ],
+  "summary": "Salt Lake City biotech software company that simulates virtual patients to forecast how drugs will perform in clinical trials.",
+  "description": "Valinor Discovery builds machine-learning simulation tools that use multi-omics data to model virtual patients and predict drug efficacy, including for oncology, before patients are dosed. It sells these tools to pharmaceutical companies rather than developing its own drugs. The company came out of stealth in May 2025 in Salt Lake City, Utah, co-founded by CEO Josh Pacini and Kazakhstan-born scientist Zhanel Nugmanova, who previously worked at Harvard.",
+  "programs": [],
+  "website": "https://www.valinordiscovery.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "lat": 40.7608,
+      "lng": -111.891,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Zhanel Nugmanova",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "Digital Business lists Valinor Discovery among US startups built by people from Kazakhstan and names co-founder Zhanel Nugmanova as Kazakhstani; Kazakhstan's digital ministry also presented her as a Kazakh startup founder during the President's US visit.",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/2025-11-26/eti-startapi-kazahstantsev-preuspeli-v-ssha-i-teper-stoyat-millioni-dollarov/",
+      "title": "Эти стартапы казахстанцев преуспели в США и теперь стоят миллионы долларов",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.techbuzznews.com/valinor-discovery-unveils-ai-powered-platform/",
+      "title": "Valinor Discovery unveils AI-powered platform",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "TechBuzz News"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.gov.kz/memleket/entities/maidd/press/news/details/1100573?lang=en",
+      "title": "Kazakh Startups Present Innovative Solutions to the President During U.S. Visit",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Ministry of Artificial Intelligence and Digital Development of Kazakhstan"
+    },
+    {
+      "id": "s4",
+      "url": "https://forbes.kz/articles/kak-kazahstanka-stroit-bioteh-startap-v-ssha-s-pomoshyu-ii-d13352",
+      "title": "Как казахстанка строит биотех-стартап в США с помощью ИИ",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Forbes Kazakhstan"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

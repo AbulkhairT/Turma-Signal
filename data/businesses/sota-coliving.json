@@ -1,0 +1,81 @@
+{
+  "slug": "sota-coliving",
+  "name": "Sota",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": [
+    "real-estate",
+    "hospitality"
+  ],
+  "summary": "Los Angeles co-living operator renting furnished rooms on month-to-month leases.",
+  "description": "Sota operates co-living houses in Los Angeles, including in Westwood and Mid-City, offering furnished rooms with utilities included on flexible month-to-month terms. It was co-founded by Oleksiy Malytskyy, a Ukrainian entrepreneur who started it after struggling to find housing when he first moved to LA.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Los Angeles",
+      "state": "CA",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Oleksiy Malytskyy",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "dot.LA profiles him as a Ukrainian entrepreneur who co-founded Sota after moving to Los Angeles.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://dot.la/amp/ukrainian-founders-2659331272",
+      "title": "Why These Ukrainian Entrepreneurs Are Making LA Their Home",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "ties"
+      ],
+      "publisher": "dot.LA"
+    },
+    {
+      "id": "s2",
+      "url": "https://coliving.com/company/sota",
+      "title": "Sota",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Coliving.com"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder created the business after relocating to Los Angeles.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

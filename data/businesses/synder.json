@@ -1,0 +1,86 @@
+{
+  "slug": "synder",
+  "name": "Synder",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "software"
+  ],
+  "summary": "Accounting automation platform that reconciles e-commerce sales and payment data into one ledger.",
+  "description": "Synder syncs sales channels and payment processors with accounting software, matching fees, refunds, payouts and chargebacks to orders so books tie to the bank. It began in 2016 as CloudBusiness and was co-founded by Belarusians Mikhail Astreiko and Ilya Kisel. Synder joined Y Combinator's Summer 2021 batch and lists San Francisco as its location.",
+  "founded": 2016,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://synder.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mikhail Astreiko",
+      "role": "co-founder",
+      "countries": [
+        "BY"
+      ],
+      "basis": "dev.by reports that Synder, founded by Belarusians Astreiko and Kisel, was accepted into Y Combinator.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Ilya Kisel",
+      "role": "co-founder",
+      "countries": [
+        "BY"
+      ],
+      "basis": "dev.by names Kisel as one of Synder's two Belarusian founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://devby.io/news/synder-s-belarusami-osnovatelyami-proshyol-v-y-combinator",
+      "title": "Synder with Belarusian founders got into Y Combinator",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "dev.by"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/synder",
+      "title": "Synder",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "giraffe360",
+  "name": "Giraffe360",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "real-estate",
+    "ai"
+  ],
+  "summary": "Robotic camera and AI imaging service for real estate photos, floor plans and virtual tours.",
+  "description": "Giraffe360 sells real estate agents a subscription combining an automated camera with AI processing that produces listing photos, 3D floor plans and virtual tours. It was founded in Riga, Latvia in 2016 by CEO Mikus Opelts, who was born in Latvia, and also operates from London. In 2023 it made Miami's Wynwood neighborhood its US headquarters after a Founders Fund-led round.",
+  "founded": 2016,
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "US headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mikus Opelts",
+      "role": "co-founder",
+      "countries": [
+        "LV"
+      ],
+      "basis": "Refresh Miami reports that cofounder and CEO Opelts was born in Latvia.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://refreshmiami.com/news/proptech-startup-giraffe360-officially-makes-miami-its-us-headquarters/",
+      "title": "Proptech startup Giraffe360 officially makes Miami its US headquarters",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Refresh Miami"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founded-abroad",
+      "note": "Founded in Riga in 2016, the company later set up its US headquarters in Miami.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

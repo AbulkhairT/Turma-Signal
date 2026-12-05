@@ -1,0 +1,107 @@
+{
+  "slug": "gametree",
+  "name": "GameTree",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "media"
+  ],
+  "summary": "Social app that matches gamers with like-minded teammates and friends in safer communities.",
+  "description": "GameTree is a social platform that uses AI matching to connect gamers with compatible teammates and friends and to build safer gaming communities. It was founded in 2019 by Dana (Bohdana) Sydorenko, a Ukrainian military veteran, with John Uke, and raised a $1.7M seed round in 2023. It operates as GameTree PBC, and its founder moved to Los Angeles, where dot.LA profiled her among Ukrainian entrepreneurs building companies.",
+  "founded": 2019,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://gametree.me",
+  "publicContact": {
+    "contactUrl": "https://gametree.me/contacts/",
+    "careersUrl": "https://gametree.me/jobs/"
+  },
+  "locations": [
+    {
+      "label": "Office",
+      "city": "Los Angeles",
+      "state": "CA",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Dana Sydorenko",
+      "role": "founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "Nordic Game's speaker bio calls her a Ukrainian ex-military war veteran, and dot.LA lists her among Ukrainian founders who moved to LA.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nordicgame.com/speakers/bohdana-sydorenko/",
+      "title": "Bohdana Sydorenko - Founder and CEO, GameTree",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection"
+      ],
+      "publisher": "Nordic Game"
+    },
+    {
+      "id": "s2",
+      "url": "https://dot.la/amp/ukrainian-founders-2659331272",
+      "title": "Why These Ukrainian Entrepreneurs Are Making LA Their Home",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "ties"
+      ],
+      "publisher": "dot.LA"
+    },
+    {
+      "id": "s3",
+      "url": "https://tech.eu/2023/12/04/gametree-raises-17m-seed-funding-to-create-safe-spaces-for-gamers-globally/",
+      "title": "GameTree raises $1.7M Seed funding",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category"
+      ],
+      "publisher": "Tech.eu"
+    },
+    {
+      "id": "s4",
+      "url": "https://gametree.me/",
+      "title": "GameTree",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "GameTree"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The Ukrainian founder raised funding for GameTree after relocating to Los Angeles.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

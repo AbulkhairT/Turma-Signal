@@ -1,0 +1,85 @@
+{
+  "slug": "luwo",
+  "name": "LUWO",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education",
+    "software"
+  ],
+  "summary": "Interactive K-8 computer science platform that lets teachers run lessons, exercises and quizzes on student screens.",
+  "description": "LUWO offers schools an interactive platform for teaching computer science, where a teacher controls slides, exercises and quizzes from a dashboard. It was created by Taalai Djumabaev, who was born and raised in Kyrgyzstan, with development starting in late 2025. The parent company LUWO, Inc. is registered in Delaware, with subsidiaries in Kyrgyzstan and Uzbekistan and a distributed team.",
+  "programs": [],
+  "website": "https://luwo.ai",
+  "publicContact": {
+    "email": "hello@luwo.ai"
+  },
+  "locations": [
+    {
+      "label": "US company registered in Delaware",
+      "city": "Delaware",
+      "state": "DE",
+      "lat": 38.9896,
+      "lng": -75.505,
+      "precision": "state"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Taalai Djumabaev",
+      "role": "founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "Digital Business profiles him as LUWO's founder and says he was born and raised in Kyrgyzstan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-10-21/programmist-iz-kirgizstana-sozdal-interaktivnuyu-platformu-dlya-urokov-informatiki-i-privlek-415-tisyach/",
+      "title": "Developer from Kyrgyzstan Builds Interactive Platform for Computer Science Lessons and Raises $415,000",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://luwo.ai",
+      "title": "LUWO",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "LUWO"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "A Delaware parent company owns subsidiaries in Kyrgyzstan and Uzbekistan, and the team works across several countries.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

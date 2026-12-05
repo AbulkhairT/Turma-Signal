@@ -1,0 +1,75 @@
+{
+  "slug": "avocademy",
+  "name": "Avocademy",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "education",
+    "design"
+  ],
+  "summary": "Online UX/UI design school that trains career changers and helps them land design jobs.",
+  "description": "Avocademy teaches UX/UI design online and supports graduates in finding design jobs. It was founded in 2020 by Maca Baigorria, a self-taught designer born in Argentina who grew up in Miami, together with Alexandra Amico, and it went through Y Combinator. YC lists the company in Miami, Florida.",
+  "founded": 2020,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.avocademy.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Miami",
+      "state": "FL",
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Maca Baigorria",
+      "role": "co-founder",
+      "countries": [
+        "AR"
+      ],
+      "basis": "A Gaingels profile says she was born in Argentina and moved with her family to Miami at age eight.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gaingels.com/maca-baigorria/",
+      "title": "Maca Baigorria profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "Gaingels"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ycombinator.com/companies/avocademy",
+      "title": "Avocademy",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

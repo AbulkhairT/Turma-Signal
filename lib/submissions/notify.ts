@@ -25,9 +25,9 @@ export async function notifyMaintainers(subject: string, text: string): Promise<
  * Emails a full submission to SUGGESTIONS_INBOX (used when there is no database).
  * The email is the record: keep it, it holds the consent wording version and time.
  */
-export async function emailSubmission(subject: string, text: string, replyTo?: string): Promise<boolean> {
+export async function emailSubmission(subject: string, text: string, replyTo?: string, inbox?: string): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.SUGGESTIONS_INBOX;
+  const to = inbox || process.env.SUGGESTIONS_INBOX;
   const from = process.env.SUBMISSION_FROM_EMAIL;
   if (!apiKey || !to || !from) return false;
   try {

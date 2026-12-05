@@ -1,0 +1,86 @@
+{
+  "slug": "algebras-ai",
+  "name": "Algebras AI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI localization platform that translates product and content into hundreds of languages with quality checks.",
+  "description": "Algebras AI automates localization, translating software and content into some 300 languages with built-in quality control. It was started in 2024 by Diana Safina, described as a Kazakhstani founder, together with CEO Aira Mongush, and was backed by 500 Global and an Astana Hub grant. The company lists a Dover, Delaware business address, and its team was reported to be moving to the US.",
+  "founded": 2024,
+  "programs": [],
+  "website": "https://www.algebras.ai",
+  "publicContact": {
+    "email": "hello@algebras.ai",
+    "contactUrl": "https://www.algebras.ai/contact"
+  },
+  "locations": [
+    {
+      "label": "US company registered in Delaware",
+      "city": "Delaware",
+      "state": "DE",
+      "lat": 38.9896,
+      "lng": -75.505,
+      "precision": "state"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Diana Safina",
+      "role": "co-founder",
+      "countries": [
+        "KZ"
+      ],
+      "basis": "The Tech headlines her as a Kazakhstani woman who built a startup translating content into 300 languages.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://the-tech.media/en/articles/kak-kazahstanka-sozdala-startap-po-perevodu-kontenta-na-300-yazykov-i-poluchila-priznanie-na-product-hunt",
+      "title": "How a Kazakhstani woman created a startup translating content into 300 languages",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "The Tech"
+    },
+    {
+      "id": "s2",
+      "url": "https://algebras.ai",
+      "title": "Algebras AI",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "Algebras AI"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The article says the team was relocating to the US, with the co-founder writing from San Jose, California.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "loadconnect",
+  "name": "LoadConnect",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "software"
+  ],
+  "summary": "Browser tool that helps US and Canadian truck dispatchers evaluate, price and book freight loads faster.",
+  "description": "LoadConnect builds a browser extension for freight dispatchers that speeds up finding, pricing and booking truckloads on US and Canadian load boards. It was founded in 2023 by Kyrgyz founders Ulukbek Samakov and Faruh Usmanov and has grown without venture capital. The team works from Central Asia, while the company presents itself in the US as LoadConnect Inc. with a Delaware address.",
+  "founded": 2023,
+  "stage": "bootstrapped",
+  "programs": [
+    "Silkroad Innovation Hub",
+    "AlchemistX"
+  ],
+  "website": "https://loadconnect.io",
+  "publicContact": {
+    "email": "hello@loadconnect.io",
+    "contactUrl": "https://loadconnect.io/contact"
+  },
+  "locations": [
+    {
+      "label": "US company registered in Delaware",
+      "city": "Delaware",
+      "state": "DE",
+      "lat": 38.9896,
+      "lng": -75.505,
+      "precision": "state"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Ulukbek Samakov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "Digital Business reports he co-founded LoadConnect in 2023 and describes the founders as being from Kyrgyzstan.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Faruh Usmanov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "Digital Business names him as the second Kyrgyz co-founder who launched LoadConnect in 2023.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://digitalbusiness.kz/en/2026-09-23/kirgizstantsi-sozdali-servis-dlya-transportnih-kompaniy-v-ssha-i-vishli-na-viruchku-bolee-500-tis-v-god/",
+      "title": "Kyrgyz founders built a service for US trucking companies and passed $500K in revenue",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Digital Business"
+    },
+    {
+      "id": "s2",
+      "url": "https://loadconnect.io/contact",
+      "title": "LoadConnect - Contact",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence"
+      ],
+      "publisher": "LoadConnect"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "The team is based in Central Asia with a legal entity in Astana while selling to North American carriers and dispatchers.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

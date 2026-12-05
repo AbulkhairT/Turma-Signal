@@ -1,0 +1,117 @@
+{
+  "slug": "roamless",
+  "name": "Roamless",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "other"
+  ],
+  "summary": "Global eSIM mobile operator offering pay-as-you-go travel data in many countries through one app.",
+  "description": "Roamless sells a single global eSIM with pay-as-you-go mobile data for travelers. It was founded in 2023 by Turkish entrepreneurs including Emre Demirel and Ali Gazioglu, and later raised a $12M Series A led by Rasmal Ventures. It is reported as San Francisco-based, while its leadership team works from Istanbul.",
+  "founded": 2023,
+  "stage": "series-a",
+  "programs": [],
+  "website": "https://roamless.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Emre Demirel",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "bne IntelliNews names him among the Turkish entrepreneurs who founded Roamless.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Ali Gazioglu",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "bne IntelliNews names him among the Turkish entrepreneurs who founded Roamless.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Asim Alp",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "bne IntelliNews names him among the Turkish entrepreneurs who founded Roamless.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Selim Aykut",
+      "role": "co-founder",
+      "countries": [
+        "TR"
+      ],
+      "basis": "bne IntelliNews names him among the Turkish entrepreneurs who founded Roamless.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.intellinews.com/turkish-entrepreneurs-e-sim-developer-roamless-raises-5mn-in-seed-round-led-by-uae-based-shorooq-329690",
+      "title": "Turkish entrepreneurs' e-SIM developer Roamless raises $5mn in seed round led by UAE-based Shorooq",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "bne IntelliNews"
+    },
+    {
+      "id": "s2",
+      "url": "https://techfundingnews.com/roamless-12m-series-a-global-esim-operator/",
+      "title": "Roamless raises $12M Series A",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Tech Funding News"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "The company is described as Istanbul-based, with its leadership team in Turkey while reported as San Francisco-based.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

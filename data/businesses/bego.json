@@ -1,0 +1,97 @@
+{
+  "slug": "bego",
+  "name": "BeGo",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "ai"
+  ],
+  "summary": "Freight marketplace that matches cargo shippers with truck carriers across Mexico and the US.",
+  "description": "BeGo runs a digital freight platform that connects shippers with trucking capacity in Mexico and the United States, using machine learning to cut empty return trips. It was started in late 2019 by Mexican brothers Ivan Cardenas (CEO) and Jasiel Cardenas (COO) and went through Y Combinator's Winter 2020 batch. Y Combinator lists the company in San Francisco, while most of its staff work in Mexico.",
+  "founded": 2019,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.bego.ai",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Iván Cárdenas",
+      "role": "co-founder",
+      "countries": [
+        "MX"
+      ],
+      "basis": "Bloomberg Línea profiles BeGo as a Silicon Valley startup created by two Mexican brothers, naming Iván as CEO.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Jasiel Cárdenas",
+      "role": "co-founder",
+      "countries": [
+        "MX"
+      ],
+      "basis": "Bloomberg Línea describes Jasiel, the COO, as one of the two Mexican brothers who founded BeGo.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bloomberglinea.com/2022/03/12/estos-mexicanos-en-silicon-valley-reinventan-el-transporte-de-carga-con-machine-learning/",
+      "title": "Estos mexicanos en Silicon Valley reinventan el transporte de carga con machine learning",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Bloomberg Línea"
+    },
+    {
+      "id": "s2",
+      "url": "https://ycombinator.com/companies/be-go",
+      "title": "BeGo",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "At the time of the article BeGo had one team member in San Francisco and most of its staff in Mexico, with a few in Argentina.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

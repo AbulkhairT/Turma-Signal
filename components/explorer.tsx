@@ -312,7 +312,7 @@ export function Explorer({ entries, base, mapProvider }: Props) {
               </Link>
             </nav>
             <Link
-              href="/suggest"
+              href="/list"
               className="btn whitespace-nowrap border border-ink bg-surface text-ink hover:bg-ink hover:text-on-ink"
             >
               <span>
@@ -478,17 +478,17 @@ function SuggestCard({ rail = false }: { rail?: boolean }) {
       className={`flex flex-col justify-between rounded-2xl bg-aurora p-4 text-white shadow-glow ${rail ? "w-[19rem] shrink-0 snap-start" : ""}`}
     >
       <div>
-        <p className="text-base font-bold">Know one we&apos;re missing?</p>
+        <p className="text-base font-bold">Came to the US and built a company?</p>
         <p className="mt-1.5 text-sm text-white/85">
-          This is a growing, source-backed collection, not a complete list. Send
-          a business with a public link and we&apos;ll review it.
+          List it for free in two minutes. A city or the state of your US company
+          is enough.
         </p>
       </div>
       <Link
-        href="/suggest"
+        href="/list"
         className="btn mt-3 self-start bg-white text-[#2E2A8C] hover:bg-white/90"
       >
-        Suggest a business
+        List your company
       </Link>
     </div>
   );

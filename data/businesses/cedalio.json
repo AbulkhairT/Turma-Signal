@@ -1,0 +1,77 @@
+{
+  "slug": "cedalio",
+  "name": "Cedalio",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "fintech",
+    "software"
+  ],
+  "summary": "AI agents that automate accounts payable, procurement and other finance-office work.",
+  "description": "Cedalio builds an AI agent platform for the office of the CFO, automating accounts payable, procurement and related finance tasks. It was founded in 2022 and joined Y Combinator's Summer 2023 batch; YC lists it in San Francisco. CEO Luciana Reznik is a software engineer originally from Argentina, and CTO Guido Marucci Blas is described as Argentinean.",
+  "founded": 2022,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://cedalio.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Luciana Reznik",
+      "role": "co-founder",
+      "countries": [
+        "AR"
+      ],
+      "basis": "Her Y Combinator profile says she is originally from Argentina and has lived in the Bay Area since 2018.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Guido Marucci Blas",
+      "role": "co-founder",
+      "countries": [
+        "AR"
+      ],
+      "basis": "His Y Combinator profile describes him as Argentinean.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/cedalio",
+      "title": "Cedalio",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

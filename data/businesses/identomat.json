@@ -1,0 +1,119 @@
+{
+  "slug": "identomat",
+  "name": "Identomat",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech",
+    "ai",
+    "software"
+  ],
+  "summary": "Online identity verification and KYC service for regulated businesses onboarding customers remotely.",
+  "description": "Identomat provides remote identity verification, helping banks and other regulated firms onboard customers, check credit applicants and prevent identity fraud. It was founded in 2019 by David Lomiashvili, Zura Kotaria and Rezo Imnadze and is described as Georgian-founded. The company raised a $3.2M seed round, keeps its core team in Georgia and has a US office at the University of Illinois Research Park in Champaign.",
+  "founded": 2019,
+  "stage": "seed",
+  "programs": [],
+  "website": "https://identomat.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "US office",
+      "city": "Champaign",
+      "state": "IL",
+      "lat": 40.1164,
+      "lng": -88.2434,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "David Lomiashvili",
+      "role": "co-founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "AIN.UA calls Identomat a Georgian-founded startup and names him among its three co-founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Zura Kotaria",
+      "role": "co-founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "AIN.UA calls Identomat a Georgian-founded startup and names him among its three co-founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Rezo Imnadze",
+      "role": "co-founder",
+      "countries": [
+        "GE"
+      ],
+      "basis": "AIN.UA calls Identomat a Georgian-founded startup and names him among its three co-founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.ain.ua/2022/01/17/georgian-founded-identomat-raises-3-2m",
+      "title": "Georgian-founded Identomat raises $3.2M",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "AIN.UA"
+    },
+    {
+      "id": "s2",
+      "url": "https://researchpark.illinois.edu/identomat/",
+      "title": "Identomat",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "University of Illinois Research Park"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cbw.ge/startup/identomat-on-whats-coming-next-after-raising-32-million-in-investment",
+      "title": "Identomat on what's coming next after raising $3.2 million in investment",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "ties"
+      ],
+      "publisher": "Business Media Georgia (cbw.ge)"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "The founders say their core team is in Georgia while they build a team in the US.",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -114,6 +114,11 @@ export function CompanyCard({ entry, selected, onLocate, onHover, layout = "rail
       <div className="mt-3 flex items-center justify-between gap-2">
         <div className="flex min-w-0 items-center gap-1.5">
           <CategoryBadge category={entry.displayCategory} />
+          {entry.founderSubmitted && (
+            <span className="shrink-0 whitespace-nowrap rounded-full bg-smb-50 px-2 py-0.5 text-xs font-semibold text-smb-700" title="Listed by the founder or owner">
+              Founder-listed
+            </span>
+          )}
           {entry.ties.length > 0 && (
             <span
               className="shrink-0 whitespace-nowrap rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent"

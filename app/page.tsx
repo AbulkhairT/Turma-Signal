@@ -67,7 +67,10 @@ export default function HomePage() {
               appears.
             </p>
           </div>
-          <Link href="/suggest" className="btn shrink-0 bg-white text-[#2E2A8C] hover:bg-white/90">Suggest a business</Link>
+          <div className="flex shrink-0 flex-wrap gap-2">
+            <Link href="/list" className="btn bg-white text-[#2E2A8C] hover:bg-white/90">List your company</Link>
+            <Link href="/suggest" className="btn border border-white/60 text-white hover:bg-white/10">Suggest one</Link>
+          </div>
         </section>
       </div>
     </>

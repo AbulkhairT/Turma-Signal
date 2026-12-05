@@ -130,7 +130,9 @@ export default async function BusinessPage({ params }: PageProps) {
             <div>
               <h2 id="connection-heading" className="text-2xl font-bold">Founder & owner connection</h2>
               <p className="mt-1 text-sm text-ink-muted">
-                Listed only as stated by the cited public sources. We never infer anyone&apos;s origin from a name or language.
+                {business.submittedByFounder
+                  ? `Founder-listed: the founder or owner listed this company on ${business.submittedByFounder.date} and stated where they come from.`
+                  : "Listed only as stated by the cited public sources. We never infer anyone\u2019s origin from a name or language."}
               </p>
             </div>
             <ul className="space-y-3">

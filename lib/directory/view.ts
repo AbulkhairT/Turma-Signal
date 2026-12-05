@@ -43,6 +43,7 @@ export type DirectoryEntry = {
   logo: string | null;
   ties: ForeignTieType[];
   usSince: number | null;
+  founderSubmitted: boolean;
 };
 
 export function toEntry(
@@ -89,6 +90,7 @@ export function toEntry(
     founded: business.founded ?? null,
     logo,
     ties: Array.from(new Set(business.foreignTies.map((tie) => tie.type))),
+    founderSubmitted: Boolean(business.submittedByFounder),
     usSince: business.usSince ?? null,
   };
 }

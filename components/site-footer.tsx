@@ -18,6 +18,7 @@ export function SiteFooter() {
           <ul className="space-y-1">
             <li><Link href="/">Explore the map</Link></li>
             <li><Link href="/jobs">Verified jobs</Link></li>
+            <li><Link href="/list">List your company</Link></li>
             <li><Link href="/suggest">Suggest a business</Link></li>
           </ul>
         </div>

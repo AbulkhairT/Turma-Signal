@@ -169,6 +169,8 @@ export const businessSchema = z
       .default([]),
     /** Year the company opened its US presence or its founder moved to the US, when a source states it. */
     usSince: z.number().int().min(1900).max(2100).optional(),
+    /** Set when the founder or owner listed the company themselves. */
+    submittedByFounder: z.object({ date: isoDate }).optional(),
     lastVerified: isoDate,
     reviewedBy: z.string().min(2),
     status: z.enum(["published", "draft"]),

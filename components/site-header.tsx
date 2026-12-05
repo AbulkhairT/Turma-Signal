@@ -28,9 +28,9 @@ export function SiteHeader() {
             Jobs
           </Link>
           <ThemeToggle />
-          <Link href="/suggest" className="btn ml-1 whitespace-nowrap border border-ink bg-surface text-ink hover:bg-ink hover:text-on-ink">
+          <Link href="/list" className="btn ml-1 whitespace-nowrap border border-ink bg-surface text-ink hover:bg-ink hover:text-on-ink">
             <span>
-              Add<span className="hidden sm:inline"> a business</span>
+              List<span className="hidden sm:inline"> your company</span>
             </span>
           </Link>
         </nav>

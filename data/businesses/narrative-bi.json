@@ -1,0 +1,83 @@
+{
+  "slug": "narrative-bi",
+  "name": "Narrative BI",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "No-code analytics tool that turns marketing and growth data into plain-language insights.",
+  "description": "Narrative BI offers an augmented analytics platform that automatically converts raw data from growth and marketing tools into written narratives and alerts, and later added an AI data analyst. It was founded by Michael Rumiantsau, a Belarusian entrepreneur living in the US, and launched its beta in 2021. The company is based in San Francisco and raised a $1.2M pre-seed round from Eastern European investors.",
+  "founded": 2021,
+  "stage": "pre-seed",
+  "programs": [],
+  "website": "https://www.narrative.bi",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Michael Rumiantsau",
+      "role": "founder",
+      "countries": [
+        "BY"
+      ],
+      "basis": "UADN describes Narrative BI as Belarusian-founded and identifies Rumiantsau as a Belarusian now living in the USA.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://uadn.net/?p=38459",
+      "title": "Belarusian-founded Narrative BI raises $1.2 million in the US from Eastern European investors",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "ties"
+      ],
+      "publisher": "UADN"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.narrative.bi/post/narrative-bi-raises-pre-seed-funding",
+      "title": "Narrative BI Raises $1,2M in Pre-seed Funding",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence"
+      ],
+      "publisher": "Narrative BI"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The Belarusian founder moved to the US and runs the company from San Francisco.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "dressx",
+  "name": "DRESSX",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "design",
+    "ecommerce",
+    "media"
+  ],
+  "summary": "Digital fashion company selling virtual clothing for photos, games and AR experiences.",
+  "description": "DRESSX sells digital-only garments that customers can wear in photos, AR filters and virtual worlds, and partners with fashion brands on digital collections. It was founded in Los Angeles in 2020 by Ukrainian entrepreneurs Daria Shapovalova and Natalia Modenova, who earlier organized Kyiv fashion events. The company has raised venture funding including a $15M raise in 2023.",
+  "founded": 2020,
+  "programs": [],
+  "website": "https://dressx.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Los Angeles",
+      "state": "CA",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Daria Shapovalova",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "The Kyiv Independent profiles her as a Ukrainian entrepreneur whose career began in Ukraine before she moved to the US.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Natalia Modenova",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "The Kyiv Independent and Wikipedia describe her as a Ukrainian entrepreneur and co-founder.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://kyivindependent.com/how-two-female-entrepreneurs-from-ukraine-are-reshaping-the-fashion-industry",
+      "title": "How two female entrepreneurs from Ukraine are reshaping the fashion industry",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "ties"
+      ],
+      "publisher": "The Kyiv Independent"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/DRESSX",
+      "title": "DRESSX",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Wikipedia"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "Shapovalova moved from Ukraine to the US in 2017 and the company was later founded in Los Angeles.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

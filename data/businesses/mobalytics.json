@@ -1,0 +1,96 @@
+{
+  "slug": "mobalytics",
+  "name": "Mobalytics",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software",
+    "media"
+  ],
+  "summary": "Gaming performance analytics platform that scores players' skills and coaches them to improve in popular titles.",
+  "description": "Mobalytics is an online assistant for competitive gamers that analyzes match data, rates a player's skills with its Gamer Performance Index and suggests how to improve in games such as League of Legends and Valorant. It was co-founded in 2016 by Ukrainians Bohdan Suchyk and Mykola Lobanov together with Amine Issa, and won TechCrunch Disrupt's Startup Battlefield that year. The company is based in the Los Angeles area (Marina del Rey, California) and runs a remote team across several countries.",
+  "founded": 2016,
+  "stage": "series-a",
+  "programs": [],
+  "website": "https://mobalytics.gg",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Marina del Rey",
+      "state": "CA",
+      "lat": 33.9803,
+      "lng": -118.4517,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Bogdan Suchyk",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA identifies Suchyk as one of Mobalytics' two Ukrainian founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Mykola Lobanov",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "AIN.UA identifies Lobanov as one of Mobalytics' two Ukrainian founders.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.ain.ua/2020/07/22/mobalytics-raises-11-million",
+      "title": "Mobalytics raises $11 million",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "ties"
+      ],
+      "publisher": "AIN.UA"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Mobalytics",
+      "title": "Mobalytics",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Wikipedia"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "The Ukrainian-founded company has a Los Angeles head office while most of its remote team works from other countries.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

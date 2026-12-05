@@ -1,0 +1,111 @@
+{
+  "slug": "aisdr",
+  "name": "AiSDR",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ai",
+    "software"
+  ],
+  "summary": "AI sales development rep that prospects, writes personalized outreach and books meetings for B2B teams.",
+  "description": "AiSDR offers an AI agent that handles outbound sales prospecting: it researches leads, runs personalized email campaigns, answers objections and books meetings for human sellers. It was founded in 2023 by brothers Yuriy and Oleg Zaremba, Ukrainian entrepreneurs who previously built and sold AXDRAFT. The Y Combinator-backed company is based in San Francisco with team members in Ukraine and Poland.",
+  "founded": 2023,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://aisdr.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yuriy Zaremba",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "UADN describes AiSDR as a US-based company founded by two Ukrainian entrepreneurs, the Zaremba brothers.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "person": "Oleg Zaremba",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "UADN describes AiSDR as a US-based company founded by two Ukrainian entrepreneurs, the Zaremba brothers.",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://uadn.net/?p=40028",
+      "title": "US-based, Ukrainian-founded AI startup raises $3 million three months after launch",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "UADN"
+    },
+    {
+      "id": "s2",
+      "url": "https://ycombinator.com/companies/aisdr",
+      "title": "AiSDR",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category",
+        "connection",
+        "ties"
+      ],
+      "publisher": "Y Combinator"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.ain.ua/2023/11/29/ukrainian-ai-startup-aisdr-raises-3m",
+      "title": "Ukrainian AI startup AiSDR raises $3M",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "AIN.UA"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "San Francisco company whose team is spread across the US, Ukraine and Poland.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

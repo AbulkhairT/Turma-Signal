@@ -1,0 +1,107 @@
+{
+  "slug": "scentbird",
+  "name": "Scentbird",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "ecommerce",
+    "beauty"
+  ],
+  "summary": "Monthly subscription service that ships travel-size designer fragrances to members.",
+  "description": "Scentbird runs a subscription that sends customers a monthly vial of a designer or niche fragrance so they can try scents before buying full bottles. It was launched in 2014 by Mariya Nurislamova, Sergey Gusev and Andrei Rebrov, Russian entrepreneurs who settled in New York City, and went through Y Combinator. The company is based in New York.",
+  "founded": 2014,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://www.scentbird.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Mariya Nurislamova",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "East-West Digital News describes the three Scentbird founders as Russian startup entrepreneurs now living in New York City.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Sergey Gusev",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "Named by East-West Digital News among the Russian entrepreneurs who founded Scentbird.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Andrei Rebrov",
+      "role": "co-founder",
+      "countries": [
+        "RU"
+      ],
+      "basis": "Named by East-West Digital News among the Russian entrepreneurs who founded Scentbird.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ewdn.com/?p=35592",
+      "title": "New York startup 'opens the world of fragrance' – with a touch of Russian love",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "ties"
+      ],
+      "publisher": "East-West Digital News"
+    },
+    {
+      "id": "s2",
+      "url": "https://techcrunch.com/2015/08/10/y-combinator-backed-scentbird-aims-to-help-men-smell-better",
+      "title": "Y Combinator-backed Scentbird aims to help men smell better",
+      "accessed": "2026-12-04",
+      "supports": [
+        "category",
+        "existence"
+      ],
+      "publisher": "TechCrunch"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founders are described as Russian entrepreneurs who moved to and live in New York City, where they built the company.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

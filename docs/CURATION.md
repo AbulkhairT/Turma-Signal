@@ -54,6 +54,16 @@ only a Delaware registration or mailbox, or no public sources.
 Added: Speko, Humanola, Datatruck, Silkroad Innovation Hub, IOMETE, Chatfuel, Polygraf AI, Tailbox, Cognizo,
 Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robotics, Rette, Chicago Eurasian Hub.
 
+## Added 4 December 2026 (night): conferences and diaspora communities
+
+Checked Finovate demo companies (2025-2026), Ukrainian tech events and press (TechCrunch Disrupt, CES, Startup Fund
+demo days, AIN.UA, dot.LA), Central Asian and Caucasus events (Astana Hub and IT Park pavilions, Silkroad Venture
+Summit, SelectUSA delegations) and Russian-speaking, Belarusian and Baltic founder communities. About 70 names were
+checked; 14 met the rules. Finovate pages never state founders' origins, so none of its demo companies qualified.
+
+Added: Valinor Discovery, Testlio, Scentbird, Narrative BI, Synder, Giraffe360, Geek Ventures, Mobalytics,
+Thermopylae Aerospace, AiSDR, Jome, DRESSX, GameTree, Sota.
+
 ## Listed now
 
 - 10Web (Newark, DE; AM; ties: run-from-abroad)
@@ -62,6 +72,7 @@ Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robot
 - Acclaim (Miami, FL; RU; ties: founded-abroad)
 - Activeloop (Mountain View, CA; AM; ties: —)
 - Afro Deli (Minneapolis, MN; SO; ties: —)
+- AiSDR (San Francisco, CA; UA; ties: run-from-abroad)
 - Aldente AI (Los Angeles, CA; KZ; ties: —)
 - Alma (San Francisco, CA; KG, KZ; ties: —)
 - Arbuz (Mountain View, CA; UZ; ties: —)
@@ -94,6 +105,7 @@ Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robot
 - Defex Robotics (San Francisco, CA; UZ; ties: —)
 - Deus Robotics (Palo Alto, CA; UA; ties: founded-abroad)
 - Docus (Wilmington, DE; AM; ties: run-from-abroad)
+- DRESSX (Los Angeles, CA; UA; ties: founder-relocated)
 - each::labs (San Francisco, CA; TR; ties: —)
 - Ekho Labs (New York, NY; KZ; ties: —)
 - El Tejaban Mexican Grill (Richfield, MN; MX; ties: —)
@@ -106,7 +118,10 @@ Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robot
 - FitFindAI (Chicago, IL; AZ; ties: —)
 - Fleetmule (Palo Alto, CA; UZ; ties: founder-relocated)
 - Frullino (Bellaire, TX; KZ; ties: founder-relocated)
+- GameTree (Los Angeles, CA; UA; ties: founder-relocated)
+- Geek Ventures (New York, NY; BY; ties: founder-relocated)
 - Georgian Bakery & Café (Philadelphia, PA; GE; ties: —)
+- Giraffe360 (Miami, FL; LV; ties: founded-abroad)
 - Golden Valley (Phoenix, AZ; UZ; ties: founder-relocated)
 - HarborSite (Boston, MA; AM; ties: —)
 - Hillclimb (San Francisco, CA; KZ; ties: —)
@@ -116,6 +131,7 @@ Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robot
 - Infisical (San Francisco, CA; UA; ties: —)
 - Intelinair (Indianapolis, IN; AM; ties: —)
 - IOMETE (San Francisco, CA; AZ; ties: —)
+- Jome (Austin, TX; UA; ties: founded-abroad)
 - Kavsar (Pittsburgh, PA; UZ; ties: founder-relocated)
 - Khaluna (Minneapolis, MN; LA; ties: —)
 - Kiwibot (Miami, FL; CO; ties: founded-abroad)
@@ -134,10 +150,12 @@ Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robot
 - Marani (Rego Park (Queens), NY; GE; ties: —)
 - Mentium (Austin, TX; KG; ties: —)
 - Minicor (San Francisco, CA; NG; ties: —)
+- Mobalytics (Marina del Rey, CA; UA; ties: run-from-abroad)
 - Mógū Modern Chinese Kitchen (Farmingdale, NY; CN; ties: —)
 - Moises (Salt Lake City, UT; BR; ties: run-from-abroad, founder-relocated)
 - Nace AI (Palo Alto, CA; KZ; ties: founder-relocated)
 - Nargis Cafe (Brooklyn, NY; UZ; ties: —)
+- Narrative BI (San Francisco, CA; BY; ties: founder-relocated)
 - Nashville Coop (Richfield, MN; ET; ties: —)
 - Netris (Santa Clara, CA; AM; ties: —)
 - NineNineSix.ai (Emeryville, CA; KG; ties: —)
@@ -170,29 +188,35 @@ Awesomic, Refine, Principle, each::labs, Ubicloud, Eloquent AI, Talp, Deus Robot
 - Rette (Menlo Park, CA; KZ; ties: founded-abroad)
 - Robutler (San Francisco, CA; UA; ties: —)
 - Samarkand (Aurora, CO; UZ; ties: —)
+- Scentbird (New York, NY; RU; ties: founder-relocated)
 - Scylla AI (Austin, TX; AM; ties: —)
 - Shokolad (Chicago, IL; UA; ties: —)
 - Silk Way (Philadelphia, PA; KZ; ties: founder-relocated)
 - Silkroad Innovation Hub (Menlo Park, CA; UZ; ties: founder-relocated)
 - Siml (San Francisco, CA; KG; ties: founder-relocated)
 - SoloLearn (San Francisco, CA; AM; ties: founded-abroad)
+- Sota (Los Angeles, CA; UA; ties: founder-relocated)
 - Spaceflow (San Francisco, CA; TR; ties: —)
 - Speko (San Francisco, CA; UZ; ties: founder-relocated)
 - Starship Technologies (San Francisco, CA; EE; ties: founded-abroad)
 - SuperAnnotate (San Francisco, CA; AM; ties: founded-abroad)
 - Surfaice (Palo Alto, CA; KZ; ties: —)
 - Surgent (San Francisco, CA; UZ; ties: founder-relocated)
+- Synder (San Francisco, CA; BY; ties: —)
 - Tailbox (Cambridge, MA; AZ; ties: —)
 - Talp (San Francisco, CA; TR; ties: founder-relocated)
 - Taste of Samarkand (Rego Park (Queens), NY; UZ; ties: —)
+- Testlio (Austin, TX; EE; ties: run-from-abroad)
 - The Bakero (Sarasota, FL; UA; ties: founder-relocated)
 - Theneo (Seattle, WA; GE; ties: founded-abroad)
+- Thermopylae Aerospace (Hawthorne, CA; UA; ties: founder-relocated)
 - Tilion (San Francisco, CA; BD, IN; ties: —)
 - Tractian (Atlanta, GA; BR; ties: founded-abroad, founder-relocated)
 - TrustExam.ai (Palo Alto, CA; KZ; ties: founded-abroad)
 - Twin Hot Dogs (Brooklyn, NY; UA; ties: founder-relocated)
 - Twolabs (San Francisco, CA; UZ; ties: —)
 - Ubicloud (San Francisco, CA; TR; ties: run-from-abroad)
+- Valinor Discovery (Salt Lake City, UT; KZ; ties: —)
 - Velum Labs (San Francisco, CA; CL; ties: —)
 - Verdure (Atlanta, GA; ET; ties: —)
 - Waveye (Palo Alto, CA; AM; ties: —)

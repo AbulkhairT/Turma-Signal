@@ -1,0 +1,95 @@
+{
+  "slug": "thermopylae-aerospace",
+  "name": "Thermopylae Aerospace",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "manufacturing",
+    "other"
+  ],
+  "summary": "Defense-tech startup building low-cost, tube-launched interceptor drones to bring down attack drones like the Shahed.",
+  "description": "Thermopylae Aerospace develops a foldable, thermally guided quadcopter interceptor launched from a tube, aimed at destroying long-range attack drones at a unit cost under $10,000. It was launched in 2025 by Ukrainian-born engineer Yehor Balytskyi with co-founders including Carter Scherer, and raised pre-seed funding backed by Naval Ravikant. After starting in a San Francisco hardware lab, the company moved its R&D to Hawthorne, California.",
+  "founded": 2025,
+  "stage": "pre-seed",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Hawthorne",
+      "state": "CA",
+      "lat": 33.9164,
+      "lng": -118.3526,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Yehor Balytskyi",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "DroneLife describes the CEO as a Ukrainian-born engineer who grew up in Ukraine and left at 17.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://dronelife.com/2026/07/09/startup-aims-to-make-drone-attacks-too-expensive-to-wage/",
+      "title": "Startup aims to make drone attacks too expensive to wage",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "ties"
+      ],
+      "publisher": "DroneLife"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.tectonicdefense.com/exclusive-ukrainian-led-interceptor-startup-raises-1-6m-in-pre-seed-funding/",
+      "title": "Exclusive: Ukrainian-led interceptor startup raises $1.6M in pre-seed funding",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence",
+        "category"
+      ],
+      "publisher": "Tectonic"
+    },
+    {
+      "id": "s3",
+      "url": "https://dev.ua/en/news/thermopylae-1764252262",
+      "title": "Thermopylae raises $1.6M",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "existence"
+      ],
+      "publisher": "dev.ua"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The founder left Ukraine as a teenager and built the company in California.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

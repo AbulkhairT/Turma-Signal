@@ -1,0 +1,94 @@
+{
+  "slug": "testlio",
+  "name": "Testlio",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "software"
+  ],
+  "summary": "Managed software testing platform that pairs clients with a global network of freelance testers.",
+  "description": "Testlio provides managed app and software testing using a vetted global community of freelance testers. It was co-founded by Kristel and Marko Kruustük, who are from Tallinn, Estonia, after winning a hackathon, and was hatched at the first Techstars Austin accelerator in 2013. The company describes Austin, Texas as its US home base and also keeps a Tallinn office.",
+  "programs": [
+    "Techstars"
+  ],
+  "website": "https://testlio.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Austin",
+      "state": "TX",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Kristel Kruustük",
+      "role": "co-founder",
+      "countries": [
+        "EE"
+      ],
+      "basis": "Testlio's own blog says the cofounders are from Tallinn, Estonia.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Marko Kruustük",
+      "role": "co-founder",
+      "countries": [
+        "EE"
+      ],
+      "basis": "Testlio's own blog says the cofounders are from Tallinn, Estonia.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://testlio.com/blog/testlio-returns-to-its-austin-roots-with-a-twist",
+      "title": "Testlio returns to its Austin roots with a twist",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "Testlio"
+    },
+    {
+      "id": "s2",
+      "url": "https://estonianworld.com/people/kristel-kruustuk-a-cofounder-of-testlio-testing-is-my-passion/",
+      "title": "Kristel Kruustük, a cofounder of Testlio: testing is my passion",
+      "accessed": "2026-12-04",
+      "supports": [
+        "existence",
+        "category",
+        "ties"
+      ],
+      "publisher": "Estonian World"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "run-from-abroad",
+      "note": "At the time of the interview most of Testlio's staff worked from its Tallinn office while it also had a US presence.",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ]
+}

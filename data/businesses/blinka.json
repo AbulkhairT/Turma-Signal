@@ -1,0 +1,63 @@
+{
+  "slug": "blinka",
+  "name": "Blinka",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech"
+  ],
+  "summary": "Business banking for US-incorporated companies whose teams and vendors are located abroad.",
+  "description": "Blinka offers remote US dollar business accounts, low-cost international transfers, treasury yield and corporate cards for companies that are incorporated in the US but operate globally. It is part of Y Combinator's Fall 2026 batch and is listed in San Francisco. CEO Juan Pablo Linares, a Colombian former M&A and litigation lawyer, co-founded it with CTO Sebastian Linares.",
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://blinka.co",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Juan Pablo Linares",
+      "role": "co-founder",
+      "countries": [
+        "CO"
+      ],
+      "basis": "His Y Combinator founder profile describes him as Colombian.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/blinka",
+      "title": "Blinka",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

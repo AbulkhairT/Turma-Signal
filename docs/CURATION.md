@@ -64,6 +64,17 @@ checked; 14 met the rules. Finovate pages never state founders' origins, so none
 Added: Valinor Discovery, Testlio, Scentbird, Narrative BI, Synder, Giraffe360, Geek Ventures, Mobalytics,
 Thermopylae Aerospace, AiSDR, Jome, DRESSX, GameTree, Sota.
 
+## Added 5 December 2026: state-level rule and more founder communities
+
+From now on a company can be listed with only a city or a state, as long as a source says where a founder is from.
+This round looked at Ukrainian founders in Los Angeles and New York, and at Latin American and Turkish founders in Y Combinator.
+Three of the new companies (Blinka, Coco Wallet, Cedalio) are backed only by a YC founder profile. A second source would make them stronger.
+
+Added: Super Dispatch, Nakta, ITRex Group, BeGo, Blinka, Coco Wallet, Cedalio, Avocademy.
+
+Founder-listed companies (sent in through /list) carry a "Founder-listed" badge. The founder's own statement is
+their source, and Compass checks the website before publishing.
+
 ## Listed now
 
 - 10Web (Newark, DE; AM; ties: run-from-abroad)
@@ -80,18 +91,23 @@ Thermopylae Aerospace, AiSDR, Jome, DRESSX, GameTree, Sota.
 - Armeta (San Francisco, CA; KZ; ties: run-from-abroad)
 - askAlem (San Francisco, CA; KZ; ties: founder-relocated)
 - Async (Middletown, DE; AM; ties: founded-abroad)
+- Avocademy (Miami, FL; AR; ties: —)
 - Awesomic (San Francisco, CA; UA; ties: founded-abroad)
+- BeGo (San Francisco, CA; MX; ties: run-from-abroad)
 - Biodock (Austin, TX; KZ; ties: —)
+- Blinka (San Francisco, CA; CO; ties: —)
 - BlueQubit (San Francisco, CA; AM; ties: —)
 - Bolder Apps (Miami, FL; UZ; ties: —)
 - Call2action.ai (Palo Alto, CA; KZ; ties: —)
 - Caravan (Citrus Heights, CA; UZ; ties: —)
+- Cedalio (San Francisco, CA; AR; ties: —)
 - CerebraAI (Palo Alto, CA; KZ; ties: founded-abroad, founder-relocated)
 - Chama Mama (New York, NY; GE; ties: —)
 - Chatfuel (San Francisco, CA; RU; ties: founder-relocated)
 - Chaykhana (Pittsburgh, PA; UZ; ties: founder-relocated)
 - Chicago Eurasian Hub (Chicago, IL; KG; ties: —)
 - Clarity AI (New York, NY; ES; ties: —)
+- Coco Wallet (New York, NY; VE; ties: —)
 - CodeSignal (San Francisco, CA; AM; ties: —)
 - Cognizo (New York, NY; TR; ties: —)
 - Command Center (San Francisco, CA; KZ; ties: —)
@@ -131,6 +147,7 @@ Thermopylae Aerospace, AiSDR, Jome, DRESSX, GameTree, Sota.
 - Infisical (San Francisco, CA; UA; ties: —)
 - Intelinair (Indianapolis, IN; AM; ties: —)
 - IOMETE (San Francisco, CA; AZ; ties: —)
+- ITRex Group (Santa Monica, CA; UA; ties: founder-relocated)
 - Jome (Austin, TX; UA; ties: founded-abroad)
 - Kavsar (Pittsburgh, PA; UZ; ties: founder-relocated)
 - Khaluna (Minneapolis, MN; LA; ties: —)
@@ -151,9 +168,10 @@ Thermopylae Aerospace, AiSDR, Jome, DRESSX, GameTree, Sota.
 - Mentium (Austin, TX; KG; ties: —)
 - Minicor (San Francisco, CA; NG; ties: —)
 - Mobalytics (Marina del Rey, CA; UA; ties: run-from-abroad)
+- Moises (Salt Lake City, UT; BR; ties: founder-relocated, run-from-abroad)
 - Mógū Modern Chinese Kitchen (Farmingdale, NY; CN; ties: —)
-- Moises (Salt Lake City, UT; BR; ties: run-from-abroad, founder-relocated)
 - Nace AI (Palo Alto, CA; KZ; ties: founder-relocated)
+- Nakta (Chicago, IL; KG; ties: —)
 - Nargis Cafe (Brooklyn, NY; UZ; ties: —)
 - Narrative BI (San Francisco, CA; BY; ties: founder-relocated)
 - Nashville Coop (Richfield, MN; ET; ties: —)
@@ -199,6 +217,7 @@ Thermopylae Aerospace, AiSDR, Jome, DRESSX, GameTree, Sota.
 - Spaceflow (San Francisco, CA; TR; ties: —)
 - Speko (San Francisco, CA; UZ; ties: founder-relocated)
 - Starship Technologies (San Francisco, CA; EE; ties: founded-abroad)
+- Super Dispatch (Kansas City, MO; UZ; ties: —)
 - SuperAnnotate (San Francisco, CA; AM; ties: founded-abroad)
 - Surfaice (Palo Alto, CA; KZ; ties: —)
 - Surgent (San Francisco, CA; UZ; ties: founder-relocated)

@@ -1,0 +1,64 @@
+{
+  "slug": "coco-wallet",
+  "name": "Coco Wallet",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "fintech"
+  ],
+  "summary": "Stablecoin-powered money app for sending, spending, saving and earning in digital dollars.",
+  "description": "Coco Wallet is a global money app that lets people hold and move digital dollars backed by stablecoins, aiming to offer borderless accounts without traditional banks. It was founded in 2019, went through Y Combinator's Summer 2019 batch and is listed in New York City. Co-founder Victor Charles describes himself on his YC profile as Venezuelan; Kevin Charles and Francisco José Martín Toro are the other founders.",
+  "founded": 2019,
+  "programs": [
+    "Y Combinator"
+  ],
+  "website": "https://cocowallet.app",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Victor Charles",
+      "role": "co-founder",
+      "countries": [
+        "VE"
+      ],
+      "basis": "His Y Combinator founder profile calls him a Venezuelan who has built crypto products since 2014.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ycombinator.com/companies/coco-wallet",
+      "title": "Coco Wallet",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "Y Combinator"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

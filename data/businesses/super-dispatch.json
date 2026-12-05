@@ -1,0 +1,84 @@
+{
+  "slug": "super-dispatch",
+  "name": "Super Dispatch",
+  "formerNames": [],
+  "category": "startup",
+  "storefront": false,
+  "industries": [
+    "logistics",
+    "software"
+  ],
+  "summary": "Kansas City software platform that digitizes dispatch, paperwork and payments for car-hauling carriers and shippers.",
+  "description": "Super Dispatch builds software for the auto transport industry, letting carriers and shippers manage vehicle shipments, electronic inspection paperwork, tracking and payments in one app and web platform. It was started by Bek Abdullayev, who grew up in Uzbekistan, and launched around 2013-2014. The company is based in Kansas City, Missouri.",
+  "founded": 2014,
+  "programs": [],
+  "website": "https://superdispatch.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Kansas City",
+      "state": "MO",
+      "lat": 39.0997,
+      "lng": -94.5786,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Bek Abdullayev",
+      "role": "founder",
+      "countries": [
+        "UZ"
+      ],
+      "basis": "KBIA/KCUR reporting profiles Abdullayev as the Kansas City entrepreneur behind Super Dispatch and says he grew up in Uzbekistan.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.kbia.org/post/how-one-kansas-city-entrepreneur-helped-trucking-industry-solve-paper-problem",
+      "title": "How One Kansas City Entrepreneur Helped Trucking Industry Solve Paper Problem",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence"
+      ],
+      "publisher": "KBIA / KCUR"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cbinsights.com/company/super-dispatch",
+      "title": "Super Dispatch company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CB Insights"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.caplight.com/company/superdispatch",
+      "title": "Super Dispatch (Series A, $16M, led by BlackRock and Fin Capital)",
+      "accessed": "2026-12-04",
+      "supports": [
+        "category"
+      ],
+      "publisher": "Caplight"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

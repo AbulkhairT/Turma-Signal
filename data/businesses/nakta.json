@@ -1,0 +1,71 @@
+{
+  "slug": "nakta",
+  "name": "Nakta",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": [
+    "food-and-drink"
+  ],
+  "summary": "Small Chicago-area producer of kymyz, the Kyrgyz fermented mare's milk drink, run by two cousins from Kyrgyzstan.",
+  "description": "Nakta makes kymyz, a traditional fermented mare's milk drink, from milk produced by the founders' own mares on a farm in Indiana and processed in Chicago. It was started by cousins Asan Maksatov, born in Bishkek, and Askar Satarov, born in Toktogul, after the idea took shape in 2022. Its customers are mainly Central Asian, Mongolian and Tatar communities in the US.",
+  "programs": [],
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Production",
+      "city": "Chicago",
+      "state": "IL",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Asan Maksatov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "24.kg quotes Maksatov saying he was born in Bishkek and describes him producing kymyz in the US with his cousin.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "person": "Askar Satarov",
+      "role": "co-founder",
+      "countries": [
+        "KG"
+      ],
+      "basis": "24.kg says Maksatov's cousin Satarov was born in Toktogul, Kyrgyzstan, and handles production.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://24.kg/english/337624_Kymyz_across_the_ocean_How_two_cousins_produce_national_drink_in_the_USA/",
+      "title": "Kymyz across the ocean: How two cousins produce national drink in the USA",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "24.kg"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published"
+}

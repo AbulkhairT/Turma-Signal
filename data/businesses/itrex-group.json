@@ -1,0 +1,82 @@
+{
+  "slug": "itrex-group",
+  "name": "ITRex Group",
+  "formerNames": [],
+  "category": "smb",
+  "storefront": false,
+  "industries": [
+    "software",
+    "ai"
+  ],
+  "summary": "Santa Monica software development firm building AI, data, cloud and custom software for enterprises.",
+  "description": "ITRex Group is a software engineering company that builds AI, data analytics, IoT, cloud and custom software products for clients in sectors such as healthcare, retail, education and logistics. CB Insights lists it as founded in 2009 and headquartered in Santa Monica, California. Co-founder and chief commercial officer Artem Kudymovskyy was profiled by dot.LA in 2023 among a group of Ukrainian citizens building companies in Los Angeles.",
+  "founded": 2009,
+  "programs": [],
+  "website": "https://itrexgroup.com",
+  "publicContact": {},
+  "locations": [
+    {
+      "label": "Headquarters",
+      "city": "Santa Monica",
+      "state": "CA",
+      "lat": 34.0195,
+      "lng": -118.4912,
+      "precision": "city"
+    }
+  ],
+  "workArrangements": [],
+  "connections": [
+    {
+      "person": "Artem Kudymovskyy",
+      "role": "co-founder",
+      "countries": [
+        "UA"
+      ],
+      "basis": "dot.LA's 2023 article on Ukrainian founders in Los Angeles names Artem Kudymovskyy among the founders from Ukraine.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://dot.la/ukrainian-founders-2659331272.html",
+      "title": "Why These Ukrainian Entrepreneurs Are Making LA Their Home",
+      "accessed": "2026-12-04",
+      "supports": [
+        "connection",
+        "ties"
+      ],
+      "publisher": "dot.LA"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cbinsights.com/company/itrex",
+      "title": "ITRex - Company profile",
+      "accessed": "2026-12-04",
+      "supports": [
+        "location",
+        "existence",
+        "category"
+      ],
+      "publisher": "CB Insights"
+    }
+  ],
+  "hiring": {
+    "status": "unknown"
+  },
+  "jobs": [],
+  "lastVerified": "2026-12-04",
+  "reviewedBy": "AI-assisted research - pending maintainer confirmation",
+  "status": "published",
+  "foreignTies": [
+    {
+      "type": "founder-relocated",
+      "note": "The article says Kudymovskyy moved to Los Angeles in 2012 and built ITRex Group there.",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ]
+}

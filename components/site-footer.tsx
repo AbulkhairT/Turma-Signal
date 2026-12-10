@@ -8,7 +8,9 @@ export function SiteFooter() {
         <div className="max-w-md space-y-2 text-ink-soft">
           <p className="text-base font-bold text-ink">{site.name}</p>
           <p>
-            A growing directory run by the team behind {site.partner.name}. Every listing cites public sources for its
+            A growing directory run by the team behind{" "}
+            <a href={site.partner.url} className="font-semibold text-ink">{site.partner.name}</a>, a bilingual
+            (English and Russian) tax preparation and bookkeeping practice. Every listing cites public sources for its
             founder or owner connection; listing is free and does not imply endorsement by or affiliation with any
             listed company.
           </p>
@@ -27,6 +29,7 @@ export function SiteFooter() {
           <ul className="space-y-1">
             <li><Link href="/about">Categories & sourcing</Link></li>
             <li><Link href="/privacy">Privacy</Link></li>
+            <li><a href={site.partner.url}>Compass Accounting and Tax</a></li>
             <li><Link href="/suggest?kind=correction">Report incorrect information</Link></li>
           </ul>
         </div>

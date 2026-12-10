@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { CategoryBadge } from "@/components/badges";
 import { JobsBoard } from "@/components/jobs-board";
@@ -7,10 +8,7 @@ import { getPublishedBusinesses } from "@/lib/directory/data";
 import { STALE_AFTER_DAYS } from "@/lib/directory/format";
 import { toJobViews } from "@/lib/directory/view";
 
-export const metadata: Metadata = {
-  title: "Jobs",
-  description: "Verified openings at listed startups and businesses, each linked to its original source."
-};
+export const metadata: Metadata = pageMeta("/jobs", "Jobs at Immigrant-Founded US Companies", "Verified job openings at US startups and small businesses founded by immigrants, each linked to the company's own careers page and checked by hand.");
 
 export default function JobsPage() {
   const businesses = getPublishedBusinesses();

@@ -13,6 +13,7 @@ import { formatDate, hostname } from "@/lib/directory/format";
 import { industryLabel } from "@/lib/directory/industries";
 import { STAGE_LABELS, WORK_ARRANGEMENT_LABELS, FOREIGN_TIE_LABELS } from "@/lib/directory/schema";
 import { stateName } from "@/lib/directory/us-states";
+import { businessDescription, businessJsonLd, businessTitle, JsonLd, pageMeta } from "@/lib/seo";
 import { getTurnstileSiteKey, isSubmissionStorageConfigured } from "@/lib/submissions/config";
 
 export const dynamicParams = false;
@@ -27,7 +28,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const business = getPublishedBusiness(slug);
   if (!business) return {};
-  return { title: business.name, description: business.summary };
+  const meta = pageMeta(`/businesses/${business.slug}`, businessTitle(business), businessDescription(business), true);
+  return { ...meta, openGraph: { ...meta.openGraph, type: "profile" as const } };
+
 }
 
 const ROLE_LABELS = { founder: "Founder", "co-founder": "Co-founder", owner: "Owner", "co-owner": "Co-owner", "founding-family": "Founding family" } as const;
@@ -53,6 +56,7 @@ export default async function BusinessPage({ params }: PageProps) {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+      <JsonLd data={businessJsonLd(business, logoFor(business.slug))} />
       <nav aria-label="Breadcrumb" className="mb-6 text-sm">
         <Link href="/" className="text-ink-soft">← Back to the directory</Link>
       </nav>

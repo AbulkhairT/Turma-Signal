@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { ListingForm } from "@/components/forms/listing-form";
 import { getTurnstileSiteKey } from "@/lib/submissions/config";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "List your company",
-  description: "Founders and owners who came to the US from abroad can list their company on the map for free."
-};
+export const metadata: Metadata = pageMeta("/list", "List Your Company for Free", "Founders and owners who came to the US from abroad can add their startup, business or shop to the Turma Signal map for free. A city is enough.");
 
 export default function ListPage() {
   return (

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Privacy",
-  description: "What the directory stores, who can see it and how long it is kept."
-};
+export const metadata: Metadata = pageMeta(
+  "/privacy",
+  "Privacy Policy",
+  "What Turma Signal stores when you browse, suggest a business or express interest in a company, who can see it, how long it is kept and how to remove it."
+);
 
 export default function PrivacyPage() {
   return (

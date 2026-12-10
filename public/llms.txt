@@ -1,0 +1,18 @@
+# Turma Signal
+
+> A source-backed, hand-reviewed directory and map of US startups, small and medium businesses and local shops founded or owned by people who came to the US from abroad, plus foreign companies that opened a US arm. It began with founders from the former Soviet republics and now covers every country. Every listing cites the public sources for its founder or owner connection. Visa types and immigration status are never recorded.
+
+Turma Signal is run by the team behind Compass Accounting and Tax (TurmaFinTech LLC, doing business as Compass Accounting and Tax), a bilingual English and Russian tax preparation and bookkeeping practice: https://www.compass360.tax/
+
+## Key pages
+
+- [Directory and map](https://turma-signal.vercel.app/): filter listings by category, industry, founders' country or language, and US state
+- [Verified jobs](https://turma-signal.vercel.app/jobs): openings at listed companies, linked to each company's own careers page
+- [How it works](https://turma-signal.vercel.app/about): categories, inclusion rules and sourcing
+- [List your company](https://turma-signal.vercel.app/list): free listing for founders and owners
+- [Suggest a business or correction](https://turma-signal.vercel.app/suggest)
+- [Sitemap](https://turma-signal.vercel.app/sitemap.xml): every business profile page
+
+## Related
+
+- [Compass Accounting and Tax](https://www.compass360.tax/): tax returns (1040, 1040-NR, 1065), bookkeeping and catch-up, and business registration for small businesses, E-2, L-1 and foreign-owned companies, in English and Russian

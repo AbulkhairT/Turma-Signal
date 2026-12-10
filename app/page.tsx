@@ -7,6 +7,7 @@ import { getBaseMapPaths } from "@/lib/directory/geo";
 import { toEntry } from "@/lib/directory/view";
 import { getMapProvider } from "@/lib/map-config";
 import { site } from "@/lib/site";
+import { abs, JsonLd, siteGraph, WEBSITE_ID } from "@/lib/seo";
 
 export default function HomePage() {
   const entries = getPublishedBusinesses().map((business) => toEntry(business, logoFor(business.slug)));
@@ -17,6 +18,32 @@ export default function HomePage() {
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            ...siteGraph(),
+            {
+              "@type": "CollectionPage",
+              "@id": `${abs()}#page`,
+              url: abs(),
+              name: site.homeTitle,
+              description: site.homeDescription,
+              isPartOf: { "@id": WEBSITE_ID },
+              mainEntity: {
+                "@type": "ItemList",
+                numberOfItems: entries.length,
+                itemListElement: entries.map((entry, index) => ({
+                  "@type": "ListItem",
+                  position: index + 1,
+                  name: entry.name,
+                  url: abs(`/businesses/${entry.slug}`)
+                }))
+              }
+            }
+          ]
+        }}
+      />
       <h1 className="sr-only">
         {site.name}: a map of immigrant-founded startups and businesses across the United States
       </h1>

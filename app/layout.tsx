@@ -8,9 +8,21 @@ import { THEME_SCRIPT } from "@/lib/use-theme";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name}: ${site.tagline}`, template: `%s · ${site.name}` },
-  description: site.description,
-  openGraph: { title: site.name, description: site.description, type: "website" }
+  title: { default: site.homeTitle, template: `%s | ${site.name}` },
+  description: site.homeDescription,
+  applicationName: site.name,
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: site.homeTitle,
+    description: site.homeDescription,
+    url: "/",
+    siteName: site.name,
+    type: "website",
+    locale: "en_US",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Turma Signal map of immigrant-founded businesses" }]
+  },
+  twitter: { card: "summary_large_image", title: site.homeTitle, description: site.homeDescription, images: ["/og.png"] },
+  formatDetection: { telephone: false }
 };
 
 export const viewport: Viewport = {

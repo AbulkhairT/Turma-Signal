@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { SuggestForm } from "@/components/forms/suggest-form";
 import { getPublishedBusinesses } from "@/lib/directory/data";
 import { getTurnstileSiteKey, isSuggestionDeliveryConfigured } from "@/lib/submissions/config";
 
-export const metadata: Metadata = {
-  title: "Suggest a business or a correction",
-  description: "Suggest a business for the directory, report incorrect information or request a removal."
-};
+export const metadata: Metadata = pageMeta("/suggest", "Suggest a Business or a Correction", "Know an immigrant-founded startup or shop that belongs on the map? Suggest it with a public source, report incorrect details or request a removal.");
 
 export default function SuggestPage() {
   const businesses = getPublishedBusinesses().map((business) => ({ slug: business.slug, name: business.name }));
